@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01 22:23",
+ "generated": "2026-12-01 22:37",
  "members": [
   {
    "id": "manager",
@@ -51,11 +51,11 @@
    "name": "審稿員",
    "role": "只挑 AI 感",
    "state": "idle",
-   "count": 33,
+   "count": 34,
    "project": null,
    "last": {
-    "time": "2026-11-28 16:11",
-    "summary": "夜景標題說明第 1 輪通過，2 條存疑"
+    "time": "2026-12-01 22:23",
+    "summary": "清晨版標題說明第 2 輪通過"
    }
   },
   {
@@ -75,11 +75,11 @@
    "name": "Claude 助理",
    "role": "你在 App 裡對話的對象：派工、傳話、把問題帶給你",
    "state": "idle",
-   "count": 86,
+   "count": 87,
    "project": null,
    "last": {
-    "time": "2026-12-01 22:23",
-    "summary": "夜景片聲音減少喇叭（64→6 處），標題改清晨，送審"
+    "time": "2026-12-01 22:37",
+    "summary": "夜景新片（Gemini 畫面）已私人上傳，是否公開並把舊片改私人"
    }
   },
   {
@@ -101,18 +101,18 @@
    "id": "engineer",
    "name": "工程師",
    "role": "其他部門：APP 開發團隊",
-   "state": "idle",
+   "state": "working",
    "count": 4,
    "count_label": "個單位",
    "project": null,
    "units": [
     {
-     "name": "記帳 APP",
-     "time": "2026-12-01 18:44"
+     "name": "跑步錶面部",
+     "time": "2026-12-01 22:34"
     },
     {
-     "name": "跑步錶面部",
-     "time": "2026-11-28 13:57"
+     "name": "記帳 APP",
+     "time": "2026-12-01 18:44"
     },
     {
      "name": "讀書 App 部",
@@ -125,12 +125,24 @@
    ],
    "dept": true,
    "last": {
-    "time": "2026-12-01 18:44",
-    "summary": "最近在做：記帳 APP"
+    "time": "2026-12-01 22:34",
+    "summary": "最近在做：跑步錶面部"
    }
   }
  ],
  "pending": [
+  {
+   "id": "20261201223749-8cbc",
+   "time": "2026-12-01 22:37",
+   "type": "decision",
+   "by": "main",
+   "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+   "summary": "夜景新片（Gemini 畫面）已私人上傳，是否公開並把舊片改私人",
+   "options": [
+    "A 新片公開、舊片改私人",
+    "B 先保留現狀"
+   ]
+  },
   {
    "id": "20261127215311-c684",
    "time": "2026-11-27 21:53",
@@ -456,6 +468,30 @@
   }
  ],
  "events": [
+  {
+   "id": "20261201223749-8cbc",
+   "time": "2026-12-01 22:37",
+   "type": "decision",
+   "by": "main",
+   "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+   "summary": "夜景新片（Gemini 畫面）已私人上傳，是否公開並把舊片改私人",
+   "options": [
+    "A 新片公開、舊片改私人",
+    "B 先保留現狀"
+   ]
+  },
+  {
+   "id": "20261201222347-85e1",
+   "time": "2026-12-01 22:23",
+   "type": "handoff",
+   "by": "reviewer",
+   "to": "owner",
+   "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+   "summary": "清晨版標題說明第 2 輪通過",
+   "files": [
+    "03_output/2026-11-27_墨爾本_白噪音夜景1小時/review.md"
+   ]
+  },
   {
    "id": "20261201222314-4eb3",
    "time": "2026-12-01 22:23",
@@ -2473,33 +2509,108 @@
    "project": "2026-11-18_墨爾本_往右轉",
    "ref": "20261118154359-b67a",
    "summary": "兩版都剪預覽再選；麵包櫃縮短，讓電車接麵包櫃順一點"
-  },
-  {
-   "id": "20261118154359-b67a",
-   "time": "2026-11-18 15:43",
-   "type": "decision",
-   "by": "manager",
-   "project": "2026-11-18_墨爾本_往右轉",
-   "summary": "往右轉 v3 電車用哪一顆、麵包櫃倒放可不可以",
-   "options": [
-    "版本一 2183 原地轉",
-    "版本二 6801 電車迎面"
-   ]
-  },
-  {
-   "id": "20261118154359-82ef",
-   "time": "2026-11-18 15:43",
-   "type": "handoff",
-   "by": "manager",
-   "to": "owner",
-   "project": "2026-11-18_墨爾本_往右轉",
-   "summary": "v3 整條線兩版：車站→電車→麵包櫃（倒放）→吧檯→咖啡，約 12.5 秒；差在電車用原地轉的 2183 或迎面來的 6801",
-   "files": [
-    "_frames/03_output/2026-11-18_墨爾本_往右轉/v3_line/"
-   ]
   }
  ],
  "projects": [
+  {
+   "name": "2026-11-27_墨爾本_白噪音夜景1小時",
+   "status": "待核准",
+   "current": "新片私人上傳中（aQOTBJ4iiWU），等S老闆說發布＋舊片改私人",
+   "owner": "owner",
+   "kind": "YouTube 長版",
+   "platforms": [
+    "YouTube"
+   ],
+   "updated": "2026-12-01",
+   "steps": [
+    {
+     "label": "方向核准",
+     "state": "done"
+    },
+    {
+     "label": "素材挑選",
+     "state": "done"
+    },
+    {
+     "label": "聲音",
+     "state": "done"
+    },
+    {
+     "label": "畫面",
+     "state": "done"
+    },
+    {
+     "label": "標題與說明欄",
+     "state": "done"
+    },
+    {
+     "label": "審稿（第 2 輪・通過）",
+     "state": "done"
+    },
+    {
+     "label": "成品檢查",
+     "state": "todo"
+    },
+    {
+     "label": "S老闆核准",
+     "state": "done"
+    },
+    {
+     "label": "發佈",
+     "state": "done"
+    }
+   ],
+   "done": 8,
+   "review": {
+    "round": 2,
+    "result": "通過"
+   },
+   "videos": 2,
+   "events": [
+    {
+     "id": "20261201223749-8cbc",
+     "time": "2026-12-01 22:37",
+     "type": "decision",
+     "by": "main",
+     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+     "summary": "夜景新片（Gemini 畫面）已私人上傳，是否公開並把舊片改私人",
+     "options": [
+      "A 新片公開、舊片改私人",
+      "B 先保留現狀"
+     ]
+    },
+    {
+     "id": "20261201222347-85e1",
+     "time": "2026-12-01 22:23",
+     "type": "handoff",
+     "by": "reviewer",
+     "to": "owner",
+     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+     "summary": "清晨版標題說明第 2 輪通過",
+     "files": [
+      "03_output/2026-11-27_墨爾本_白噪音夜景1小時/review.md"
+     ]
+    },
+    {
+     "id": "20261201222314-4eb3",
+     "time": "2026-12-01 22:23",
+     "type": "handoff",
+     "by": "main",
+     "to": "reviewer",
+     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+     "summary": "夜景片聲音減少喇叭（64→6 處），標題改清晨，送審"
+    },
+    {
+     "id": "20261201221313-7c2a",
+     "time": "2026-12-01 22:13",
+     "type": "handoff",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
+     "summary": "夜景片換 Gemini 動態畫面，1 小時版做好，等S老闆拖檔"
+    }
+   ]
+  },
   {
    "name": "2026-11-20_墨爾本_結構測試_雨後的一天",
    "status": "待核准",
@@ -2709,101 +2820,6 @@
      "files": [
       "03_output/2026-11-19_墨爾本_手伸出去/video/hands_v2_540.mp4",
       "03_output/2026-11-19_墨爾本_手伸出去/copy.md"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "2026-11-27_墨爾本_白噪音夜景1小時",
-   "status": "製作中",
-   "current": "喇叭減少、標題改清晨，等S老闆拖檔上傳",
-   "owner": "owner",
-   "kind": "YouTube 長版",
-   "platforms": [
-    "YouTube"
-   ],
-   "updated": "2026-12-01",
-   "steps": [
-    {
-     "label": "方向核准",
-     "state": "done"
-    },
-    {
-     "label": "素材挑選",
-     "state": "done"
-    },
-    {
-     "label": "聲音",
-     "state": "done"
-    },
-    {
-     "label": "畫面",
-     "state": "done"
-    },
-    {
-     "label": "標題與說明欄",
-     "state": "done"
-    },
-    {
-     "label": "審稿（第 1 輪・通過）",
-     "state": "done"
-    },
-    {
-     "label": "成品檢查",
-     "state": "todo"
-    },
-    {
-     "label": "S老闆核准",
-     "state": "done"
-    },
-    {
-     "label": "發佈",
-     "state": "done"
-    }
-   ],
-   "done": 8,
-   "review": {
-    "round": 1,
-    "result": "通過"
-   },
-   "videos": 2,
-   "events": [
-    {
-     "id": "20261201222314-4eb3",
-     "time": "2026-12-01 22:23",
-     "type": "handoff",
-     "by": "main",
-     "to": "reviewer",
-     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
-     "summary": "夜景片聲音減少喇叭（64→6 處），標題改清晨，送審"
-    },
-    {
-     "id": "20261201221313-7c2a",
-     "time": "2026-12-01 22:13",
-     "type": "handoff",
-     "by": "main",
-     "to": "owner",
-     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
-     "summary": "夜景片換 Gemini 動態畫面，1 小時版做好，等S老闆拖檔"
-    },
-    {
-     "id": "20261128161138-6477",
-     "time": "2026-11-28 16:11",
-     "type": "approval",
-     "by": "owner",
-     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
-     "summary": "S老闆說發布，已公開"
-    },
-    {
-     "id": "20261128161138-47a8",
-     "time": "2026-11-28 16:11",
-     "type": "handoff",
-     "by": "reviewer",
-     "to": "owner",
-     "project": "2026-11-27_墨爾本_白噪音夜景1小時",
-     "summary": "夜景標題說明第 1 輪通過，2 條存疑",
-     "files": [
-      "03_output/2026-11-27_墨爾本_白噪音夜景1小時/review.md"
      ]
     }
    ]
