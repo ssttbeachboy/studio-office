@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 21:37",
+ "generated": "2026-12-04 07:01",
  "members": [
   {
    "id": "manager",
@@ -108,7 +108,7 @@
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-03 17:03"
+     "time": "2026-12-03 22:08"
     },
     {
      "name": "記帳 APP",
@@ -125,7 +125,7 @@
    ],
    "dept": true,
    "last": {
-    "time": "2026-12-03 17:03",
+    "time": "2026-12-03 22:08",
     "summary": "最近在做：跑步錶面部"
    }
   }
@@ -150,14 +150,6 @@
     "B 核准＋曲庫",
     "C 方向要改"
    ]
-  },
-  {
-   "id": "20261203204119-d192",
-   "time": "2026-12-03 20:41",
-   "type": "request",
-   "by": "main",
-   "to": "owner",
-   "summary": "Gemini API 因帳單未付被停用，請到 AI Studio 帳單頁付清"
   },
   {
    "id": "20261203164057-cf31",
@@ -496,6 +488,14 @@
   }
  ],
  "events": [
+  {
+   "id": "20261204070127-4f2a",
+   "time": "2026-12-04 07:01",
+   "type": "resolve",
+   "by": "owner",
+   "ref": "20261203204119-d192",
+   "summary": "S老闆處理付款，Gemini API 測試恢復正常"
+  },
   {
    "id": "20261203213735-88a1",
    "time": "2026-12-03 21:37",
@@ -2522,14 +2522,6 @@
     "03_output/2026-11-18_墨爾本_往右轉/video/rtr_v4b_music.mp4",
     "03_output/2026-11-18_墨爾本_往右轉/sound_log.md"
    ]
-  },
-  {
-   "id": "20261118182049-af75",
-   "time": "2026-11-18 18:20",
-   "type": "start",
-   "by": "sound",
-   "project": "2026-11-18_墨爾本_往右轉",
-   "summary": "v4b 配樂與混音（9.5 秒）"
   }
  ],
  "projects": [
@@ -4207,12 +4199,26 @@
   "已發佈"
  ],
  "spend": {
-  "gemini_month_usd": 0.0,
-  "gemini_total_usd": 2.2797,
-  "gemini_runs": 243,
-  "by_day": [],
-  "by_mode": {},
+  "gemini_month_usd": 0.0053,
+  "gemini_total_usd": 2.285,
+  "gemini_runs": 244,
+  "by_day": [
+   {
+    "day": "2026-12-04",
+    "usd": 0.0053
+   }
+  ],
+  "by_mode": {
+   "footage": 0.0053
+  },
   "recent": [
+   {
+    "time": "2026-12-04 07:01",
+    "mode": "footage",
+    "source": "沖繩海浪_01.MOV",
+    "seconds": "8.5",
+    "usd": 0.0053
+   },
    {
     "time": "2026-11-28 16:51",
     "mode": "footage",
@@ -4309,13 +4315,6 @@
     "mode": "audio",
     "source": "fs270881.ogg",
     "seconds": "828.4",
-    "usd": 0.0
-   },
-   {
-    "time": "2026-11-27 01:18",
-    "mode": "audio",
-    "source": "fs117578.ogg",
-    "seconds": "654.0",
     "usd": 0.0
    }
   ],
