@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03 20:08",
+ "generated": "2026-12-03 20:41",
  "members": [
   {
    "id": "manager",
@@ -75,11 +75,11 @@
    "name": "Claude 助理",
    "role": "你在 App 裡對話的對象：派工、傳話、把問題帶給你",
    "state": "idle",
-   "count": 91,
+   "count": 92,
    "project": null,
    "last": {
-    "time": "2026-12-03 19:45",
-    "summary": "影片流程改分工：Gemini 當眼睛耳朵、Lyria 產配樂、Claude 主控剪輯；上傳方式待定"
+    "time": "2026-12-03 20:41",
+    "summary": "Gemini API 因帳單未付被停用，請到 AI Studio 帳單頁付清"
    }
   },
   {
@@ -131,6 +131,14 @@
   }
  ],
  "pending": [
+  {
+   "id": "20261203204119-d192",
+   "time": "2026-12-03 20:41",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "summary": "Gemini API 因帳單未付被停用，請到 AI Studio 帳單頁付清"
+  },
   {
    "id": "20261203164057-cf31",
    "time": "2026-12-03 16:40",
@@ -468,6 +476,14 @@
   }
  ],
  "events": [
+  {
+   "id": "20261203204119-d192",
+   "time": "2026-12-03 20:41",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "summary": "Gemini API 因帳單未付被停用，請到 AI Studio 帳單頁付清"
+  },
   {
    "id": "20261203200754-446b",
    "time": "2026-12-03 20:07",
@@ -2497,14 +2513,6 @@
     "03_output/2026-11-18_墨爾本_往右轉/video/rtr_v4a.mp4",
     "03_output/2026-11-18_墨爾本_往右轉/video/rtr_v4b.mp4"
    ]
-  },
-  {
-   "id": "20261118171323-580a",
-   "time": "2026-11-18 17:13",
-   "type": "start",
-   "by": "editor",
-   "project": "2026-11-18_墨爾本_往右轉",
-   "summary": "剪 v4 兩版：紫色電車接咖啡店；白色電車接加長的麵包櫃"
   }
  ],
  "projects": [
