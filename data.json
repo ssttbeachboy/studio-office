@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 07:20",
+ "generated": "2026-12-10 07:34",
  "members": [
   {
    "id": "owner",
@@ -91,13 +91,13 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity（免費）：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "idle",
-   "count": 1,
+   "state": "working",
+   "count": 4,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-04 09:37",
-    "summary": "聽：沖繩海浪_01.MOV"
+    "time": "2026-12-10 07:34",
+    "summary": "聽：lyria_03_major.m4a"
    }
   },
   {
@@ -4555,67 +4555,67 @@
    "split": [
     {
      "unit": "APP",
-     "share": 61.6,
+     "share": 54.7,
      "projects": [
       {
        "name": "未命名對話",
-       "share": 30.9
+       "share": 27.4
       },
       {
        "name": "倖存者錶面",
-       "share": 29.9
+       "share": 26.5
       },
       {
        "name": "讀書App部",
-       "share": 0.8
+       "share": 0.7
       }
      ]
     },
     {
      "unit": "總部",
-     "share": 35.9,
+     "share": 43.1,
      "projects": [
       {
        "name": "總調度",
-       "share": 35.9
+       "share": 43.1
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 1.6,
+     "share": 1.4,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 1.6
+       "share": 1.4
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 0.8,
+     "share": 0.7,
      "projects": [
       {
        "name": "澳洲素材剪輯",
-       "share": 0.8
+       "share": 0.7
       }
      ]
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-10 07:20",
+   "read_at": "2026-12-10 07:34",
    "gemini": {
     "week": {
-     "remaining": 100,
-     "reset": "2026-12-17 07:20"
+     "remaining": 99,
+     "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 100,
-     "reset": "2026-12-10 12:20"
+     "remaining": 99,
+     "reset": "2026-12-10 12:31"
     }
    },
-   "runs": 1
+   "runs": 4
   },
   "aipro": {
    "items": [
