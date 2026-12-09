@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-09 23:08",
+ "generated": "2026-12-10 07:13",
  "members": [
   {
    "id": "owner",
    "name": "S老闆",
    "role": "決定、核准、花錢",
    "state": "idle",
-   "count": 69,
+   "count": 70,
    "count_label": "次決定",
    "project": null,
    "last": {
-    "time": "2026-12-09 22:52",
-    "summary": "停用 Gemini API，改用 Google AI Pro；反重力與 AI Pro 同一帳號",
+    "time": "2026-12-10 07:13",
+    "summary": "Threads 頻道帳號回覆別人貼文：等有短影音產出再討論",
     "hat": ""
    }
   },
@@ -457,6 +457,13 @@
   }
  ],
  "events": [
+  {
+   "id": "20261210071345-0503",
+   "time": "2026-12-10 07:13",
+   "type": "resolve",
+   "by": "owner",
+   "summary": "Threads 頻道帳號回覆別人貼文：等有短影音產出再討論"
+  },
   {
    "id": "20261209230812-e9b5",
    "time": "2026-12-09 23:08",
@@ -2483,13 +2490,6 @@
     "02_plans/提案_重新發想_2026-11-19.md",
     "_frames/02_plans/ideas_2026-11-19/hands/"
    ]
-  },
-  {
-   "id": "20261119082143-7808",
-   "time": "2026-11-19 08:21",
-   "type": "start",
-   "by": "manager",
-   "summary": "照S老闆的新結構排分鏡，找結尾鏡頭候選"
   }
  ],
  "projects": [
@@ -4555,39 +4555,39 @@
    "split": [
     {
      "unit": "APP",
-     "share": 67.9,
+     "share": 65.2,
      "projects": [
       {
        "name": "未命名對話",
-       "share": 34.1
+       "share": 32.8
       },
       {
        "name": "倖存者錶面",
-       "share": 32.9
+       "share": 31.7
       },
       {
        "name": "讀書App部",
-       "share": 0.9
+       "share": 0.8
       }
      ]
     },
     {
      "unit": "總部",
-     "share": 29.4,
+     "share": 32.2,
      "projects": [
       {
        "name": "總調度",
-       "share": 29.4
+       "share": 32.2
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 1.8,
+     "share": 1.7,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 1.8
+       "share": 1.7
       }
      ]
     },
@@ -4604,15 +4604,15 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-09 23:08",
+   "read_at": "2026-12-10 07:13",
    "gemini": {
     "week": {
      "remaining": 100,
-     "reset": "2026-12-16 23:08"
+     "reset": "2026-12-17 07:13"
     },
     "five": {
      "remaining": 100,
-     "reset": "2026-12-10 04:08"
+     "reset": "2026-12-10 12:13"
     }
    },
    "runs": 1
