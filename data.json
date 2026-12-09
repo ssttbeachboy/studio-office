@@ -90,7 +90,7 @@
   {
    "id": "antigravity",
    "name": "反重力",
-   "role": "Google Antigravity（免費）：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
+   "role": "Google Antigravity（跟 AI Pro 同一帳號）：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
    "count": 4,
    "count_label": "次聽／看",
@@ -4563,15 +4563,15 @@
    "split": [
     {
      "unit": "APP",
-     "share": 53.1,
+     "share": 52.7,
      "projects": [
       {
        "name": "未命名對話",
-       "share": 26.7
+       "share": 26.4
       },
       {
        "name": "倖存者錶面",
-       "share": 25.8
+       "share": 25.6
       },
       {
        "name": "讀書App部",
@@ -4581,11 +4581,11 @@
     },
     {
      "unit": "總部",
-     "share": 44.7,
+     "share": 45.2,
      "projects": [
       {
        "name": "總調度",
-       "share": 44.7
+       "share": 45.2
       }
      ]
     },
@@ -4615,7 +4615,7 @@
    "read_at": "2026-12-10 07:41",
    "gemini": {
     "week": {
-     "remaining": 99,
+     "remaining": 98,
      "reset": "2026-12-17 07:31"
     },
     "five": {
