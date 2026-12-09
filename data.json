@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 09:40",
+ "generated": "2026-12-09 22:55",
  "members": [
   {
    "id": "manager",
@@ -86,33 +86,33 @@
    "id": "biz",
    "name": "商業分析",
    "role": "其他部門：想點子・預估與追蹤效益",
-   "state": "working",
-   "count": 14,
+   "state": "idle",
+   "count": 21,
    "count_label": "份提案",
    "project": null,
    "units": null,
    "dept": true,
    "last": {
-    "time": "2026-12-04 07:20",
-    "summary": "最近在整理研究（目前共 14 份提案）"
+    "time": "2026-12-09 08:23",
+    "summary": "最近在整理提案（目前共 21 份提案）"
    }
   },
   {
    "id": "engineer",
    "name": "工程師",
    "role": "其他部門：APP 開發團隊",
-   "state": "idle",
+   "state": "working",
    "count": 4,
    "count_label": "個單位",
    "project": null,
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-03 22:08"
+     "time": "2026-12-09 22:41"
     },
     {
      "name": "記帳 APP",
-     "time": "2026-12-03 07:34"
+     "time": "2026-12-09 18:16"
     },
     {
      "name": "讀書 App 部",
@@ -125,7 +125,7 @@
    ],
    "dept": true,
    "last": {
-    "time": "2026-12-03 22:08",
+    "time": "2026-12-09 22:41",
     "summary": "最近在做：跑步錶面部"
    }
   }
@@ -476,6 +476,13 @@
   }
  ],
  "events": [
+  {
+   "id": "20261209225253-8cd3",
+   "time": "2026-12-09 22:52",
+   "type": "resolve",
+   "by": "owner",
+   "summary": "停用 Gemini API，改用 Google AI Pro；反重力與 AI Pro 同一帳號"
+  },
   {
    "id": "20261204094030-30d9",
    "time": "2026-12-04 09:40",
@@ -2499,20 +2506,6 @@
    "by": "owner",
    "ref": "20261119074708-fad0",
    "summary": "新結構：手按過馬路按鈕＋聲音當鉤子 → 電車橫向經過代表墨爾本 → 手拿麵包、拿咖啡、餵袋鼠快節奏；還缺結尾"
-  },
-  {
-   "id": "20261119074708-fad0",
-   "time": "2026-11-19 07:47",
-   "type": "decision",
-   "by": "manager",
-   "summary": "重新發想的 5 個題目要做哪一兩個",
-   "options": [
-    "1 蒸汽火車",
-    "2 雨天過路口",
-    "3 飯店窗外熱氣球",
-    "4 手上那杯",
-    "5 手碰到的東西"
-   ]
   }
  ],
  "projects": [
