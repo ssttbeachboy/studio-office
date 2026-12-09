@@ -1,110 +1,55 @@
 {
- "generated": "2026-12-09 22:55",
+ "generated": "2026-12-09 23:06",
  "members": [
   {
-   "id": "manager",
-   "name": "小主管",
-   "role": "企劃・腳本・分鏡・週報",
+   "id": "owner",
+   "name": "S老闆",
+   "role": "決定、核准、花錢",
    "state": "idle",
-   "count": 105,
+   "count": 69,
+   "count_label": "次決定",
    "project": null,
    "last": {
-    "time": "2026-11-27 00:58",
-    "summary": "腳本第二版：主線改切片＋握壽司，英文字幕與 IG 說明欄完成，拍攝清單已更新"
-   }
-  },
-  {
-   "id": "editor",
-   "name": "剪輯師",
-   "role": "FFmpeg 粗剪・各平台尺寸",
-   "state": "idle",
-   "count": 31,
-   "project": null,
-   "last": {
-    "time": "2026-11-23 08:29",
-    "summary": "飛機段 v3 剪好：留朝上兩段直接接，飛機聲整段不斷，總長 22.1 秒；聲音要照新時間軸重做"
-   }
-  },
-  {
-   "id": "sound",
-   "name": "音控師",
-   "role": "降噪・響度・白噪音",
-   "state": "idle",
-   "count": 39,
-   "project": null,
-   "last": {
-    "time": "2026-11-25 12:30",
-    "summary": "夜裡城市 3 分鐘試聽與 2 小時海浪＋咖啡廳長版完成，等S老闆試聽"
-   }
-  },
-  {
-   "id": "analyst",
-   "name": "數據分析師",
-   "role": "發佈數據・風格比較",
-   "state": "idle",
-   "count": 0,
-   "project": null,
-   "last": null
-  },
-  {
-   "id": "reviewer",
-   "name": "審稿員",
-   "role": "只挑 AI 感",
-   "state": "idle",
-   "count": 34,
-   "project": null,
-   "last": {
-    "time": "2026-12-01 22:23",
-    "summary": "清晨版標題說明第 2 輪通過"
-   }
-  },
-  {
-   "id": "gemini",
-   "name": "Gemini",
-   "role": "看影片・聽聲音",
-   "state": "idle",
-   "count": 12,
-   "project": null,
-   "last": {
-    "time": "2026-11-22 20:49",
-    "summary": "成品檢查：吵到安靜成立；紙杯聲 Gemini 說偏弱、跟量測不一致；飛機出畫面和手拿杯 Gemini 判斷錯，抽圖確認沒問題"
+    "time": "2026-12-09 22:52",
+    "summary": "停用 Gemini API，改用 Google AI Pro；反重力與 AI Pro 同一帳號",
+    "hat": ""
    }
   },
   {
    "id": "main",
-   "name": "Claude 助理",
-   "role": "你在 App 裡對話的對象：派工、傳話、把問題帶給你",
+   "name": "Claude",
+   "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 98,
+   "count": 307,
+   "count_label": "筆紀錄",
    "project": null,
    "last": {
     "time": "2026-12-04 09:37",
-    "summary": "建好共用與 studio_anti、素材搬到共用、反重力沙盒與 tools/agy-ask 實測可用、部門規則更新"
-   }
-  },
-  {
-   "id": "biz",
-   "name": "商業分析",
-   "role": "其他部門：想點子・預估與追蹤效益",
-   "state": "idle",
-   "count": 21,
-   "count_label": "份提案",
-   "project": null,
-   "units": null,
-   "dept": true,
-   "last": {
-    "time": "2026-12-09 08:23",
-    "summary": "最近在整理提案（目前共 21 份提案）"
-   }
-  },
-  {
-   "id": "engineer",
-   "name": "工程師",
-   "role": "其他部門：APP 開發團隊",
-   "state": "working",
-   "count": 4,
-   "count_label": "個單位",
-   "project": null,
+    "summary": "建好共用與 studio_anti、素材搬到共用、反重力沙盒與 tools/agy-ask 實測可用、部門規則更新",
+    "hat": "總調度"
+   },
+   "hats": [
+    [
+     "小主管",
+     105
+    ],
+    [
+     "總調度",
+     98
+    ],
+    [
+     "音控師",
+     39
+    ],
+    [
+     "審稿員",
+     34
+    ],
+    [
+     "剪輯師",
+     31
+    ]
+   ],
    "units": [
     {
      "name": "跑步錶面部",
@@ -115,6 +60,10 @@
      "time": "2026-12-09 18:16"
     },
     {
+     "name": "商業分析部",
+     "time": "2026-12-09 08:23"
+    },
+    {
      "name": "讀書 App 部",
      "time": "2026-11-26 01:35"
     },
@@ -122,12 +71,44 @@
      "name": "股票資料部",
      "time": "2026-11-26 01:21"
     }
-   ],
-   "dept": true,
+   ]
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "role": "Google AI Pro：Lyria 配樂、Flow 補畫面（Gemini API 讀片 12/9 起停用）",
+   "state": "idle",
+   "count": 12,
+   "count_label": "筆紀錄",
+   "project": null,
    "last": {
-    "time": "2026-12-09 22:41",
-    "summary": "最近在做：跑步錶面部"
+    "time": "2026-11-22 20:49",
+    "summary": "成品檢查：吵到安靜成立；紙杯聲 Gemini 說偏弱、跟量測不一致；飛機出畫面和手拿杯 Gemini 判斷錯，抽圖確認沒問題",
+    "hat": ""
    }
+  },
+  {
+   "id": "antigravity",
+   "name": "反重力",
+   "role": "Google Antigravity（免費）：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
+   "state": "idle",
+   "count": 1,
+   "count_label": "次聽／看",
+   "project": null,
+   "last": {
+    "time": "2026-12-04 09:37",
+    "summary": "聽：沖繩海浪_01.MOV"
+   }
+  },
+  {
+   "id": "codex",
+   "name": "Codex",
+   "role": "未來加入：審程式、第二意見",
+   "state": "planned",
+   "count": 0,
+   "count_label": "筆紀錄",
+   "project": null,
+   "last": null
   }
  ],
  "pending": [
@@ -2565,6 +2546,26 @@
     "result": "通過"
    },
    "videos": 4,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "gemini",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261121081310-5366",
@@ -2674,6 +2675,26 @@
     "result": "通過"
    },
    "videos": 4,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "gemini",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261119150559-3d91",
@@ -2773,6 +2794,20 @@
    "done": 3,
    "review": null,
    "videos": 0,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "審稿員",
+      "小主管",
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261128165207-36aa",
@@ -2874,6 +2909,18 @@
    "done": 4,
    "review": null,
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261126140045-6738",
@@ -2942,6 +2989,19 @@
    "done": 1,
    "review": null,
    "videos": 0,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "小主管",
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261202001333-725b",
@@ -3040,6 +3100,25 @@
    "done": 4,
    "review": null,
    "videos": 7,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "gemini",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261125235906-6872",
@@ -3137,6 +3216,20 @@
    "done": 3,
    "review": null,
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "審稿員",
+      "小主管",
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261125095544-fdcc",
@@ -3231,6 +3324,18 @@
    "done": 3,
    "review": null,
    "videos": 3,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "音控師"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261125072956-8858",
@@ -3331,6 +3436,26 @@
     "result": "通過"
    },
    "videos": 11,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "gemini",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261119073537-5b15",
@@ -3426,6 +3551,18 @@
    "done": 0,
    "review": null,
    "videos": 0,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "小主管"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261117215656-1fa3",
@@ -3533,6 +3670,26 @@
     "result": "通過"
    },
    "videos": 16,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "gemini",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261118060859-6bb6",
@@ -3643,6 +3800,19 @@
     "result": "通過"
    },
    "videos": 2,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "審稿員",
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261202001230-27cf",
@@ -3738,6 +3908,18 @@
    "done": 7,
    "review": null,
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261127095745-fe5b",
@@ -3818,6 +4000,18 @@
    "done": 7,
    "review": null,
    "videos": 2,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261127001352-37f1",
@@ -3913,6 +4107,19 @@
     "result": "通過"
    },
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "審稿員",
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261127001126-6d22",
@@ -4004,6 +4211,12 @@
    "done": 7,
    "review": null,
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    }
+   ],
    "events": [
     {
      "id": "20261127005820-49c0",
@@ -4066,6 +4279,18 @@
    "done": 9,
    "review": null,
    "videos": 1,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261125100832-d7ab",
@@ -4137,6 +4362,18 @@
    "done": 9,
    "review": null,
    "videos": 2,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "總調度"
+     ]
+    }
+   ],
    "events": [
     {
      "id": "20261125100832-4266",
@@ -4303,5 +4540,103 @@
    }
   ],
   "note": "Gemini 費用為程式依單價估算；Claude 用量包含在訂閱方案內，未列入。"
+ },
+ "ai": {
+  "claude": {
+   "read_at": "2026-12-09 23:02",
+   "five": 29.0,
+   "week": 13.0,
+   "five_reset": "2026-12-10 03:29",
+   "week_reset": "2026-12-15 21:59",
+   "week_reset_iso": "2026-12-15T13:59:59Z",
+   "split": [
+    {
+     "unit": "APP",
+     "share": 69.4,
+     "projects": [
+      {
+       "name": "未命名對話",
+       "share": 34.8
+      },
+      {
+       "name": "倖存者錶面",
+       "share": 33.7
+      },
+      {
+       "name": "讀書App部",
+       "share": 0.9
+      }
+     ]
+    },
+    {
+     "unit": "總部",
+     "share": 27.8,
+     "projects": [
+      {
+       "name": "總調度",
+       "share": 27.8
+      }
+     ]
+    },
+    {
+     "unit": "商業",
+     "share": 1.8,
+     "projects": [
+      {
+       "name": "商業分析部",
+       "share": 1.8
+      }
+     ]
+    },
+    {
+     "unit": "影音",
+     "share": 0.9,
+     "projects": [
+      {
+       "name": "澳洲素材剪輯",
+       "share": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  "antigravity": {
+   "read_at": "2026-12-09 23:07",
+   "gemini": {
+    "week": {
+     "remaining": 100,
+     "reset": "2026-12-16 23:07"
+    },
+    "five": {
+     "remaining": 100,
+     "reset": "2026-12-10 04:07"
+    }
+   },
+   "runs": 1
+  },
+  "aipro": {
+   "items": [
+    {
+     "item": "Flow（Veo 影片、Nano Banana 圖）",
+     "value": "已登入 Pro",
+     "note": "第一次進入的同意視窗要S老闆自己按；額度要按完才看得到",
+     "read_at": "2026-12-09 23:06"
+    },
+    {
+     "item": "Flow Music（Lyria 3.5 配樂）",
+     "value": "還沒登入",
+     "note": "flowmusic.app，有每日點數；要S老闆用同一個帳號登入",
+     "read_at": "2026-12-09 23:06"
+    }
+   ]
+  },
+  "gemini_api": {
+   "status": "已停用（2026-12-09）",
+   "total_usd": 2.285,
+   "runs": 244
+  },
+  "codex": {
+   "status": "未加入"
+  }
  }
 }

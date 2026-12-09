@@ -129,6 +129,13 @@ button.pbtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shado
 .ty.approval{color:var(--green)} .ty.note{color:var(--dim)}
 .spend-top{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;margin-bottom:12px}
 .big{font-family:"Press Start 2P",monospace;font-size:20px;color:var(--green)}
+.ppl{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0;font-size:11px}
+.pp{display:inline-flex;align-items:center;gap:3px;border:2px solid var(--line);padding:0 5px;line-height:1.7}
+.pp img{width:14px;height:14px;image-rendering:pixelated}.pp small{color:var(--dim);font-size:10px}
+.qrow{margin-bottom:12px}.qrow .qh{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.qrow .qh b{font-weight:600}.qbar{height:10px;border:2px solid var(--line);margin:3px 0 4px;background:#16142a}
+.qbar i{display:block;height:100%}.qsub{margin-left:12px;font-size:12px;color:var(--dim)}
+.pill.planned{border-style:dashed;color:var(--dim)}
 .bars{display:flex;align-items:flex-end;gap:4px;height:90px;border-bottom:3px solid var(--line);padding:0 2px;margin-bottom:6px;overflow:hidden}
 .bar{flex:1 1 0;min-width:6px;max-width:28px;background:var(--green);box-shadow:inset -3px 0 0 rgba(0,0,0,.25)}
 table{width:100%;border-collapse:collapse;font-size:12px}
@@ -161,7 +168,7 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin:24px 0 8px}
     <div class="stat"><div class="k">等你決定／處理</div><div class="v" id="st-pending">–</div></div>
     <div class="stat"><div class="k">工作中的成員</div><div class="v" id="st-working">–</div></div>
     <div class="stat"><div class="k">進行中的作品</div><div class="v" id="st-proj">–</div></div>
-    <div class="stat"><div class="k">本月 Gemini 花費</div><div class="v" id="st-spend">–</div></div>
+    <div class="stat"><div class="k">Claude 本週用量</div><div class="v" id="st-spend">–</div></div>
   </div>
 
   <div class="office-row">
@@ -200,14 +207,14 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin:24px 0 8px}
       <div class="feed" id="feed"></div>
     </div>
     <div class="box">
-      <h2>花費</h2>
+      <h2>AI 用量 <small>各家額度</small></h2>
       <div id="spend"></div>
     </div>
   </div>
 
   <div class="grid2">
     <div class="box"><h2>公司層級 <small>每個部門只對總部負責</small></h2><div class="dg"><svg viewBox="0 0 680 450" role="img" aria-label="公司層級圖"><defs><marker id="oa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#9a93b3" stroke-width="1.5"/></marker></defs><rect x="260" y="20" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="39.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="59.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">決定、核准、花錢</text><path d="M340 76V108" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="230" y="108" width="220" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="340.0" y="127.0" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">總部（Claude 幕僚長）</text><text x="340.0" y="147.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">規則、分派、用量</text><path d="M340 164V190M130 190H550M130 190V214M340 190V214M550 190V214" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="40" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="130.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">影音</text><rect x="250" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="340.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">商業</text><rect x="460" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="550.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">APP</text><path d="M60 258V350M60 298H80M60 350H80M270 258V298H290M480 258V402M480 298H500M480 350H500M480 402H500" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="80" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="150.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">旅遊短影音</text><rect x="80" y="330" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="150.0" y="350.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">白噪音</text><rect x="290" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="360.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">商業分析部</text><rect x="500" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">股票資料部</text><rect x="500" y="330" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="350.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">讀書 App 部</text><rect x="500" y="382" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="402.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">跑步錶面部</text></svg></div></div>
-    <div class="box"><h2>AI 分工 <small>用資料夾交棒，不複製貼上</small></h2><div class="dg"><svg viewBox="0 0 680 400" role="img" aria-label="三個 AI 的分工關係"><defs><marker id="oa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#9a93b3" stroke-width="1.5"/></marker></defs><rect x="260" y="30" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="49.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="69.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">看對照表、核准</text><rect x="40" y="150" width="180" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="130.0" y="169.0" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">總部 Claude</text><text x="130.0" y="189.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">寫需求單、檢查成品</text><rect x="260" y="150" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="169.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">requests/</text><text x="340.0" y="189.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">需求單＋原圖</text><rect x="460" y="120" width="180" height="56" fill="#4a2a22" stroke="#e5534b" stroke-width="2"/><text x="550.0" y="139.0" fill="#f7d3c9" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Google</text><text x="550.0" y="159.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">出圖、動態循環</text><rect x="460" y="196" width="180" height="56" fill="#4a2a22" stroke="#e5534b" stroke-width="2"/><text x="550.0" y="215.0" fill="#f7d3c9" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Codex</text><text x="550.0" y="235.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">審程式、第二意見</text><rect x="260" y="296" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="315.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">inbox/</text><text x="340.0" y="335.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">成品放這裡</text><path d="M220 178H256" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M420 178H440V148H456" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M440 178V224H456" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M550 252V324H424" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M260 324H130V210" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M130 150V58H256" stroke="#9a93b3" stroke-width="1.5" fill="none" marker-end="url(#oa)"/><path d="M420 58H550V116" stroke="#9a93b3" stroke-width="1.5" fill="none" stroke-dasharray="5 5" marker-end="url(#oa)"/><text x="340" y="384" fill="#9a93b3" font-size="12" text-anchor="middle">虛線：S老闆對外包 AI 說一句「照需求單做」</text></svg></div></div>
+    <div class="box"><h2>AI 分工 <small>五個角色，用資料夾交棒</small></h2><div class="dg"><svg viewBox="0 0 680 470" role="img" aria-label="Claude、Gemini、反重力、Codex 的分工與資料夾"><rect x="260" y="20" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="38.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="58.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">決定、核准、花錢</text><path d="M340 76V108" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="190" y="108" width="300" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="340.0" y="126.0" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Claude（總調度）</text><text x="340.0" y="146.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">整合・腳本・剪輯・文字・FFmpeg</text><path d="M340 164V190M110 190H570M110 190V214M340 190V214M570 190V214" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="214" width="180" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="110.0" y="232.0" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Gemini</text><text x="110.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">AI Pro：Lyria・Flow</text><rect x="250" y="214" width="180" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="340.0" y="232.0" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">反重力</text><text x="340.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">第一次看的觀眾・免費</text><rect x="480" y="214" width="180" height="56" fill="#4a2a22" stroke="#e5534b" stroke-width="2" stroke-dasharray="6 4"/><text x="570.0" y="232.0" fill="#f7d3c9" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Codex（未加入）</text><text x="570.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">審程式・第二意見</text><path d="M110 270V300M340 270V300M570 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="110.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/AI下載素材</text><rect x="250" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/反重力的分析</text><rect x="480" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2" stroke-dasharray="6 4"/><text x="570.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">requests → inbox</text><rect x="20" y="366" width="640" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="384.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">共用/：拍攝素材・風格素材（唯讀）・剪輯版本（給反重力看）</text><text x="340.0" y="404.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">studio＝Claude 的家　studio_anti＝反重力的家（沙盒，讀不到 studio）</text><text x="340" y="452" fill="#9a93b3" font-size="12" text-anchor="middle">Gemini API 讀片 2026-12-09 起停用・小主管、剪輯師等都是 Claude 一人分飾</text></svg></div></div>
   </div>
 
   <footer>這個頁面只顯示進度，核准一律在 Claude App 進行。</footer>
@@ -217,7 +224,9 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin:24px 0 8px}
 (function(){
 "use strict";
 const TWD = 32; // 約略匯率，只用於顯示
-const NAMES = {owner:"你", main:"Claude 助理", manager:"小主管", editor:"剪輯師", sound:"音控師", analyst:"數據分析師", reviewer:"審稿員", gemini:"Gemini", biz:"商業分析", engineer:"工程師"};
+const NAMES = {owner:"S老闆", main:"Claude", gemini:"Gemini", antigravity:"反重力", codex:"Codex", manager:"小主管", editor:"剪輯師", sound:"音控師", analyst:"數據分析師", reviewer:"審稿員", biz:"商業分析", engineer:"工程師"};
+const HAT_IDS = ["manager","editor","sound","analyst","reviewer","biz","engineer"];   // 都是 Claude 一人分飾
+const who = id => HAT_IDS.includes(id) ? "main" : id;
 const TYPE_LABEL = {start:"開始", handoff:"交棒", report:"報告", decision:"待決定", request:"待處理", resolve:"已決定", approval:"核准", note:"紀錄"};
 
 /* ---------------- pixel art ---------------- */
@@ -229,16 +238,14 @@ const PAL = {
   white:"#ece6d8", grey:"#a7a3b8", cyan:"#68e0e6", red:"#e5534b", gold:"#f2c14e"
 };
 const PEOPLE = {
-  manager: {hair:"#3a2a22", shirt:"#2f4a7a", x:84,  y:54, screen:"doc", coffee:"#ece6d8"},
-  editor:  {hair:"#2a2230", shirt:"#3f8a55", x:34,  y:88, screen:"film", hat:"#e0823d", coffee:"#6cc070"},
-  sound:   {hair:"#15121c", shirt:"#7a4fa8", x:104, y:88, screen:"wave", phones:true, coffee:"#e5534b"},
-  analyst: {hair:"#c9a052", shirt:"#2f8f86", x:174, y:88, screen:"chart"},
-  reviewer:{hair:"#8a8598", shirt:"#8a3046", x:24,  y:116, screen:"text", glasses:true, coffee:"#ece6d8"},
-  biz:     {hair:"#6b3f2a", shirt:"#c08a3e", x:204, y:116, screen:"idea", coffee:"#ece6d8"},
-  engineer:{hair:"#1f1f2e", shirt:"#3d4a63", x:144, y:116, screen:"code", beanie:"#4a7fc1", coffee:"#5aa9e6"},
-  main:    {hair:"#4a3528", shirt:"#d97757", x:144, y:54, screen:"chat", coffee:"#f2c14e"}   // Claude 助理：和小主管一起坐最後一排（靠牆）
+  main:  {hair:"#4a3528", shirt:"#d97757", x:84,  y:54, screen:"chat", coffee:"#f2c14e"},   // Claude
+  owner: {hair:"#1f1a17", shirt:"#2f4a7a", x:144, y:54, screen:"doc",  coffee:"#ece6d8"}    // S老闆
 };
-const GEMINI = {x:84, y:116};
+const ROBOTS = {
+  gemini:      {x:34,  y:96, head:"#b9bfcc", body:"#8e95a6", dark:"#7d8596", eye:"#68e0e6", screen:"eye",  plant:"cactus"},
+  antigravity: {x:104, y:96, head:"#bfe6dc", body:"#3fb6a8", dark:"#2a7f76", eye:"#f2c14e", screen:"wave", plant:"small"}
+};
+const CODEX = {x:174, y:96};     // 空位：未來加入
 const HEAD = [
 "..HHHHHH..",
 ".HHHHHHHH.",
@@ -335,23 +342,29 @@ const ROBOT = [
 "BBBBCCBBBB",
 "BBBBBBBBBB",
 "BBBBBBBBBB"];
-function drawRobot(c,x,y,frame,working){        // Gemini：人形機器人
-  const bob=(working&&frame%2)?1:0, eye=working?PAL.cyan:"#3d5a77";
-  const map={A:(working&&frame%4<2)?PAL.red:"#7a7390",M:"#b9bfcc",V:"#141826",D:"#7d8596",B:"#8e95a6",C:eye};
+function drawRobot(c,x,y,frame,working,r){       // Gemini、反重力：人形機器人
+  r=r||ROBOTS.gemini;
+  const bob=(working&&frame%2)?1:0, eye=working?r.eye:"#3d5a77";
+  const map={A:(working&&frame%4<2)?PAL.red:"#7a7390",M:r.head,V:"#141826",D:r.dark,B:r.body,C:eye};
   ROBOT.forEach((row,ry)=>{[...row].forEach((ch,rx)=>{ if(ch!==".") R(c,x+rx,y+ry+(ry<7?bob:0),1,1,map[ch]); });});
   const sc=working?(frame%6):0; R(c,x+2+(sc>3?6-sc:sc),y+3+bob,2,1,eye); R(c,x+6-(sc>3?6-sc:sc),y+3+bob,1,1,eye);   // 掃描的眼睛
-  R(c,x,y+5+bob,1,2,"#7d8596"); R(c,x+9,y+5+bob,1,2,"#7d8596");                                                    // 耳朵
+  R(c,x,y+5+bob,1,2,r.dark); R(c,x+9,y+5+bob,1,2,r.dark);                                                    // 耳朵
 }
-function drawGemini(c,frame,working){
-  const {x,y}=GEMINI;
-  drawRobot(c,x+3,y,frame,working);
+function drawBot(c,id,frame,working){
+  const r=ROBOTS[id], {x,y}=r;
+  drawRobot(c,x+3,y,frame,working,r);
   R(c,x-2,y+10,32,3,PAL.deskTop); R(c,x-2,y+13,32,9,PAL.deskFront); R(c,x-2,y+13,32,1,PAL.deskDark);
-  const o=working?(frame%2):0; R(c,x+4+o,y+10,2,1,"#b9bfcc"); R(c,x+10-o,y+10,2,1,"#b9bfcc");                      // 金屬手
-  drawMonitor(c,x,y,"eye",frame,working);
-  drawPlant(c,x-1,y+10,"cactus",frame);
+  const o=working?(frame%2):0; R(c,x+4+o,y+10,2,1,r.head); R(c,x+10-o,y+10,2,1,r.head);                      // 金屬手
+  drawMonitor(c,x,y,r.screen,frame,working);
+  drawPlant(c,x-1,y+10,r.plant,frame);
+}
+function drawCodex(c,frame){                       // 還沒報到：空桌子＋紙箱
+  const {x,y}=CODEX;
+  drawDesk(c,x,y); drawMonitor(c,x,y,"",frame,false);
+  R(c,x+1,y+2,12,8,"#c9a476"); R(c,x+1,y+2,12,1,"#a77c4f"); R(c,x+6,y+2,2,8,"#e2c69c");
 }
 /* 每位成員桌前的站位（腳的位置）。main＝左側門口，owner＝牆上的待決信箱下方 */
-const SPOT={manager:[98,82],main:[158,82],editor:[48,114],sound:[118,114],analyst:[188,114],reviewer:[60,136],gemini:[120,136],engineer:[180,136],biz:[240,136],owner:[222,82]};
+const SPOT={main:[98,82],owner:[158,82],gemini:[48,124],antigravity:[118,124],codex:[188,124]};
 const AISLE=68;   // 三排桌子之間共同的空隙
 function along(pts,f){
   const seg=[];let tot=0; for(let i=1;i<pts.length;i++){const l=Math.abs(pts[i][0]-pts[i-1][0])+Math.abs(pts[i][1]-pts[i-1][1]);seg.push(l);tot+=l;}
@@ -378,14 +391,15 @@ function drawWalker(c,id,fx,fy,frame,dir,moving,carry){
 }
 function relayList(){
   if(!DATA) return [];
-  return DATA.events.filter(e=>e.to&&e.by!==e.to&&SPOT[e.by]&&SPOT[e.to]&&(PEOPLE[e.by]||PEOPLE[e.to])
+  return DATA.events.map(e=>Object.assign({},e,{by:who(e.by),to:e.to?who(e.to):e.to}))
+    .filter(e=>e.to&&e.by!==e.to&&SPOT[e.by]&&SPOT[e.to]&&(PEOPLE[e.by]||PEOPLE[e.to])
     &&["handoff","report","decision","request","resolve"].includes(e.type)).slice(0,3);
 }
 function walkerFor(rel,t){
   if(!rel) return null;
   const id=PEOPLE[rel.by]?rel.by:rel.to, other=id===rel.by?rel.to:rel.by;
   const A=SPOT[id], B=[SPOT[other][0]+(PEOPLE[other]?10:0), SPOT[other][1]];
-  const pts=[A,[AISLE,A[1]],[AISLE,B[1]],B], cyc=(t/1000)%CYCLE;
+  const pts=A[1]===B[1]?[A,B]:[A,[AISLE,A[1]],[AISLE,B[1]],B], cyc=(t/1000)%CYCLE;
   let f,phase; if(cyc<4){f=cyc/4;phase="go";} else if(cyc<7){f=1;phase="talk";} else if(cyc<11){f=1-(cyc-7)/4;phase="back";} else {return null;}
   let [x,y,dir]=along(pts,f); if(phase==="back") dir=-dir;
   return {id,other,x,y,dir,phase,carry:phase==="go"&&id===rel.by};
@@ -422,10 +436,10 @@ function drawRoom(c,frame,pending){
 
 const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
 const fx=document.getElementById("fx"), fctx=fx.getContext("2d");   // 走動的人畫在名牌上面這一層
-let DATA=null, frame=0, tick=0, selected="manager", RELAY_IDX=null;
+let DATA=null, frame=0, tick=0, selected="main", RELAY_IDX=null;
 const HIT={};
 Object.entries(PEOPLE).forEach(([id,p])=>HIT[id]=p.standing?[SPOT[id][0]-7,SPOT[id][1]-18,14,20]:[p.x-2,p.y-3,32,25]);
-HIT.gemini=[GEMINI.x-2,GEMINI.y-3,32,25];
+Object.entries(ROBOTS).forEach(([id,r])=>HIT[id]=[r.x-2,r.y-3,32,25]); HIT.codex=[CODEX.x-2,CODEX.y-3,32,25];
 
 function memberState(id){ if(!DATA) return "idle"; const m=DATA.members.find(m=>m.id===id); return m?m.state:"idle"; }
 function recent(id){ if(!DATA) return false; const m=DATA.members.find(m=>m.id===id); if(!m||!m.last) return false; return (Date.now()-new Date(m.last.time.replace(" ","T")).getTime())<24*3600e3; }
@@ -444,14 +458,17 @@ function render(t){
       return; }
     if(!away) drawPerson(ctx,id,p.x+3,p.y,frame,w);
     drawDesk(ctx,p.x,p.y); if(p.coffee) drawCoffee(ctx,p.x-1,p.y+7,p.coffee,frame); if(!away) drawHands(ctx,p.x+3,p.y,frame,w); drawMonitor(ctx,p.x,p.y,p.screen,frame,w&&!away);
-    if(id==="reviewer") {R(ctx,p.x+24,p.y+11,4,1,PAL.red);}
     if(!away){ if(wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2) drawBubble(ctx,p.x+12,p.y-10,frame,"dots");
       else if(w) drawBubble(ctx,p.x+12,p.y-10,frame,"dots"); else if(recent(id)&&!wk) drawBubble(ctx,p.x+12,p.y-10,frame,"bang"); }
     if(selected===id){R(ctx,p.x-3,p.y+23,34,1,PAL.gold);}
   });
-  const gw=memberState("gemini")==="working"; drawGemini(ctx,frame,gw);
-  if(gw) drawBubble(ctx,GEMINI.x+12,GEMINI.y-10,frame,"dots"); else if(recent("gemini")) drawBubble(ctx,GEMINI.x+12,GEMINI.y-10,frame,"bang");
-  if(selected==="gemini") R(ctx,GEMINI.x-3,GEMINI.y+23,34,1,PAL.gold);
+  Object.keys(ROBOTS).forEach(id=>{
+    const r=ROBOTS[id], w=memberState(id)==="working"; drawBot(ctx,id,frame,w);
+    if(wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2) drawBubble(ctx,r.x+12,r.y-10,frame,"dots");
+    else if(w) drawBubble(ctx,r.x+12,r.y-10,frame,"dots"); else if(recent(id)) drawBubble(ctx,r.x+12,r.y-10,frame,"bang");
+    if(selected===id) R(ctx,r.x-3,r.y+23,34,1,PAL.gold);
+  });
+  drawCodex(ctx,frame); if(selected==="codex") R(ctx,CODEX.x-3,CODEX.y+23,34,1,PAL.gold);
   R(ctx,4,96,14,22,"#2a2238"); R(ctx,5,97,12,21,"#5a4632"); R(ctx,14,107,2,2,PAL.gold);   // 左側門口（Claude 助理所在）
   fctx.clearRect(0,0,256,144);
   if(wk){ drawWalker(fctx,wk.id,wk.x,wk.y,frame,wk.dir,wk.phase!=="talk",wk.carry);
@@ -464,7 +481,7 @@ function placeTags(){
   office.querySelectorAll(".tag").forEach(n=>n.remove());
   const add=(id,x,y)=>{const s=document.createElement("span");s.className="tag"+(memberState(id)==="working"?" working":"");s.textContent=NAMES[id];s.style.left=(x/256*100)+"%";s.style.top=(y/144*100)+"%";office.appendChild(s);};
   Object.entries(PEOPLE).forEach(([id,p])=>p.standing?add(id,SPOT[id][0],SPOT[id][1]+2):add(id,p.x+14,p.y+13));   // 名牌貼在桌子正面；站著的貼在腳下
-  add("gemini",GEMINI.x+14,GEMINI.y+13);
+  Object.entries(ROBOTS).forEach(([id,r])=>add(id,r.x+14,r.y+13)); add("codex",CODEX.x+14,CODEX.y+13);
   const s=document.createElement("span");s.className="tag";s.textContent="待決信箱";s.style.left=(223/256*100)+"%";s.style.top=(39/144*100)+"%";office.appendChild(s);
 }
 
@@ -477,11 +494,13 @@ cv.addEventListener("click",e=>{
 /* avatars */
 const AV={};
 function avatar(id){
+  id=who(id);
   if(AV[id]) return AV[id];
   const c=document.createElement("canvas"); c.width=16; c.height=16; const g=c.getContext("2d");
   g.fillStyle="#2a2640"; g.fillRect(0,0,16,16);
   if(PEOPLE[id]&&id!=="main") drawPerson(g,id,3,3,0,false);
-  else if(id==="gemini"){drawRobot(g,3,3,0,true);}
+  else if(ROBOTS[id]){drawRobot(g,3,3,0,true,ROBOTS[id]);}
+  else if(id==="codex"){R(g,3,5,10,8,"#c9a476");R(g,3,5,10,1,"#a77c4f");R(g,7,5,2,8,"#e2c69c");}
   else if(id==="main"){R(g,2,3,12,8,"#e0823d");R(g,4,11,3,2,"#e0823d");R(g,4,6,2,2,PAL.white);R(g,7,6,2,2,PAL.white);R(g,10,6,2,2,PAL.white);}
   else {R(g,4,3,8,3,PAL.gold);R(g,4,6,8,6,PAL.skin);R(g,6,8,1,1,PAL.eye);R(g,9,8,1,1,PAL.eye);R(g,3,12,10,4,"#e0823d");}
   AV[id]=c.toDataURL(); return AV[id];
@@ -503,14 +522,15 @@ function renderCard(){
   renderTabs();
   const id=selected, m=DATA&&DATA.members.find(x=>x.id===id);
   if(!m){$("card").innerHTML='<div class="empty">選一位成員，看他最近在做什麼。</div>';return;}
-  const evs=m.dept?[]:DATA.events.filter(e=>e.by===id||e.to===id).slice(0,4);
+  const evs=DATA.events.filter(e=>who(e.by)===id||(e.to&&who(e.to)===id)).slice(0,4);
+  const stl={working:"工作中",planned:"未加入"}[m.state]||"待命";
   $("card").innerHTML=`<div class="who"><img alt="" src="${avatar(id)}"><div><div class="nm">${esc(m.name)}</div><div class="rl">${esc(m.role)}</div></div></div>
-   <div style="margin-bottom:10px"><span class="pill ${m.state}">${m.state==="working"?"工作中":"待命"}</span><span class="pill">${m.count} ${esc(m.count_label||"筆紀錄")}</span></div>
-   ${m.dept?`<div class="hint" style="margin-bottom:8px">其他部門，不寫交棒紀錄；這裡看的是資料夾最後修改的時間，3 小時內有動就算工作中。</div>`:""}
-   ${m.last?`<div class="item" style="border-color:var(--gold)"><div class="t">最近在做・${esc(m.last.time)}</div><div class="s">${esc(m.last.summary)}</div></div>`:""}
-   ${m.units&&m.units.length?`<div class="hint" style="margin:8px 0 6px">底下的單位</div>`+m.units.map(u=>`<div class="item"><div class="t">${esc(u.time)}</div><div class="s">${esc(u.name)}</div></div>`).join(""):""}
+   <div style="margin-bottom:10px"><span class="pill ${m.state}">${stl}</span><span class="pill">${m.count} ${esc(m.count_label||"筆紀錄")}</span></div>
+   ${m.hats&&m.hats.length?`<div class="hint" style="margin-bottom:6px">一人分飾：${m.hats.map(([h,n])=>esc(h)+" "+n).join("・")}</div>`:""}
+   ${m.last?`<div class="item" style="border-color:var(--gold)"><div class="t">最近在做・${esc(m.last.time)}${m.last.hat?"・以"+esc(m.last.hat)+"身分":""}</div><div class="s">${esc(m.last.summary)}</div></div>`:""}
+   ${m.units&&m.units.length?`<div class="hint" style="margin:8px 0 6px">各部門最近動態（看資料夾修改時間）</div>`+m.units.map(u=>`<div class="item"><div class="t">${esc(u.time)}</div><div class="s">${esc(u.name)}</div></div>`).join(""):""}
    ${m.project?`<div class="item" style="border-color:var(--green)"><div class="t">正在做</div><div class="s">${esc(m.project)}</div></div>`:""}
-   ${m.dept?"":evs.length?`<div class="hint" style="margin:8px 0 6px">和其他人的往來</div>`+evs.map(e=>`<div class="item ${e.type}"><div class="t">${esc(e.time)}・${TYPE_LABEL[e.type]||e.type}・${e.by===id?(e.to?"交給 "+esc(NAMES[e.to]||e.to):"自己"):"來自 "+esc(NAMES[e.by]||e.by)}</div><div class="s">${esc(e.summary)}</div>${files(e.files)}</div>`).join(""):'<div class="empty">還沒有紀錄。</div>'}`;
+   ${evs.length?`<div class="hint" style="margin:8px 0 6px">和其他人的往來</div>`+evs.map(e=>`<div class="item ${e.type}"><div class="t">${esc(e.time)}・${TYPE_LABEL[e.type]||e.type}・${e.by===id?(e.to?"交給 "+esc(NAMES[e.to]||e.to):"自己"):"來自 "+esc(NAMES[e.by]||e.by)}</div><div class="s">${esc(e.summary)}</div>${files(e.files)}</div>`).join(""):'<div class="empty">還沒有紀錄。</div>'}`;
 }
 
 function renderAll(){
@@ -519,7 +539,7 @@ function renderAll(){
   $("st-pending").textContent=d.pending.length; $("st-pending").classList.toggle("alert",d.pending.length>0);
   $("st-working").textContent=d.members.filter(m=>m.state==="working").length+" / "+d.members.length;
   $("st-proj").textContent=d.projects.filter(p=>p.status!=="已發佈").length;
-  $("st-spend").textContent=usd(d.spend.gemini_month_usd);
+  $("st-spend").textContent=d.ai&&d.ai.claude?Math.round(d.ai.claude.week)+"%":"–";
 
   $("pending").innerHTML=d.pending.length?d.pending.map(e=>`<div class="item ${e.type}">
      <div class="t">${esc(e.time)}・${esc(NAMES[e.by]||e.by)}・${TYPE_LABEL[e.type]}</div>
@@ -541,6 +561,7 @@ function renderAll(){
        <div class="cur"><span class="now">${esc(p.current||"—")}</span>${ownerId?`<span class="by"><img alt="" src="${avatar(ownerId)}">${esc(NAMES[ownerId])}</span>`:""}</div>
        ${p.steps.length?`<div class="prog" aria-label="完成 ${p.done} / ${total} 步">${p.steps.map(s=>`<i class="${s.state}" title="${esc(s.label)}"></i>`).join("")}</div>
        <div class="pmeta"><span>完成 ${p.done} / ${total} 步</span>${p.updated?`<span>・更新 ${esc(p.updated.slice(5))}</span>`:""}</div>`:'<div class="empty">status.md 還沒有進度清單。</div>'}
+       ${(p.people||[]).length?`<div class="ppl" title="參與的角色">${p.people.map(x=>`<span class="pp"><img alt="" src="${avatar(x.id)}">${esc(NAMES[x.id]||x.id)}${x.hats.length?`<small>${esc(x.hats.join("、"))}</small>`:""}</span>`).join("")}</div>`:""}
        ${chain(p.events)}
        <details><summary>細節</summary>
          <div class="steps">${p.steps.map(s=>`<span class="${s.state}">${s.state==="done"?"✓":s.state==="doing"?"▶":"・"} ${esc(s.label)}</span>`).join("")}</div>
@@ -568,14 +589,24 @@ function renderAll(){
       return `<details class="fgroup" open><summary><span class="fg-name">${k?esc(k):"其他（沒有指定作品）"}</span>${p?`<span class="st s-${esc(p.status)}">${esc(p.current||p.status)}</span>`:""}<span class="fg-n">${list.length} 則・最近 ${esc(list[0].time.slice(5))}</span></summary>${list.map(e=>msg(e,false)).join("")}</details>`;}).join("");
   }
 
-  const s=d.spend, maxv=Math.max(0.0001,...s.by_day.map(x=>x.usd));
-  $("spend").innerHTML=`<div class="spend-top"><div><div class="hint">本月 Gemini</div><div class="big">${usd(s.gemini_month_usd)}</div><div class="hint">${twd(s.gemini_month_usd)}</div></div>
-     <div><div class="hint">累計</div><div class="px" style="font-size:13px">${usd(s.gemini_total_usd)}</div><div class="hint">${s.gemini_runs} 次讀片</div></div></div>
-     <div class="hint">本月每日花費</div>
-     <div class="bars">${s.by_day.length?s.by_day.map(x=>`<div class="bar" title="${esc(x.day)}：${usd(x.usd)}" style="height:${Math.max(4,x.usd/maxv*100)}%"></div>`).join(""):'<div class="empty">本月還沒有花費。</div>'}</div>
-     <div class="tablewrap"><table><thead><tr><th>時間</th><th>影片</th><th>模式</th><th class="num">秒</th><th class="num">USD</th></tr></thead><tbody>
-     ${s.recent.map(r=>`<tr><td>${esc(r.time.slice(5))}</td><td>${esc(r.source)}</td><td>${esc(r.mode)}</td><td class="num">${esc(r.seconds)}</td><td class="num">${Number(r.usd).toFixed(3)}</td></tr>`).join("")||'<tr><td colspan="5" class="empty">還沒有紀錄。</td></tr>'}
-     </tbody></table></div><div class="hint">${esc(s.note)}</div>`;
+  const A=d.ai||{}, pc=v=>Math.round(Number(v||0))+"%";
+  const qb=(pct,col)=>`<div class="qbar"><i style="width:${Math.max(0,Math.min(100,pct))}%;background:${col}"></i></div>`;
+  let h="";
+  if(A.claude){const c=A.claude;
+    h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("main")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> Claude（Pro）</b><span class="hint">讀取 ${esc(c.read_at.slice(5))}</span></div>
+      <div class="qh"><span>5 小時：已用 ${pc(c.five)}</span><span class="hint">${esc((c.five_reset||"").slice(5))} 重置</span></div>${qb(c.five,"var(--purple)")}
+      <div class="qh"><span>本週：已用 ${pc(c.week)}</span><span class="hint">${esc((c.week_reset||"").slice(5))} 重置</span></div>${qb(c.week,"var(--purple)")}
+      ${(c.split||[]).length?`<div class="hint">本週拆到各單位／專案（佔 Claude 本週用量的比例）</div>`+c.split.map(u=>`<div class="qh" style="margin-top:4px"><span>${esc(u.unit)}</span><span>${u.share}%</span></div>${qb(u.share,"var(--purple)")}${u.projects.map(x=>`<div class="qsub">${esc(x.name)}　${x.share}%</div>`).join("")}`).join(""):""}</div>`;}
+  if(A.antigravity){const g=A.antigravity, gm=g.gemini||{};
+    h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("antigravity")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> 反重力（免費）</b><span class="hint">讀取 ${esc(g.read_at.slice(5))}・累計 ${g.runs||0} 次</span></div>
+      ${gm.five?`<div class="qh"><span>5 小時：剩 ${gm.five.remaining}%</span><span class="hint">${esc(gm.five.reset.slice(5))} 重置</span></div>${qb(100-gm.five.remaining,"var(--teal)")}`:""}
+      ${gm.week?`<div class="qh"><span>本週：剩 ${gm.week.remaining}%</span><span class="hint">${esc(gm.week.reset.slice(5))} 重置</span></div>${qb(100-gm.week.remaining,"var(--teal)")}`:""}</div>`;}
+  const items=(A.aipro&&A.aipro.items)||[];
+  h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("gemini")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> Gemini（Google AI Pro）</b><span class="hint">Lyria・Flow</span></div>
+      ${items.length?items.map(i=>`<div class="qh"><span>${esc(i.item)}</span><span>${esc(i.value)}</span></div>${i.note?`<div class="qsub">${esc(i.note)}</div>`:""}`).join(""):'<div class="hint">還沒讀到額度：看過網頁後由 Claude 填。</div>'}</div>`;
+  if(A.gemini_api) h+=`<div class="qrow"><div class="qh"><b>Gemini API 讀片</b><span class="hint">${esc(A.gemini_api.status)}</span></div><div class="qsub">累計 ${usd(A.gemini_api.total_usd)}（${twd(A.gemini_api.total_usd)}）・${A.gemini_api.runs} 次</div></div>`;
+  h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("codex")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> Codex</b><span class="hint">未加入</span></div></div>`;
+  $("spend").innerHTML=h+'<div class="hint">Claude、Google AI Pro 是月費方案，這裡看的是額度百分比，不是金額。</div>';
 
   RELAY_IDX=null;
   placeTags(); renderCard();
