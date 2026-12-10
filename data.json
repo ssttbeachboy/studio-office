@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 21:43",
+ "generated": "2026-12-10 22:41",
  "members": [
   {
    "id": "owner",
@@ -20,22 +20,22 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 311,
+   "count": 314,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-10 21:43",
-    "summary": "試做01 配樂第二輪 3 版，定 04 Clockwork（120 BPM 穩拍、明確停住）",
+    "time": "2026-12-10 22:41",
+    "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留",
     "hat": "總調度"
    },
    "hats": [
     [
-     "小主管",
+     "總調度",
      105
     ],
     [
-     "總調度",
-     102
+     "小主管",
+     105
     ],
     [
      "音控師",
@@ -53,7 +53,7 @@
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-09 22:41"
+     "time": "2026-12-10 22:41"
     },
     {
      "name": "記帳 APP",
@@ -78,12 +78,12 @@
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
-   "count": 7,
+   "count": 12,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-10 21:43",
-    "summary": "聽：lyria_r2_05_sparse_pulse.m4a"
+    "time": "2026-12-10 22:41",
+    "summary": "看：試做01_v1_按鈕到咖啡.mp4"
    }
   },
   {
@@ -100,7 +100,7 @@
    "id": "flowmusic",
    "name": "Flow Music",
    "role": "Flow Music（AI Pro 附的 Plus）：Lyria 配樂",
-   "state": "working",
+   "state": "idle",
    "count": 6,
    "count_label": "個下載檔",
    "project": null,
@@ -121,6 +121,17 @@
   }
  ],
  "pending": [
+  {
+   "id": "20261210223419-ef67",
+   "time": "2026-12-10 22:34",
+   "type": "decision",
+   "by": "main",
+   "summary": "試做01 改方向：從景點拼接改成『雨後早上，按下按鈕到拿到咖啡』一串動作，配樂用 02",
+   "options": [
+    "A 照新方向粗剪",
+    "B 再討論"
+   ]
+  },
   {
    "id": "20261203213735-88a1",
    "time": "2026-12-03 21:37",
@@ -466,6 +477,47 @@
   }
  ],
  "events": [
+  {
+   "id": "20261210224153-959b",
+   "time": "2026-12-10 22:41",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留",
+   "files": [
+    "02_plans/cuts/試做01_v1_按鈕到咖啡.json",
+    "tools/make_cut.py"
+   ],
+   "tools": [
+    "ffmpeg",
+    "davinci"
+   ]
+  },
+  {
+   "id": "20261210223419-ef67",
+   "time": "2026-12-10 22:34",
+   "type": "decision",
+   "by": "main",
+   "summary": "試做01 改方向：從景點拼接改成『雨後早上，按下按鈕到拿到咖啡』一串動作，配樂用 02",
+   "options": [
+    "A 照新方向粗剪",
+    "B 再討論"
+   ]
+  },
+  {
+   "id": "20261210222430-8801",
+   "time": "2026-12-10 22:24",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "試做01 畫面配樂比較片 5 支（無配樂＋04/05/06/02）",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/"
+   ],
+   "tools": [
+    "ffmpeg"
+   ]
+  },
   {
    "id": "20261210214348-4bc0",
    "time": "2026-12-10 21:43",
@@ -2473,35 +2525,6 @@
    "by": "manager",
    "project": "2026-11-19_墨爾本_手伸出去",
    "summary": "依 E1b 寫 script.md 與各平台文案"
-  },
-  {
-   "id": "20261119135112-4635",
-   "time": "2026-11-19 13:51",
-   "type": "handoff",
-   "by": "editor",
-   "to": "owner",
-   "summary": "「手伸出去」E1b 結尾重剪：袋鼠長鏡頭 5 秒、淡黑、聲音多留 1.5 秒，整支 17.4 秒",
-   "files": [
-    "02_plans/hands_rough/preview/hands_E1b_540.mp4"
-   ]
-  },
-  {
-   "id": "20261119134806-0020",
-   "time": "2026-11-19 13:48",
-   "type": "handoff",
-   "by": "sound",
-   "to": "owner",
-   "summary": "市場錄音乾淨版 87 秒、10 分鐘延長測試完成；素材太短，推測約 1 分鐘一輪聽得出重複",
-   "files": [
-    "02_plans/sound_tests/market"
-   ]
-  },
-  {
-   "id": "20261119134722-4980",
-   "time": "2026-11-19 13:47",
-   "type": "start",
-   "by": "editor",
-   "summary": "「手伸出去」E1 結尾重剪：最後一顆拉長到 4–5 秒、停住後淡出、聲音多留 1.5 秒"
   }
  ],
  "projects": [
@@ -4420,11 +4443,11 @@
    "name": "FFmpeg 剪輯台",
    "desc": "抽圖、粗剪、量響度（Claude 用）",
    "lit": true,
-   "count": 25,
+   "count": 27,
    "users": [
     [
      "main",
-     23
+     25
     ],
     [
      "owner",
@@ -4437,6 +4460,18 @@
    ],
    "recent": [
     {
+     "time": "2026-12-10 22:41",
+     "by": "main",
+     "hat": "總調度",
+     "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留"
+    },
+    {
+     "time": "2026-12-10 22:24",
+     "by": "main",
+     "hat": "總調度",
+     "summary": "試做01 畫面配樂比較片 5 支（無配樂＋04/05/06/02）"
+    },
+    {
      "time": "2026-12-10 21:43",
      "by": "main",
      "hat": "總調度",
@@ -4447,18 +4482,6 @@
      "by": "main",
      "hat": "總調度",
      "summary": "影片流程改分工：Gemini 當眼睛耳朵、Lyria 產配樂、Claude 主控剪輯；上傳方式待定"
-    },
-    {
-     "time": "2026-11-22 20:49",
-     "by": "gemini",
-     "hat": "",
-     "summary": "成品檢查：吵到安靜成立；紙杯聲 Gemini 說偏弱、跟量測不一致；飛機出畫面和手拿杯 Gemini 判斷錯，抽圖確認沒問題"
-    },
-    {
-     "time": "2026-11-22 20:34",
-     "by": "editor",
-     "hat": "剪輯師",
-     "summary": "粗剪 v2：飛機原速飛出畫面，天空停格 1.4 秒淡黑，23.8 秒"
     }
    ]
   },
@@ -4509,15 +4532,25 @@
    "id": "davinci",
    "name": "DaVinci",
    "desc": "S老闆手動細修用，平常關機",
-   "lit": false,
-   "count": 1,
+   "lit": true,
+   "count": 2,
    "users": [
     [
      "owner",
      1
+    ],
+    [
+     "main",
+     1
     ]
    ],
    "recent": [
+    {
+     "time": "2026-12-10 22:41",
+     "by": "main",
+     "hat": "總調度",
+     "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留"
+    },
     {
      "time": "2026-12-03 20:07",
      "by": "owner",
@@ -4660,67 +4693,67 @@
    "split": [
     {
      "unit": "總部",
-     "share": 52.7,
+     "share": 53.5,
      "projects": [
       {
        "name": "總調度",
-       "share": 52.7
+       "share": 53.5
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 45.6,
+     "share": 45.1,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 23.4
+       "share": 26.8
       },
       {
        "name": "未命名對話",
-       "share": 21.6
+       "share": 17.8
       },
       {
        "name": "讀書App部",
-       "share": 0.5
+       "share": 0.4
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 1.1,
+     "share": 0.9,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 1.1
+       "share": 0.9
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 0.6,
+     "share": 0.5,
      "projects": [
       {
        "name": "澳洲素材剪輯",
-       "share": 0.6
+       "share": 0.5
       }
      ]
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-10 21:43",
+   "read_at": "2026-12-10 22:41",
    "gemini": {
     "week": {
-     "remaining": 97,
+     "remaining": 96,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 97,
+     "remaining": 96,
      "reset": "2026-12-11 02:42"
     }
    },
-   "runs": 7
+   "runs": 12
   },
   "aipro": {
    "items": [
