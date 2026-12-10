@@ -38,6 +38,8 @@ button.pbtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--shado
 .office #fx{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:2;cursor:default}
 .tag{position:absolute;z-index:1;transform:translate(-50%,0);font-size:11px;line-height:1.2;padding:2px 5px;background:rgba(20,18,31,.85);border:2px solid var(--line);color:var(--ink);white-space:nowrap;pointer-events:none}
 .tag.working{border-color:var(--green);color:var(--green)}
+.tag.prop{border-color:var(--gold);color:var(--gold)}
+.tag.rug{background:rgba(66,133,244,.85);border-color:#e8edf5;color:#fff}
 .card .who{display:flex;gap:10px;align-items:center;margin-bottom:10px}
 .card img{width:48px;height:48px;image-rendering:pixelated;background:var(--panel2);border:2px solid var(--line)}
 .card .nm{font-weight:700;font-size:16px}
@@ -214,7 +216,7 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin:24px 0 8px}
 
   <div class="grid2">
     <div class="box"><h2>公司層級 <small>每個部門只對總部負責</small></h2><div class="dg"><svg viewBox="0 0 680 450" role="img" aria-label="公司層級圖"><defs><marker id="oa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#9a93b3" stroke-width="1.5"/></marker></defs><rect x="260" y="20" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="39.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="59.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">決定、核准、花錢</text><path d="M340 76V108" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="230" y="108" width="220" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="340.0" y="127.0" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">總部（Claude 幕僚長）</text><text x="340.0" y="147.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">規則、分派、用量</text><path d="M340 164V190M130 190H550M130 190V214M340 190V214M550 190V214" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="40" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="130.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">影音</text><rect x="250" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="340.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">商業</text><rect x="460" y="214" width="180" height="44" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="550.0" y="236.0" fill="#c9f0ea" font-size="14" text-anchor="middle" dominant-baseline="central">APP</text><path d="M60 258V350M60 298H80M60 350H80M270 258V298H290M480 258V402M480 298H500M480 350H500M480 402H500" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="80" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="150.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">旅遊短影音</text><rect x="80" y="330" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="150.0" y="350.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">白噪音</text><rect x="290" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="360.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">商業分析部</text><rect x="500" y="278" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="298.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">股票資料部</text><rect x="500" y="330" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="350.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">讀書 App 部</text><rect x="500" y="382" width="140" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="570.0" y="402.0" fill="#ece6d8" font-size="14" text-anchor="middle" dominant-baseline="central">跑步錶面部</text></svg></div></div>
-    <div class="box"><h2>AI 分工 <small>五個角色，用資料夾交棒</small></h2><div class="dg"><svg viewBox="0 0 680 470" role="img" aria-label="Claude、Gemini、反重力、Codex 的分工與資料夾"><rect x="260" y="20" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="38.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="58.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">決定、核准、花錢</text><path d="M340 76V108" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="190" y="108" width="300" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="340.0" y="126.0" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Claude（總調度）</text><text x="340.0" y="146.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">整合・腳本・剪輯・文字・FFmpeg</text><path d="M340 164V190M110 190H570M110 190V214M340 190V214M570 190V214" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="214" width="180" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="110.0" y="232.0" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Gemini</text><text x="110.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">AI Pro：Lyria・Flow</text><rect x="250" y="214" width="180" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="340.0" y="232.0" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">反重力</text><text x="340.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">第一次看的觀眾</text><rect x="480" y="214" width="180" height="56" fill="#4a2a22" stroke="#e5534b" stroke-width="2" stroke-dasharray="6 4"/><text x="570.0" y="232.0" fill="#f7d3c9" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Codex（未加入）</text><text x="570.0" y="252.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">審程式・第二意見</text><path d="M110 270V300M340 270V300M570 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="110.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/AI下載素材</text><rect x="250" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/反重力的分析</text><rect x="480" y="300" width="180" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2" stroke-dasharray="6 4"/><text x="570.0" y="320.0" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">requests → inbox</text><rect x="20" y="366" width="640" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="384.0" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">共用/：拍攝素材・風格素材（唯讀）・剪輯版本（給反重力看）</text><text x="340.0" y="404.0" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">studio＝Claude 的家　studio_anti＝反重力的家（沙盒，讀不到 studio）</text><text x="340" y="452" fill="#9a93b3" font-size="12" text-anchor="middle">Gemini API 讀片 2026-12-09 起停用・小主管、剪輯師等都是 Claude 一人分飾</text></svg></div></div>
+    <div class="box"><h2>AI 分工 <small>六個角色，用資料夾交棒</small></h2><div class="dg"><svg viewBox="0 0 680 470" role="img" aria-label="S老闆、Claude、反重力、Flow、Flow Music、Codex 的分工與資料夾"><rect x="260" y="20" width="160" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="38" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">S老闆</text><text x="340.0" y="58" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">決定・核准・DaVinci 細修</text><path d="M340 76V108" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="190" y="108" width="300" height="56" fill="#3a2f5c" stroke="#a97bd6" stroke-width="2"/><text x="340.0" y="126" fill="#e4d4f7" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Claude（總調度）</text><text x="340.0" y="146" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">整合・腳本・剪輯・文字・FFmpeg・Chrome</text><path d="M340 164V190M91 190H589M91 190V214M257 190V214M423 190V214M589 190V214" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="214" width="142" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="91.0" y="232" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">反重力</text><text x="91.0" y="252" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">第一次看的觀眾</text><rect x="186" y="214" width="142" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="257.0" y="232" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Flow</text><text x="257.0" y="252" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">補畫面（低佔比）</text><rect x="352" y="214" width="142" height="56" fill="#1e3d3a" stroke="#3fb6a8" stroke-width="2"/><text x="423.0" y="232" fill="#c9f0ea" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Flow Music</text><text x="423.0" y="252" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">Lyria 配樂</text><rect x="518" y="214" width="142" height="56" fill="#4a2a22" stroke="#e5534b" stroke-width="2" stroke-dasharray="6 4"/><text x="589.0" y="232" fill="#f7d3c9" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">Codex（未加入）</text><text x="589.0" y="252" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">審程式・第二意見</text><path d="M91 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><path d="M257 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><path d="M423 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><path d="M589 270V300" stroke="#9a93b3" stroke-width="1.5" fill="none"/><rect x="20" y="300" width="142" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="91.0" y="320" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/反重力的分析</text><rect x="186" y="300" width="308" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340.0" y="320" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">共用/AI下載素材</text><rect x="518" y="300" width="142" height="40" fill="#2a2640" stroke="#3d3758" stroke-width="2" stroke-dasharray="6 4"/><text x="589.0" y="320" fill="#ece6d8" font-size="13" text-anchor="middle" dominant-baseline="central">requests → inbox</text><rect x="20" y="366" width="640" height="56" fill="#2a2640" stroke="#3d3758" stroke-width="2"/><text x="340" y="384" fill="#ece6d8" font-size="15" font-weight="600" text-anchor="middle" dominant-baseline="central">共用/：拍攝素材・風格素材（唯讀）・剪輯版本（給反重力看）</text><text x="340" y="404" fill="#9a93b3" font-size="12" text-anchor="middle" dominant-baseline="central">studio＝Claude 的家　studio_anti＝反重力的家（沙盒，讀不到 studio）</text><text x="340" y="452" fill="#9a93b3" font-size="12" text-anchor="middle">反重力、Flow、Flow Music 同一個 Google AI Pro 帳號・小主管、剪輯師等都是 Claude 一人分飾</text></svg></div></div>
   </div>
 
   <footer>這個頁面只顯示進度，核准一律在 Claude App 進行。</footer>
@@ -224,7 +226,7 @@ footer{color:var(--dim);font-size:12px;text-align:center;margin:24px 0 8px}
 (function(){
 "use strict";
 const TWD = 32; // 約略匯率，只用於顯示
-const NAMES = {owner:"S老闆", main:"Claude", gemini:"Gemini", antigravity:"反重力", codex:"Codex", manager:"小主管", editor:"剪輯師", sound:"音控師", analyst:"數據分析師", reviewer:"審稿員", biz:"商業分析", engineer:"工程師"};
+const NAMES = {owner:"S老闆", main:"Claude", gemini:"Gemini", antigravity:"反重力", flow:"Flow", flowmusic:"Flow Music", codex:"Codex", ffmpeg:"FFmpeg", chrome:"Chrome", davinci:"DaVinci", manager:"小主管", editor:"剪輯師", sound:"音控師", analyst:"數據分析師", reviewer:"審稿員", biz:"商業分析", engineer:"工程師"};
 const HAT_IDS = ["manager","editor","sound","analyst","reviewer","biz","engineer"];   // 都是 Claude 一人分飾
 const who = id => HAT_IDS.includes(id) ? "main" : id;
 const TYPE_LABEL = {start:"開始", handoff:"交棒", report:"報告", decision:"待決定", request:"待處理", resolve:"已決定", approval:"核准", note:"紀錄"};
@@ -238,14 +240,21 @@ const PAL = {
   white:"#ece6d8", grey:"#a7a3b8", cyan:"#68e0e6", red:"#e5534b", gold:"#f2c14e"
 };
 const PEOPLE = {
-  main:  {hair:"#4a3528", shirt:"#d97757", x:84,  y:54, screen:"chat", coffee:"#f2c14e"},   // Claude
-  owner: {hair:"#1f1a17", shirt:"#2f4a7a", x:144, y:54, screen:"doc",  coffee:"#ece6d8"}    // S老闆
+  main:  {hair:"#4a3528", shirt:"#d97757", x:58,  y:54},    // Claude：後排長桌，三台螢幕
+  owner: {hair:"#1f1a17", shirt:"#2f4a7a", x:152, y:54}     // S老闆：雷朋眼鏡、手機
 };
+/* 三個 Google 機器人：同色系，靠配件分辨 */
+const GBOT = {head:"#e8edf5", body:"#4a7bd8", dark:"#33589e"};
 const ROBOTS = {
-  gemini:      {x:34,  y:96, head:"#b9bfcc", body:"#8e95a6", dark:"#7d8596", eye:"#68e0e6", screen:"eye",  plant:"cactus"},
-  antigravity: {x:104, y:96, head:"#bfe6dc", body:"#3fb6a8", dark:"#2a7f76", eye:"#f2c14e", screen:"wave", plant:"small"}
+  antigravity: Object.assign({x:52, y:94, eye:"#8ab4f8"}, GBOT),   // 沙發、耳機、看電視
+  flow:        Object.assign({x:108,y:88, eye:"#81c995"}, GBOT),   // 站在畫架旁＋攝影機
+  flowmusic:   Object.assign({x:156,y:86, eye:"#fdd663"}, GBOT)    // 鋼琴
 };
-const CODEX = {x:174, y:96};     // 空位：未來加入
+const GEMINI_LOOK = {head:"#b9bfcc", body:"#8e95a6", dark:"#7d8596", eye:"#68e0e6"};   // 只用在舊紀錄的頭像
+const CODEX = {x:196, y:96};     // 空位：未來加入
+/* Claude 的分身＝帽子 */
+const HAT_OF = {"小主管":"cap","剪輯師":"beret","音控師":"phones","審稿員":"glasses","數據分析師":"beanie","商業分析部":"gold","APP 開發":"grey"};
+const PROPS = {ffmpeg:[120,60,14,20], chrome:[134,54,15,26], davinci:[188,52,36,26]};   // 點擊範圍
 const HEAD = [
 "..HHHHHH..",
 ".HHHHHHHH.",
@@ -277,6 +286,20 @@ function drawPerson(c,id,x,y,frame,working){
   if(id==="engineer"){R(c,x+3,y+8,1,2,PAL.grey);R(c,x+6,y+8,1,2,PAL.grey);}
   if(id==="manager"){R(c,x+4,y+8,2,1,PAL.red);R(c,x+4,y+9,2,2,"#b8403a");R(c,x+2,y+7,1,1,PAL.white);R(c,x+7,y+7,1,1,PAL.white);}
   if(id==="analyst"){R(c,x+1,y+7,1,4,"#256f68");R(c,x+8,y+7,1,4,"#256f68");}
+}
+function drawHat(c,kind,x,y){                    // x,y＝頭的左上角
+  if(kind==="cap"){R(c,x+1,y-1,8,2,PAL.red);R(c,x+1,y+1,9,1,"#b8403a");}
+  else if(kind==="beret"){R(c,x,y-1,9,2,PAL.K);R(c,x+4,y-2,1,1,PAL.K);}
+  else if(kind==="phones"){R(c,x+2,y-1,6,1,PAL.K);R(c,x+1,y,1,1,PAL.K);R(c,x+8,y,1,1,PAL.K);R(c,x,y+2,2,3,PAL.K);R(c,x+8,y+2,2,3,PAL.K);R(c,x,y+3,1,1,PAL.red);R(c,x+9,y+3,1,1,PAL.red);}
+  else if(kind==="glasses"){R(c,x+2,y+3,3,1,PAL.K);R(c,x+5,y+3,3,1,PAL.K);R(c,x+3,y+3,1,1,PAL.white);R(c,x+6,y+3,1,1,PAL.white);}
+  else if(kind==="beanie"){R(c,x+1,y-1,8,3,"#3fb6a8");R(c,x+1,y+1,8,1,"#256f68");R(c,x+4,y-2,2,1,PAL.white);}
+  else if(kind==="gold"){R(c,x+1,y-1,8,2,PAL.gold);R(c,x+1,y+1,9,1,"#c9962e");}
+  else if(kind==="grey"){R(c,x+1,y-1,8,3,"#8a879a");R(c,x+1,y+1,8,1,"#6d6a80");}
+}
+function drawHatRack(c,x,worn,frame){           // 帽架：沒戴的帽子掛著
+  R(c,x,56,2,24,"#6b4a2d"); R(c,x-4,80,10,2,"#5a3b25"); R(c,x-3,56,8,1,"#6b4a2d");
+  const hang=[["cap",x-5,58],["beret",x+3,58],["beanie",x-5,65],["phones",x+3,66]];
+  hang.forEach(([k,hx,hy])=>{ if(k!==worn){ if(k==="phones"){R(c,hx,hy,6,1,PAL.K);R(c,hx,hy+1,1,3,PAL.K);R(c,hx+5,hy+1,1,3,PAL.K);} else drawHat(c,k,hx-1,hy+1);} });
 }
 function drawCoffee(c,x,y,col,frame){            // 桌上的咖啡，會冒熱氣
   R(c,x,y,3,3,col); R(c,x+3,y+1,1,1,col); R(c,x,y,3,1,"#5a3a22");
@@ -350,22 +373,84 @@ function drawRobot(c,x,y,frame,working,r){       // Gemini、反重力：人形�
   const sc=working?(frame%6):0; R(c,x+2+(sc>3?6-sc:sc),y+3+bob,2,1,eye); R(c,x+6-(sc>3?6-sc:sc),y+3+bob,1,1,eye);   // 掃描的眼睛
   R(c,x,y+5+bob,1,2,r.dark); R(c,x+9,y+5+bob,1,2,r.dark);                                                    // 耳朵
 }
-function drawBot(c,id,frame,working){
-  const r=ROBOTS[id], {x,y}=r;
-  drawRobot(c,x+3,y,frame,working,r);
-  R(c,x-2,y+10,32,3,PAL.deskTop); R(c,x-2,y+13,32,9,PAL.deskFront); R(c,x-2,y+13,32,1,PAL.deskDark);
-  const o=working?(frame%2):0; R(c,x+4+o,y+10,2,1,r.head); R(c,x+10-o,y+10,2,1,r.head);                      // 金屬手
-  drawMonitor(c,x,y,r.screen,frame,working);
-  drawPlant(c,x-1,y+10,r.plant,frame);
+function drawPhones(c,x,y){R(c,x+1,y,8,1,PAL.K);R(c,x,y+1,1,1,PAL.K);R(c,x+9,y+1,1,1,PAL.K);R(c,x-1,y+3,2,3,PAL.K);R(c,x+9,y+3,2,3,PAL.K);}
+function drawLongDesk(c,x,y,w){R(c,x,y+10,w,3,PAL.deskTop);R(c,x,y+13,w,9,PAL.deskFront);R(c,x,y+13,w,1,PAL.deskDark);R(c,x+3,y+15,10,5,PAL.deskDark);R(c,x+4,y+16,8,1,PAL.deskTop);R(c,x+w-13,y+15,10,5,PAL.deskDark);R(c,x+w-12,y+16,8,1,PAL.deskTop);}
+function drawClaudeDesk(c,frame,w,away,hat){
+  const p=PEOPLE.main;
+  if(!away){drawPerson(c,"main",p.x+3,p.y,frame,w); if(hat) drawHat(c,hat,p.x+3,p.y+((w&&frame%2)?1:0));}
+  drawLongDesk(c,p.x-4,p.y,62);
+  [["chat",0],["code",12],["film",24]].forEach(([k,o])=>drawMonitor(c,p.x-3+o,p.y,k,frame+o,w&&!away));   // 三台螢幕
+  drawCoffee(c,p.x-3,p.y+7,"#f2c14e",frame); if(!away) drawHands(c,p.x+3,p.y,frame,w);
+}
+function drawOwnerDesk(c,frame,w,away){
+  const p=PEOPLE.owner;
+  if(!away) drawPerson(c,"owner",p.x+3,p.y,frame,w);
+  drawDesk(c,p.x,p.y); if(!away) drawHands(c,p.x+3,p.y,frame,w);
+  const gx=p.x+16,gy=p.y+8;                                                   // 雷朋眼鏡
+  R(c,gx,gy,4,2,PAL.K);R(c,gx+5,gy,4,2,PAL.K);R(c,gx+4,gy,1,1,PAL.K);R(c,gx+1,gy,1,1,"#3a4a5a");R(c,gx+6,gy,1,1,"#3a4a5a");
+  R(c,p.x+22,p.y+4,4,6,"#2a2a3a"); R(c,p.x+23,p.y+5,2,4,(w&&frame%4<2)?PAL.cyan:"#3d4a5f");   // 手機
+  drawCoffee(c,p.x-1,p.y+7,"#ece6d8",frame);
+}
+function drawProps(c,frame,lit){
+  // FFmpeg 剪輯台＋Chrome 螢幕（推車，Claude 旁邊）
+  R(c,120,68,29,3,"#8a8898"); R(c,120,71,29,1,"#5f5d6e"); R(c,121,72,1,8,"#5f5d6e"); R(c,147,72,1,8,"#5f5d6e"); R(c,121,78,27,1,"#5f5d6e");
+  R(c,121,62,13,6,"#2e2a3f");
+  if(lit.ffmpeg){const cols=["#e5534b","#f2c14e","#5aa9e6","#6cc070"];for(let i=0;i<4;i++)R(c,122+i*3,63,2,2,cols[(i+frame)%4]);R(c,122,66,11,1,"#000");R(c,122+(frame%11),66,1,1,PAL.white);R(c,132,62,1,1,frame%2?PAL.red:"#3a1414");}
+  else {R(c,122,63,11,2,"#3a3552");R(c,122,66,11,1,"#3a3552");}
+  R(c,136,56,12,9,PAL.mon); R(c,140,65,3,3,PAL.stand);
+  if(lit.chrome){R(c,137,57,10,7,"#f1f3f4");R(c,137,57,10,1,"#dadce0");R(c,138,59,2,2,"#ea4335");R(c,140,59,2,2,"#fbbc04");R(c,138,61,2,2,"#34a853");R(c,140,61,2,2,"#4285f4");R(c,143,59,3,1,"#9aa0a6");R(c,143,61,3,1,"#9aa0a6");}
+  else {R(c,137,57,10,7,"#22203a");R(c,138,58,2,1,"#34315a");}
+  // DaVinci 工作站（S老闆旁邊，平常關機）
+  drawDesk(c,192,54); R(c,195,53,22,12,PAL.mon); R(c,204,65,4,1,PAL.stand); R(c,201,66,10,1,PAL.stand);
+  if(lit.davinci){R(c,196,54,20,10,"#1b1b22");[["#e5534b",198],["#6cc070",204],["#5aa9e6",210]].forEach(([col,cx])=>{R(c,cx,56,4,4,"#2c2c36");R(c,cx+1,57,2,2,col);});R(c,197,61,18,2,"#3a3a48");R(c,197+(frame%17),61,1,2,PAL.gold);}
+  else {R(c,196,54,20,10,"#22203a");R(c,197,55,3,1,"#34315a");}
+  R(c,198,66,4,2,"#3a3552"); R(c,214,63,2,2,lit.davinci?PAL.green:"#5a3a3a");   // 鍵盤、電源燈
+}
+function drawRug(c){                               // Google AI Pro 地毯
+  R(c,8,112,208,30,"#e9eef7"); R(c,10,114,204,26,"#d6deee");
+  const g=["#4285f4","#ea4335","#fbbc04","#34a853"];
+  for(let x=8;x<216;x+=8) R(c,x,112,8,2,g[(x>>3)%4]);
+  for(let x=8;x<216;x+=8) R(c,x,140,8,2,g[((x>>3)+2)%4]);
+}
+function drawAntigravity(c,frame,w){
+  const r=ROBOTS.antigravity;
+  R(c,10,106,28,10,"#6b4a2d"); R(c,11,108,26,1,"#5a3b25"); R(c,22,110,4,2,"#8a6038");     // 電視櫃
+  R(c,12,90,24,16,"#1a1826"); R(c,22,106,4,0,"#1a1826");
+  if(w){R(c,13,91,22,14,"#0f1a33");R(c,13,99,22,6,"#2a4a6a");for(let i=0;i<22;i+=2){const h=1+((i*5+frame*3)%4);R(c,13+i,99-h,1,h,"#8ab4f8");} R(c,17,93,4,3,"#f2c14e");}
+  else {R(c,13,91,22,14,"#22203a");R(c,14,92,4,1,"#34315a");}
+  R(c,40,98,36,10,"#7a4e6a"); R(c,40,98,36,2,"#8f5f7e");                                     // 沙發靠背
+  drawRobot(c,r.x,r.y,frame,w,r); drawPhones(c,r.x,r.y+1);
+  R(c,38,106,40,8,"#8f5f7e"); R(c,38,106,40,1,"#a8739a"); R(c,38,104,5,12,"#7a4e6a"); R(c,73,104,5,12,"#7a4e6a"); R(c,40,114,3,2,"#4a2e3e"); R(c,73,114,3,2,"#4a2e3e");
+}
+function drawFlow(c,frame,w){
+  const r=ROBOTS.flow;
+  R(c,94,108,1,4,"#6b4a2d"); R(c,104,108,1,4,"#6b4a2d"); R(c,99,84,1,28,"#6b4a2d");          // 畫架
+  R(c,92,86,15,13,"#f7f3ea"); R(c,92,98,15,1,"#a77c4f");
+  R(c,93,92,13,6,"#a9d2f0"); R(c,93,95,13,3,"#6cc070"); R(c,100,88,3,3,w&&frame%4<2?PAL.gold:"#e0c070");
+  if(w){R(c,93+(frame%12),89,1,1,"#4285f4");}
+  drawRobot(c,r.x,r.y,frame,w,r);
+  R(c,r.x+2,r.y+12,2,6,r.dark); R(c,r.x+6,r.y+12,2,6,r.dark); R(c,r.x+1,r.y+18,3,1,PAL.K); R(c,r.x+6,r.y+18,3,1,PAL.K);   // 站著
+  R(c,r.x-1,r.y+8,1,3,r.head);                                                               // 拿筆的手
+  R(c,128,98,1,14,"#3a3a48"); R(c,124,110,1,2,"#3a3a48"); R(c,132,110,1,2,"#3a3a48"); R(c,125,106,7,1,"#3a3a48");   // 腳架
+  R(c,123,92,10,6,"#2e2a3f"); R(c,121,93,3,4,"#4a4a5a"); R(c,128,91,3,1,"#2e2a3f"); R(c,131,94,1,1,w&&frame%2?PAL.red:"#5a3a3a");   // 攝影機
+}
+function drawFlowMusic(c,frame,w){
+  const r=ROBOTS.flowmusic;
+  drawRobot(c,r.x,r.y,frame,w,r);
+  R(c,144,96,34,18,"#2b2233"); R(c,144,96,34,2,"#3e3248"); R(c,146,99,30,2,"#1a1424");          // 直立鋼琴
+  R(c,145,101,32,3,PAL.white); for(let i=0;i<32;i+=3) if(i%7!==3) R(c,146+i,101,1,2,PAL.K);    // 琴鍵
+  if(w){const k=(frame*5)%30; R(c,146+k,101,2,3,"#fdd663");}
+  R(c,146,114,2,2,"#1a1424"); R(c,174,114,2,2,"#1a1424");
+  if(w){for(let i=0;i<3;i++){const t=(frame+i*5)%15, nx=172+i*5+(t%2), ny=92-t; if(t<12){R(c,nx,ny,2,2,["#4285f4","#ea4335","#34a853"][i]);R(c,nx+1,ny-3,1,3,["#4285f4","#ea4335","#34a853"][i]);}}}   // 音符
 }
 function drawCodex(c,frame){                       // 還沒報到：空桌子＋紙箱
   const {x,y}=CODEX;
   drawDesk(c,x,y); drawMonitor(c,x,y,"",frame,false);
   R(c,x+1,y+2,12,8,"#c9a476"); R(c,x+1,y+2,12,1,"#a77c4f"); R(c,x+6,y+2,2,8,"#e2c69c");
 }
-/* 每位成員桌前的站位（腳的位置）。main＝左側門口，owner＝牆上的待決信箱下方 */
-const SPOT={main:[98,82],owner:[158,82],gemini:[48,124],antigravity:[118,124],codex:[188,124]};
-const AISLE=68;   // 三排桌子之間共同的空隙
+/* 每位成員前面的站位（腳的位置）：交棒時走過去 */
+const SPOT={main:[64,82],owner:[160,82],antigravity:[58,124],flow:[116,116],flowmusic:[160,124],codex:[210,124]};
+const AISLE=88;   // 前後排之間的走道
 function along(pts,f){
   const seg=[];let tot=0; for(let i=1;i<pts.length;i++){const l=Math.abs(pts[i][0]-pts[i-1][0])+Math.abs(pts[i][1]-pts[i-1][1]);seg.push(l);tot+=l;}
   let d=f*tot; for(let i=0;i<seg.length;i++){ if(d<=seg[i]||i===seg.length-1){const p=seg[i]?Math.min(1,d/seg[i]):1; const a=pts[i],b=pts[i+1]; return [a[0]+(b[0]-a[0])*p, a[1]+(b[1]-a[1])*p, Math.sign(b[0]-a[0])||1]; } d-=seg[i]; }
@@ -428,18 +513,16 @@ function drawRoom(c,frame,pending){
   R(c,206,12,34,26,"#6b4a2d"); R(c,208,14,30,22,"#8a6038"); R(c,210,16,26,10,"#2a1e14");
   const n=Math.min(99,pending||0); const ns=String(n); text3x5(c,ns,223-ns.length*2,19,n?PAL.gold:"#5a4a3a");
   R(c,212,29,22,2,PAL.gold); if(n&&frame%2) R(c,236,12,3,3,PAL.red);
-  drawPlant(c,101,0,"hang",frame); drawPlant(c,195,0,"hang",frame); drawPlant(c,150,0,"hang",frame);
-  drawPlant(c,40,80,"big",frame); drawPlant(c,196,80,"big",frame);
-  drawPlant(c,4,142,"small",frame); drawPlant(c,242,142,"small",frame); drawPlant(c,4,90,"small",frame);
-  R(c,236,74,12,12,PAL.pot); R(c,238,86,8,2,"#8a4a36"); R(c,233,60,6,8,PAL.plant); R(c,241,56,7,10,PAL.plant2); R(c,237,52,5,10,PAL.plant);
+  drawPlant(c,101,0,"hang",frame); drawPlant(c,150,0,"hang",frame);
+  drawPlant(c,234,82,"big",frame); drawPlant(c,242,142,"small",frame); drawPlant(c,226,142,"cactus",frame);
+  drawRug(c);
 }
 
 const cv=document.getElementById("cv"), ctx=cv.getContext("2d");
 const fx=document.getElementById("fx"), fctx=fx.getContext("2d");   // 走動的人畫在名牌上面這一層
 let DATA=null, frame=0, tick=0, selected="main", RELAY_IDX=null;
 const HIT={};
-Object.entries(PEOPLE).forEach(([id,p])=>HIT[id]=p.standing?[SPOT[id][0]-7,SPOT[id][1]-18,14,20]:[p.x-2,p.y-3,32,25]);
-Object.entries(ROBOTS).forEach(([id,r])=>HIT[id]=[r.x-2,r.y-3,32,25]); HIT.codex=[CODEX.x-2,CODEX.y-3,32,25];
+Object.assign(HIT,{main:[54,52,62,26],owner:[150,52,34,26],antigravity:[8,88,70,28],flow:[90,84,44,30],flowmusic:[144,84,36,32],codex:[194,94,34,26]},PROPS);
 
 function memberState(id){ if(!DATA) return "idle"; const m=DATA.members.find(m=>m.id===id); return m?m.state:"idle"; }
 function recent(id){ if(!DATA) return false; const m=DATA.members.find(m=>m.id===id); if(!m||!m.last) return false; return (Date.now()-new Date(m.last.time.replace(" ","T")).getTime())<24*3600e3; }
@@ -450,26 +533,23 @@ function render(t){
   const rels=relayList(), ri=rels.length?Math.floor(tick/1000/CYCLE)%rels.length:-1;
   if(ri!==RELAY_IDX){RELAY_IDX=ri; showRelay(rels[ri]);}
   const wk=walkerFor(rels[ri],tick);
-  Object.keys(PEOPLE).forEach(id=>{
-    const p=PEOPLE[id], w=memberState(id)==="working", away=wk&&wk.id===id;
-    if(p.standing){ if(!away) drawWalker(ctx,id,SPOT[id][0],SPOT[id][1],frame,1,false,true);
-      if(!away){ if(wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2) drawBubble(ctx,SPOT[id][0]+4,SPOT[id][1]-28,frame,"dots"); else if(w) drawBubble(ctx,SPOT[id][0]+4,SPOT[id][1]-28,frame,"dots"); }
-      if(selected===id) R(ctx,SPOT[id][0]-7,SPOT[id][1]+1,14,1,PAL.gold);
-      return; }
-    if(!away) drawPerson(ctx,id,p.x+3,p.y,frame,w);
-    drawDesk(ctx,p.x,p.y); if(p.coffee) drawCoffee(ctx,p.x-1,p.y+7,p.coffee,frame); if(!away) drawHands(ctx,p.x+3,p.y,frame,w); drawMonitor(ctx,p.x,p.y,p.screen,frame,w&&!away);
-    if(!away){ if(wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2) drawBubble(ctx,p.x+12,p.y-10,frame,"dots");
-      else if(w) drawBubble(ctx,p.x+12,p.y-10,frame,"dots"); else if(recent(id)&&!wk) drawBubble(ctx,p.x+12,p.y-10,frame,"bang"); }
-    if(selected===id){R(ctx,p.x-3,p.y+23,34,1,PAL.gold);}
+  const away=id=>wk&&wk.id===id, talk=id=>wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2;
+  const lit={}; ((DATA&&DATA.tools)||[]).forEach(t=>lit[t.id]=t.lit);
+  const mm=DATA&&DATA.members.find(m=>m.id==="main"), hat=mm&&mm.last?HAT_OF[mm.last.hat]:null;
+  drawHatRack(ctx,48,hat,frame);
+  drawClaudeDesk(ctx,frame,memberState("main")==="working",away("main"),hat);
+  drawProps(ctx,frame,lit);
+  drawOwnerDesk(ctx,frame,memberState("owner")==="working",away("owner"));
+  drawAntigravity(ctx,frame,memberState("antigravity")==="working");
+  drawFlow(ctx,frame,memberState("flow")==="working");
+  drawFlowMusic(ctx,frame,memberState("flowmusic")==="working");
+  drawCodex(ctx,frame);
+  const BUB={main:[70,44],owner:[166,44],antigravity:[60,82],flow:[116,76],flowmusic:[178,80],codex:[208,84]};
+  Object.entries(BUB).forEach(([id,[bx,by]])=>{
+    if(away(id)) return; const w=memberState(id)==="working";
+    if(talk(id)||w) drawBubble(ctx,bx,by,frame,"dots"); else if(recent(id)&&!wk) drawBubble(ctx,bx,by,frame,"bang");
   });
-  Object.keys(ROBOTS).forEach(id=>{
-    const r=ROBOTS[id], w=memberState(id)==="working"; drawBot(ctx,id,frame,w);
-    if(wk&&wk.phase==="talk"&&wk.other===id&&(frame>>2)%2) drawBubble(ctx,r.x+12,r.y-10,frame,"dots");
-    else if(w) drawBubble(ctx,r.x+12,r.y-10,frame,"dots"); else if(recent(id)) drawBubble(ctx,r.x+12,r.y-10,frame,"bang");
-    if(selected===id) R(ctx,r.x-3,r.y+23,34,1,PAL.gold);
-  });
-  drawCodex(ctx,frame); if(selected==="codex") R(ctx,CODEX.x-3,CODEX.y+23,34,1,PAL.gold);
-  R(ctx,4,96,14,22,"#2a2238"); R(ctx,5,97,12,21,"#5a4632"); R(ctx,14,107,2,2,PAL.gold);   // 左側門口（Claude 助理所在）
+  if(selected&&HIT[selected]){const [hx,hy,hw,hh]=HIT[selected]; R(ctx,hx,hy+hh,hw,1,PAL.gold);}
   fctx.clearRect(0,0,256,144);
   if(wk){ drawWalker(fctx,wk.id,wk.x,wk.y,frame,wk.dir,wk.phase!=="talk",wk.carry);
     if(wk.phase==="talk"&&!((frame>>2)%2)) drawBubble(fctx,Math.round(wk.x)-2,Math.round(wk.y)-28,frame,"doc"); }
@@ -479,10 +559,11 @@ function render(t){
 function placeTags(){
   const office=document.getElementById("office");
   office.querySelectorAll(".tag").forEach(n=>n.remove());
-  const add=(id,x,y)=>{const s=document.createElement("span");s.className="tag"+(memberState(id)==="working"?" working":"");s.textContent=NAMES[id];s.style.left=(x/256*100)+"%";s.style.top=(y/144*100)+"%";office.appendChild(s);};
-  Object.entries(PEOPLE).forEach(([id,p])=>p.standing?add(id,SPOT[id][0],SPOT[id][1]+2):add(id,p.x+14,p.y+13));   // 名牌貼在桌子正面；站著的貼在腳下
-  Object.entries(ROBOTS).forEach(([id,r])=>add(id,r.x+14,r.y+13)); add("codex",CODEX.x+14,CODEX.y+13);
-  const s=document.createElement("span");s.className="tag";s.textContent="待決信箱";s.style.left=(223/256*100)+"%";s.style.top=(39/144*100)+"%";office.appendChild(s);
+  const add=(txt,x,y,cls)=>{const s=document.createElement("span");s.className="tag"+(cls?" "+cls:"");s.textContent=txt;s.style.left=(x/256*100)+"%";s.style.top=(y/144*100)+"%";office.appendChild(s);};
+  const TAG={main:[86,67],owner:[166,67],antigravity:[58,116],flow:[112,107],flowmusic:[161,116],codex:[210,109]};
+  Object.entries(TAG).forEach(([id,[x,y]])=>add(NAMES[id],x,y,memberState(id)==="working"?"working":""));
+  ((DATA&&DATA.tools)||[]).filter(t=>t.lit).forEach(t=>{const [x,y,w]=PROPS[t.id]; add(NAMES[t.id],x+w/2,y-8,"prop");});
+  add("待決信箱",223,39); add("Google AI Pro",112,132,"rug");
 }
 
 cv.addEventListener("click",e=>{
@@ -499,7 +580,11 @@ function avatar(id){
   const c=document.createElement("canvas"); c.width=16; c.height=16; const g=c.getContext("2d");
   g.fillStyle="#2a2640"; g.fillRect(0,0,16,16);
   if(PEOPLE[id]&&id!=="main") drawPerson(g,id,3,3,0,false);
-  else if(ROBOTS[id]){drawRobot(g,3,3,0,true,ROBOTS[id]);}
+  else if(ROBOTS[id]){drawRobot(g,3,3,0,true,ROBOTS[id]); if(id==="antigravity") drawPhones(g,3,4); if(id==="flowmusic"){R(g,12,2,2,2,"#ea4335");R(g,13,0,1,2,"#ea4335");} if(id==="flow"){R(g,0,9,3,4,"#2e2a3f");}}
+  else if(id==="gemini"){drawRobot(g,3,3,0,true,GEMINI_LOOK);}
+  else if(id==="ffmpeg"){R(g,1,4,14,8,PAL.K);["#e5534b","#f2c14e","#5aa9e6","#6cc070"].forEach((col,i)=>R(g,2+i*3,6,2,4,col));}
+  else if(id==="chrome"){R(g,4,4,8,8,"#ea4335");R(g,4,8,4,4,"#34a853");R(g,8,8,4,4,"#fbbc04");R(g,6,6,4,4,"#fff");R(g,7,7,2,2,"#4285f4");}
+  else if(id==="davinci"){R(g,1,3,14,10,"#1b1b22");R(g,2,6,3,3,"#e5534b");R(g,6,6,3,3,"#6cc070");R(g,10,6,3,3,"#5aa9e6");}
   else if(id==="codex"){R(g,3,5,10,8,"#c9a476");R(g,3,5,10,1,"#a77c4f");R(g,7,5,2,8,"#e2c69c");}
   else if(id==="main"){R(g,2,3,12,8,"#e0823d");R(g,4,11,3,2,"#e0823d");R(g,4,6,2,2,PAL.white);R(g,7,6,2,2,PAL.white);R(g,10,6,2,2,PAL.white);}
   else {R(g,4,3,8,3,PAL.gold);R(g,4,6,8,6,PAL.skin);R(g,6,8,1,1,PAL.eye);R(g,9,8,1,1,PAL.eye);R(g,3,12,10,4,"#e0823d");}
@@ -521,6 +606,14 @@ function renderTabs(){
 function renderCard(){
   renderTabs();
   const id=selected, m=DATA&&DATA.members.find(x=>x.id===id);
+  const tl=DATA&&(DATA.tools||[]).find(x=>x.id===id);
+  if(tl){
+    $("card").innerHTML=`<div class="who"><img alt="" src="${avatar(id)}"><div><div class="nm">${esc(tl.name)}</div><div class="rl">道具・${esc(tl.desc)}</div></div></div>
+     <div style="margin-bottom:10px"><span class="pill ${tl.lit?"working":"idle"}">${tl.lit?"使用中（12 小時內用過）":"沒在用"}</span><span class="pill">${tl.count} 次</span></div>
+     ${tl.users.length?`<div class="hint" style="margin-bottom:6px">誰用過：${tl.users.map(([u,n])=>esc(NAMES[u]||u)+" "+n).join("・")}</div>`:""}
+     ${tl.recent.length?tl.recent.map(e=>`<div class="item"><div class="t">${esc(e.time)}・${esc(NAMES[who(e.by)]||e.by)}${e.hat?"（"+esc(e.hat)+"）":""}</div><div class="s">${esc(e.summary)}</div></div>`).join(""):'<div class="empty">還沒有紀錄。</div>'}`;
+    return;
+  }
   if(!m){$("card").innerHTML='<div class="empty">選一位成員，看他最近在做什麼。</div>';return;}
   const evs=DATA.events.filter(e=>who(e.by)===id||(e.to&&who(e.to)===id)).slice(0,4);
   const stl={working:"工作中",planned:"未加入"}[m.state]||"待命";
@@ -602,10 +695,12 @@ function renderAll(){
       ${gm.five?`<div class="qh"><span>5 小時：剩 ${gm.five.remaining}%</span><span class="hint">${esc(gm.five.reset.slice(5))} 重置</span></div>${qb(100-gm.five.remaining,"var(--teal)")}`:""}
       ${gm.week?`<div class="qh"><span>本週：剩 ${gm.week.remaining}%</span><span class="hint">${esc(gm.week.reset.slice(5))} 重置</span></div>${qb(100-gm.week.remaining,"var(--teal)")}`:""}</div>`;}
   const items=(A.aipro&&A.aipro.items)||[];
-  h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("gemini")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> Gemini（Google AI Pro）</b><span class="hint">Lyria・Flow</span></div>
-      ${items.length?items.map(i=>`<div class="qh"><span>${esc(i.item)}</span><span>${esc(i.value)}</span></div>${i.note?`<div class="qsub">${esc(i.note)}</div>`:""}`).join(""):'<div class="hint">還沒讀到額度：看過網頁後由 Claude 填。</div>'}</div>`;
-  if(A.gemini_api) h+=`<div class="qrow"><div class="qh"><b>Gemini API 讀片</b><span class="hint">${esc(A.gemini_api.status)}</span></div><div class="qsub">累計 ${usd(A.gemini_api.total_usd)}（${twd(A.gemini_api.total_usd)}）・${A.gemini_api.runs} 次</div></div>`;
+  const qi=i=>`<div class="qh"><span>${esc(i.value)}</span><span class="hint">讀取 ${esc((i.read_at||"").slice(5))}</span></div>${i.note?`<div class="qsub">${esc(i.note)}</div>`:""}`;
+  [["flow",i=>/^Flow(?! Music)/.test(i.item),"Flow（AI Pro）","Veo 影片・Nano Banana 圖"],["flowmusic",i=>/^Flow Music/.test(i.item),"Flow Music（AI Pro 附 Plus）","Lyria 配樂"]].forEach(([id,f,title,sub])=>{
+    const it=items.filter(f);
+    h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar(id)}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> ${title}</b><span class="hint">${sub}</span></div>${it.length?it.map(qi).join(""):'<div class="hint">還沒讀到額度：看過網頁後由 Claude 填。</div>'}</div>`;});
   h+=`<div class="qrow"><div class="qh"><b><img alt="" src="${avatar("codex")}" style="width:14px;vertical-align:-2px;image-rendering:pixelated"> Codex</b><span class="hint">未加入</span></div></div>`;
+  if(A.gemini_api) h+=`<div class="hint">舊的 Gemini API 讀片：${esc(A.gemini_api.status)}，累計 ${usd(A.gemini_api.total_usd)}（${twd(A.gemini_api.total_usd)}）・${A.gemini_api.runs} 次。</div>`;
   $("spend").innerHTML=h+'<div class="hint">Claude、Google AI Pro 是月費方案，這裡看的是額度百分比，不是金額。</div>';
 
   RELAY_IDX=null;
