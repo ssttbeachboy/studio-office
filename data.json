@@ -483,10 +483,7 @@
    "type": "report",
    "by": "main",
    "to": "owner",
-   "summary": "像素辦公室改版：六個角色（S老闆、Claude、反重力、Flow、Flow Music、Codex），Claude 長桌＋帽子分身、FFmpeg／Chrome／DaVinci 道具用到才亮、Google AI Pro 地毯",
-   "tools": [
-    "chrome"
-   ]
+   "summary": "像素辦公室改版：六個角色（S老闆、Claude、反重力、Flow、Flow Music、Codex），Claude 長桌＋帽子分身、FFmpeg／Chrome／DaVinci 道具用到才亮、Google AI Pro 地毯"
   },
   {
    "id": "20261210074126-2d36",
@@ -4428,12 +4425,12 @@
    "id": "ffmpeg",
    "name": "FFmpeg 剪輯台",
    "desc": "抽圖、粗剪、量響度（Claude 用）",
-   "lit": false,
-   "count": 24,
+   "lit": true,
+   "count": 25,
    "users": [
     [
      "main",
-     22
+     23
     ],
     [
      "owner",
@@ -4445,6 +4442,12 @@
     ]
    ],
    "recent": [
+    {
+     "time": "2026-12-10 08:07",
+     "by": "main",
+     "hat": "總調度",
+     "summary": "像素辦公室改版：六個角色（S老闆、Claude、反重力、Flow、Flow Music、Codex），Claude 長桌＋帽子分身、FFmpeg／Chrome／DaVinci 道具用到才亮、Google AI Pro 地毯"
+    },
     {
      "time": "2026-12-03 19:45",
      "by": "main",
@@ -4462,12 +4465,6 @@
      "by": "editor",
      "hat": "剪輯師",
      "summary": "粗剪 v2：飛機原速飛出畫面，天空停格 1.4 秒淡黑，23.8 秒"
-    },
-    {
-     "time": "2026-11-22 20:31",
-     "by": "editor",
-     "hat": "剪輯師",
-     "summary": "粗剪 v1 完成，22.4 秒；拱門白煙畫面看不到、飛機出畫面時已快全黑"
     }
    ]
   },
@@ -4518,15 +4515,25 @@
    "id": "davinci",
    "name": "DaVinci",
    "desc": "S老闆手動細修用，平常關機",
-   "lit": false,
-   "count": 1,
+   "lit": true,
+   "count": 2,
    "users": [
     [
      "owner",
      1
+    ],
+    [
+     "main",
+     1
     ]
    ],
    "recent": [
+    {
+     "time": "2026-12-10 08:07",
+     "by": "main",
+     "hat": "總調度",
+     "summary": "像素辦公室改版：六個角色（S老闆、Claude、反重力、Flow、Flow Music、Codex），Claude 長桌＋帽子分身、FFmpeg／Chrome／DaVinci 道具用到才亮、Google AI Pro 地毯"
+    },
     {
      "time": "2026-12-03 20:07",
      "by": "owner",
@@ -4669,11 +4676,11 @@
    "split": [
     {
      "unit": "APP",
-     "share": 49.9,
+     "share": 49.8,
      "projects": [
       {
        "name": "未命名對話",
-       "share": 25.1
+       "share": 25.0
       },
       {
        "name": "倖存者錶面",
@@ -4687,11 +4694,11 @@
     },
     {
      "unit": "總部",
-     "share": 48.1,
+     "share": 48.2,
      "projects": [
       {
        "name": "總調度",
-       "share": 48.1
+       "share": 48.2
       }
      ]
     },
@@ -4721,7 +4728,7 @@
    "read_at": "2026-12-10 08:07",
    "gemini": {
     "week": {
-     "remaining": 99,
+     "remaining": 98,
      "reset": "2026-12-17 07:31"
     },
     "five": {
