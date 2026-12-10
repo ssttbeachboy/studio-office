@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 07:22",
+ "generated": "2026-12-11 07:58",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 315,
+   "count": 318,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 07:22",
-    "summary": "試做01 v1 剪輯檔匯入 DaVinci 完成，配樂在聲音軌、長度對得上",
-    "hat": "總調度"
+    "time": "2026-12-11 07:58",
+    "summary": "v2 腳步打拍子剪好（24 秒），切點對配樂音頭，按鈕直接接快速答答聲",
+    "hat": "剪輯師"
    },
    "hats": [
     [
      "總調度",
-     106
+     107
     ],
     [
      "小主管",
@@ -47,13 +47,13 @@
     ],
     [
      "剪輯師",
-     31
+     33
     ]
    ],
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-11 07:22"
+     "time": "2026-12-11 07:34"
     },
     {
      "name": "記帳 APP",
@@ -77,13 +77,13 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "idle",
-   "count": 12,
+   "state": "working",
+   "count": 18,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-10 22:41",
-    "summary": "看：試做01_v1_按鈕到咖啡.mp4"
+    "time": "2026-12-11 07:56",
+    "summary": "聽：IMG_7255.MOV"
    }
   },
   {
@@ -477,6 +477,34 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211075834-bad7",
+   "time": "2026-12-11 07:58",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "v2 腳步打拍子剪好（24 秒），切點對配樂音頭，按鈕直接接快速答答聲",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/試做01_v2_腳步打拍子.mp4"
+   ]
+  },
+  {
+   "id": "20261211075748-aaeb",
+   "time": "2026-12-11 07:57",
+   "type": "start",
+   "by": "editor",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "剪 v2：按鈕鉤子＋走路鏡頭對配樂音頭"
+  },
+  {
+   "id": "20261211075224-a472",
+   "time": "2026-12-11 07:52",
+   "type": "start",
+   "by": "main",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "請反重力聽 6 顆候選素材，找腳步與節奏聲"
+  },
   {
    "id": "20261211072233-ff39",
    "time": "2026-12-11 07:22",
@@ -2499,35 +2527,6 @@
    "files": [
     "03_output/2026-11-19_墨爾本_手伸出去/review.md"
    ]
-  },
-  {
-   "id": "20261119140122-473e",
-   "time": "2026-11-19 14:01",
-   "type": "start",
-   "by": "reviewer",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "審 copy.md 三平台文案（一校）"
-  },
-  {
-   "id": "20261119140122-c58d",
-   "time": "2026-11-19 14:01",
-   "type": "handoff",
-   "by": "manager",
-   "to": "reviewer",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "定稿分鏡與三平台文案寫好，交審稿",
-   "files": [
-    "03_output/2026-11-19_墨爾本_手伸出去/script.md",
-    "03_output/2026-11-19_墨爾本_手伸出去/copy.md"
-   ]
-  },
-  {
-   "id": "20261119135718-fbd1",
-   "time": "2026-11-19 13:57",
-   "type": "start",
-   "by": "sound",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "整理 E1b 聲音：麵包段人聲、電車段先聽、結尾風聲"
   }
  ],
  "projects": [
@@ -4695,16 +4694,26 @@
    "week_reset_iso": "2026-12-15T13:59:59Z",
    "split": [
     {
+     "unit": "總部",
+     "share": 48.5,
+     "projects": [
+      {
+       "name": "總調度",
+       "share": 48.5
+      }
+     ]
+    },
+    {
      "unit": "APP",
-     "share": 49.7,
+     "share": 47.3,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 36.8
+       "share": 35.3
       },
       {
        "name": "未命名對話",
-       "share": 12.7
+       "share": 11.7
       },
       {
        "name": "讀書App部",
@@ -4713,50 +4722,52 @@
      ]
     },
     {
-     "unit": "總部",
-     "share": 49.2,
+     "unit": "影音",
+     "share": 3.6,
      "projects": [
       {
-       "name": "總調度",
-       "share": 49.2
+       "name": "櫻桃鴨",
+       "share": 1.5
+      },
+      {
+       "name": "宜蘭春和",
+       "share": 1.3
+      },
+      {
+       "name": "南山馬拉松",
+       "share": 0.5
+      },
+      {
+       "name": "澳洲素材剪輯",
+       "share": 0.3
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 0.7,
+     "share": 0.6,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 0.7
-      }
-     ]
-    },
-    {
-     "unit": "影音",
-     "share": 0.3,
-     "projects": [
-      {
-       "name": "澳洲素材剪輯",
-       "share": 0.3
+       "share": 0.6
       }
      ]
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 07:22",
+   "read_at": "2026-12-11 07:58",
    "gemini": {
     "week": {
-     "remaining": 99,
+     "remaining": 97,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 100,
-     "reset": "2026-12-11 12:22"
+     "remaining": 96,
+     "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 12
+   "runs": 18
   },
   "aipro": {
    "items": [
