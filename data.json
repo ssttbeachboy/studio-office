@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10 22:41",
+ "generated": "2026-12-11 07:22",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 314,
+   "count": 315,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-10 22:41",
-    "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留",
+    "time": "2026-12-11 07:22",
+    "summary": "試做01 v1 剪輯檔匯入 DaVinci 完成，配樂在聲音軌、長度對得上",
     "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     105
+     106
     ],
     [
      "小主管",
@@ -53,7 +53,7 @@
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-10 22:41"
+     "time": "2026-12-11 07:22"
     },
     {
      "name": "記帳 APP",
@@ -77,7 +77,7 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "working",
+   "state": "idle",
    "count": 12,
    "count_label": "次聽／看",
    "project": null,
@@ -477,6 +477,17 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211072233-ff39",
+   "time": "2026-12-11 07:22",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "試做01 v1 剪輯檔匯入 DaVinci 完成，配樂在聲音軌、長度對得上",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/試做01_v1_按鈕到咖啡.fcpxml"
+   ]
+  },
   {
    "id": "20261210224153-959b",
    "time": "2026-12-10 22:41",
@@ -2517,14 +2528,6 @@
    "by": "sound",
    "project": "2026-11-19_墨爾本_手伸出去",
    "summary": "整理 E1b 聲音：麵包段人聲、電車段先聽、結尾風聲"
-  },
-  {
-   "id": "20261119135718-86ad",
-   "time": "2026-11-19 13:57",
-   "type": "start",
-   "by": "manager",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "依 E1b 寫 script.md 與各平台文案"
   }
  ],
  "projects": [
@@ -4692,65 +4695,65 @@
    "week_reset_iso": "2026-12-15T13:59:59Z",
    "split": [
     {
-     "unit": "總部",
-     "share": 53.5,
+     "unit": "APP",
+     "share": 49.7,
      "projects": [
       {
-       "name": "總調度",
-       "share": 53.5
+       "name": "倖存者錶面",
+       "share": 36.8
+      },
+      {
+       "name": "未命名對話",
+       "share": 12.7
+      },
+      {
+       "name": "讀書App部",
+       "share": 0.3
       }
      ]
     },
     {
-     "unit": "APP",
-     "share": 45.1,
+     "unit": "總部",
+     "share": 49.2,
      "projects": [
       {
-       "name": "倖存者錶面",
-       "share": 26.8
-      },
-      {
-       "name": "未命名對話",
-       "share": 17.8
-      },
-      {
-       "name": "讀書App部",
-       "share": 0.4
+       "name": "總調度",
+       "share": 49.2
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 0.9,
+     "share": 0.7,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 0.9
+       "share": 0.7
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 0.5,
+     "share": 0.3,
      "projects": [
       {
        "name": "澳洲素材剪輯",
-       "share": 0.5
+       "share": 0.3
       }
      ]
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-10 22:41",
+   "read_at": "2026-12-11 07:22",
    "gemini": {
     "week": {
-     "remaining": 96,
+     "remaining": 99,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 96,
-     "reset": "2026-12-11 02:42"
+     "remaining": 100,
+     "reset": "2026-12-11 12:22"
     }
    },
    "runs": 12
