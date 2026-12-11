@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 12:30",
+ "generated": "2026-12-11 13:13",
  "members": [
   {
    "id": "owner",
@@ -20,30 +20,30 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 339,
+   "count": 347,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 12:30",
-    "summary": "v5 加字預覽 r2：三句字幕都上",
+    "time": "2026-12-11 13:13",
+    "summary": "成品檢查完成，等核准",
     "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     113
+     114
     ],
     [
      "小主管",
-     108
+     113
+    ],
+    [
+     "審稿員",
+     41
     ],
     [
      "剪輯師",
      40
-    ],
-    [
-     "審稿員",
-     39
     ],
     [
      "音控師",
@@ -77,13 +77,13 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "idle",
-   "count": 26,
+   "state": "working",
+   "count": 28,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 09:16",
-    "summary": "聽：試做01_v8_定稿候選.mp4"
+    "time": "2026-12-11 13:10",
+    "summary": "看：v5_text_r2.mp4"
    }
   },
   {
@@ -104,7 +104,7 @@
    "id": "flowmusic",
    "name": "Flow Music",
    "role": "Flow Music（AI Pro 附的 Plus）：Lyria 配樂",
-   "state": "working",
+   "state": "idle",
    "count": 7,
    "count_label": "個下載檔",
    "project": null,
@@ -481,6 +481,91 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211131359-155c",
+   "time": "2026-12-11 13:13",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "成品檢查完成，等核准",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/video/ig_reels_9x16_v5.mp4"
+   ]
+  },
+  {
+   "id": "20261211131359-430a",
+   "time": "2026-12-11 13:13",
+   "type": "handoff",
+   "by": "manager",
+   "to": "main",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "對分鏡：順序、秒數、字幕位置都對得上"
+  },
+  {
+   "id": "20261211131240-c48d",
+   "time": "2026-12-11 13:12",
+   "type": "start",
+   "by": "manager",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "對照分鏡檢查 v5 定版候選"
+  },
+  {
+   "id": "20261211131240-382a",
+   "time": "2026-12-11 13:12",
+   "type": "handoff",
+   "by": "reviewer",
+   "to": "manager",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "文案二校通過（IG、Threads、小紅書）",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/review.md"
+   ]
+  },
+  {
+   "id": "20261211131038-74d9",
+   "time": "2026-12-11 13:10",
+   "type": "handoff",
+   "by": "manager",
+   "to": "reviewer",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "文案第二版：Threads 換一行、小紅書重寫、IG 不動",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/copy.md"
+   ]
+  },
+  {
+   "id": "20261211131002-4242",
+   "time": "2026-12-11 13:10",
+   "type": "handoff",
+   "by": "reviewer",
+   "to": "manager",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "文案一校：IG 過、Threads 過但有存疑、小紅書退回（跟 Threads 和畫面字重複）",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/review.md"
+   ]
+  },
+  {
+   "id": "20261211130905-7e9f",
+   "time": "2026-12-11 13:09",
+   "type": "handoff",
+   "by": "manager",
+   "to": "reviewer",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "IG、Threads、小紅書文案寫好，日出不寫公里數",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/copy.md"
+   ]
+  },
+  {
+   "id": "20261211130736-0018",
+   "time": "2026-12-11 13:07",
+   "type": "start",
+   "by": "manager",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "寫 v5 的 IG、Threads、小紅書文案"
+  },
   {
    "id": "20261211123016-0e22",
    "time": "2026-12-11 12:30",
@@ -2455,90 +2540,137 @@
     "02_plans/sound_tests/synth/rain_brown_plus_real_10min.m4a",
     "02_plans/sound_tests/synth/sound_log.md"
    ]
-  },
-  {
-   "id": "20261120134940-260c",
-   "time": "2026-11-20 13:49",
-   "type": "report",
-   "by": "manager",
-   "to": "owner",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "照 21K 路線排好拍攝點：5K、19.5K 補水站拍手，9K 進河濱開始安靜，12–16K 折返段不錄",
-   "files": [
-    "03_output/2026-11-22_南山_跑到安靜/script.md",
-    "03_output/2026-11-22_南山_跑到安靜/現場小抄.md"
-   ]
-  },
-  {
-   "id": "20261120134900-d1a6",
-   "time": "2026-11-20 13:49",
-   "type": "start",
-   "by": "manager",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "S老闆跑21K、給了路線圖：照路線把拍攝點對到公里數"
-  },
-  {
-   "id": "20261120134549-bd47",
-   "time": "2026-11-20 13:45",
-   "type": "decision",
-   "by": "manager",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "南山半馬：核准方向嗎？跑哪一組？",
-   "options": [
-    "A 核准，跑 21K",
-    "B 核准，跑 10K",
-    "C 方向要改"
-   ]
-  },
-  {
-   "id": "20261120134549-8866",
-   "time": "2026-11-20 13:45",
-   "type": "report",
-   "by": "manager",
-   "to": "owner",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "南山半馬拍攝企劃：起跑倒數當鉤子，越跑越安靜＋補水站的手，21K／10K 兩種節奏，附現場小抄",
-   "files": [
-    "03_output/2026-11-22_南山_跑到安靜/script.md",
-    "03_output/2026-11-22_南山_跑到安靜/現場小抄.md"
-   ]
-  },
-  {
-   "id": "20261120134436-6966",
-   "time": "2026-11-20 13:44",
-   "type": "start",
-   "by": "manager",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "南山半馬：依方向A（吵到安靜＋補水站的手）寫拍攝企劃與現場小抄"
-  },
-  {
-   "id": "20261120132954-b64a",
-   "time": "2026-11-20 13:29",
-   "type": "start",
-   "by": "sound",
-   "summary": "白噪音第一層測試：用程式合成 1 小時雨聲＋棕噪音（不用帳號、不花錢）"
-  },
-  {
-   "id": "20261120132923-afe9",
-   "time": "2026-11-20 13:29",
-   "type": "resolve",
-   "by": "owner",
-   "summary": "白噪音改成 AI 生成／合成為主、實際錄音為輔，交給白噪音對話先做 1 小時合成測試版"
-  },
-  {
-   "id": "20261120094505-723e",
-   "time": "2026-11-20 09:45",
-   "type": "handoff",
-   "by": "main",
-   "to": "owner",
-   "project": "2026-11-20_宜蘭_溫泉水放滿一缸",
-   "summary": "併入白噪音對話交代的錄法（無損＋立體聲、頭尾 30 秒、離水 1–2 公尺、另錄持續流水 30–60 分鐘）",
-   "files": [
-    "03_output/2026-11-20_宜蘭_溫泉水放滿一缸/script.md"
-   ]
   }
  ],
  "projects": [
+  {
+   "name": "2026-11-22_南山_跑到安靜",
+   "status": "待核准",
+   "current": "等你核准",
+   "owner": "owner",
+   "kind": "短影音",
+   "platforms": [
+    "IG",
+    "Threads",
+    "小紅書"
+   ],
+   "updated": "2026-12-11 13:25",
+   "steps": [
+    {
+     "label": "方向核准",
+     "state": "done"
+    },
+    {
+     "label": "腳本／分鏡",
+     "state": "done"
+    },
+    {
+     "label": "文案",
+     "state": "done"
+    },
+    {
+     "label": "審稿（第 2 輪・通過）",
+     "state": "done"
+    },
+    {
+     "label": "粗剪",
+     "state": "done"
+    },
+    {
+     "label": "聲音",
+     "state": "done"
+    },
+    {
+     "label": "成品檢查",
+     "state": "done"
+    },
+    {
+     "label": "S老闆核准",
+     "state": "todo"
+    },
+    {
+     "label": "發佈",
+     "state": "todo"
+    }
+   ],
+   "done": 7,
+   "review": {
+    "round": 2,
+    "result": "通過"
+   },
+   "videos": 21,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "antigravity",
+     "hats": []
+    },
+    {
+     "id": "flow",
+     "hats": []
+    },
+    {
+     "id": "flowmusic",
+     "hats": []
+    }
+   ],
+   "events": [
+    {
+     "id": "20261211131359-155c",
+     "time": "2026-12-11 13:13",
+     "type": "handoff",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "成品檢查完成，等核准",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/video/ig_reels_9x16_v5.mp4"
+     ]
+    },
+    {
+     "id": "20261211131359-430a",
+     "time": "2026-12-11 13:13",
+     "type": "handoff",
+     "by": "manager",
+     "to": "main",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "對分鏡：順序、秒數、字幕位置都對得上"
+    },
+    {
+     "id": "20261211131240-c48d",
+     "time": "2026-12-11 13:12",
+     "type": "start",
+     "by": "manager",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "對照分鏡檢查 v5 定版候選"
+    },
+    {
+     "id": "20261211131240-382a",
+     "time": "2026-12-11 13:12",
+     "type": "handoff",
+     "by": "reviewer",
+     "to": "manager",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "文案二校通過（IG、Threads、小紅書）",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/review.md"
+     ]
+    }
+   ]
+  },
   {
    "name": "2026-11-20_墨爾本_結構測試_雨後的一天",
    "status": "待核准",
@@ -2780,137 +2912,6 @@
      "files": [
       "03_output/2026-11-19_墨爾本_手伸出去/video/hands_v2_540.mp4",
       "03_output/2026-11-19_墨爾本_手伸出去/copy.md"
-     ]
-    }
-   ]
-  },
-  {
-   "name": "2026-11-22_南山_跑到安靜",
-   "status": "製作中",
-   "current": "v5 加字預覽第二版給你看（三句字幕都過審稿）",
-   "owner": "owner",
-   "kind": "短影音",
-   "platforms": [
-    "IG",
-    "Threads",
-    "小紅書"
-   ],
-   "updated": "2026-12-11 12:45",
-   "steps": [
-    {
-     "label": "方向核准",
-     "state": "done"
-    },
-    {
-     "label": "腳本／分鏡",
-     "state": "done"
-    },
-    {
-     "label": "文案",
-     "state": "todo"
-    },
-    {
-     "label": "審稿（第 2 輪・通過）",
-     "state": "todo"
-    },
-    {
-     "label": "粗剪",
-     "state": "done"
-    },
-    {
-     "label": "聲音",
-     "state": "done"
-    },
-    {
-     "label": "成品檢查",
-     "state": "doing"
-    },
-    {
-     "label": "S老闆核准",
-     "state": "todo"
-    },
-    {
-     "label": "發佈",
-     "state": "todo"
-    }
-   ],
-   "done": 4,
-   "review": {
-    "round": 2,
-    "result": "通過"
-   },
-   "videos": 16,
-   "people": [
-    {
-     "id": "owner",
-     "hats": []
-    },
-    {
-     "id": "main",
-     "hats": [
-      "剪輯師",
-      "審稿員",
-      "小主管",
-      "總調度",
-      "音控師"
-     ]
-    },
-    {
-     "id": "flow",
-     "hats": []
-    },
-    {
-     "id": "flowmusic",
-     "hats": []
-    }
-   ],
-   "events": [
-    {
-     "id": "20261211123016-0e22",
-     "time": "2026-12-11 12:30",
-     "type": "handoff",
-     "by": "main",
-     "to": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "v5 加字預覽 r2：三句字幕都上",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/video/preview_v5_text_r2.mp4"
-     ]
-    },
-    {
-     "id": "20261211123016-6d6f",
-     "time": "2026-12-11 12:30",
-     "type": "handoff",
-     "by": "reviewer",
-     "to": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "畫面字第 2 輪：舒服的陽光通過，三句都過",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/review.md"
-     ]
-    },
-    {
-     "id": "20261211122731-bc78",
-     "time": "2026-12-11 12:27",
-     "type": "handoff",
-     "by": "main",
-     "to": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "v5 加字預覽：上兩句通過的字，河濱先不上字",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/video/preview_v5_text.mp4"
-     ]
-    },
-    {
-     "id": "20261211122731-f3b7",
-     "time": "2026-12-11 12:27",
-     "type": "handoff",
-     "by": "reviewer",
-     "to": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "畫面字第 1 輪：凌晨的總統府、路過機場通過；自己的節奏退回（片尾下結論）",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/review.md"
      ]
     }
    ]
@@ -4721,25 +4722,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 46.6,
+     "share": 45.1,
      "projects": [
       {
        "name": "總調度",
-       "share": 46.6
+       "share": 45.1
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 37.5,
+     "share": 36.3,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 28.0
+       "share": 27.1
       },
       {
        "name": "未命名對話",
-       "share": 9.2
+       "share": 9.0
       },
       {
        "name": "讀書App部",
@@ -4749,11 +4750,11 @@
     },
     {
      "unit": "影音",
-     "share": 15.5,
+     "share": 18.2,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 13.0
+       "share": 15.8
       },
       {
        "name": "櫻桃鴨",
@@ -4782,18 +4783,18 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 12:30",
+   "read_at": "2026-12-11 13:14",
    "gemini": {
     "week": {
-     "remaining": 98,
+     "remaining": 96,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 95,
-     "reset": "2026-12-11 12:52"
+     "remaining": 98,
+     "reset": "2026-12-11 17:52"
     }
    },
-   "runs": 26
+   "runs": 28
   },
   "aipro": {
    "items": [
