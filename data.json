@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 08:40",
+ "generated": "2026-12-11 08:56",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 329,
+   "count": 330,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:39",
-    "summary": "v8 五句版（16 秒），拿掉過馬路，字固定同一高度",
-    "hat": "剪輯師"
+    "time": "2026-12-11 08:56",
+    "summary": "v4 鉤子預覽：實拍飛機 0.8 秒接 Flow 2.7 秒，再接倒數；接點看不出跳",
+    "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     108
+     109
     ],
     [
      "小主管",
@@ -77,7 +77,7 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "working",
+   "state": "idle",
    "count": 24,
    "count_label": "次聽／看",
    "project": null,
@@ -90,14 +90,13 @@
    "id": "flow",
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
-   "state": "idle",
-   "count": 2,
+   "state": "working",
+   "count": 3,
    "count_label": "筆紀錄＋下載",
-   "project": null,
+   "project": "2026-11-22_南山_跑到安靜",
    "last": {
-    "time": "2026-12-11 08:40",
-    "summary": "Flow 改二：從實拍第 24 格接續，飛機維持小顆、鏡頭不往下帶；改一（大飛機）被退",
-    "hat": ""
+    "time": "2026-12-11 08:54",
+    "summary": "下載：南山_跑到安靜"
    }
   },
   {
@@ -481,6 +480,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211085614-c85c",
+   "time": "2026-12-11 08:56",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "v4 鉤子預覽：實拍飛機 0.8 秒接 Flow 2.7 秒，再接倒數；接點看不出跳",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/video/hook_preview_v4_r2.mp4"
+   ]
+  },
   {
    "id": "20261211084033-729a",
    "time": "2026-12-11 08:40",
@@ -2520,13 +2531,6 @@
    "by": "owner",
    "ref": "0",
    "summary": "同意跑 Gemini 聽沖繩錄音（約 US$0.15）＋做測試版"
-  },
-  {
-   "id": "20261120081642-2bc1",
-   "time": "2026-11-20 08:16",
-   "type": "start",
-   "by": "sound",
-   "summary": "用濟井出＋名城做 10 分鐘海浪白噪音測試版（不用 AI，假立體聲）"
   }
  ],
  "projects": [
@@ -2778,8 +2782,8 @@
   {
    "name": "2026-11-22_南山_跑到安靜",
    "status": "製作中",
-   "current": "Flow 改二（小飛機接實拍）出來了，等下載逐格核對",
-   "owner": "main",
+   "current": "鉤子預覽給你看（hook_preview_v4_r2.mp4）",
+   "owner": "owner",
    "kind": "短影音",
    "platforms": [
     "IG",
@@ -2827,7 +2831,7 @@
    ],
    "done": 4,
    "review": null,
-   "videos": 7,
+   "videos": 8,
    "people": [
     {
      "id": "owner",
@@ -2848,6 +2852,18 @@
     }
    ],
    "events": [
+    {
+     "id": "20261211085614-c85c",
+     "time": "2026-12-11 08:56",
+     "type": "handoff",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "v4 鉤子預覽：實拍飛機 0.8 秒接 Flow 2.7 秒，再接倒數；接點看不出跳",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/video/hook_preview_v4_r2.mp4"
+     ]
+    },
     {
      "id": "20261211084033-729a",
      "time": "2026-12-11 08:40",
@@ -2877,15 +2893,6 @@
      "files": [
       "03_output/2026-11-22_南山_跑到安靜/script_v4.md"
      ]
-    },
-    {
-     "id": "20261211082539-ff8f",
-     "time": "2026-12-11 08:25",
-     "type": "resolve",
-     "by": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "ref": "20261125235906-b6c3",
-     "summary": "S老闆要求鉤子要抓得住，畫面不夠請 Flow 補"
     }
    ]
   },
@@ -4695,25 +4702,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 49.5,
+     "share": 49.0,
      "projects": [
       {
        "name": "總調度",
-       "share": 49.5
+       "share": 49.0
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 42.2,
+     "share": 41.7,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 31.5
+       "share": 31.1
       },
       {
        "name": "未命名對話",
-       "share": 10.4
+       "share": 10.3
       },
       {
        "name": "讀書App部",
@@ -4723,11 +4730,11 @@
     },
     {
      "unit": "影音",
-     "share": 7.7,
+     "share": 8.8,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 4.9
+       "share": 6.1
       },
       {
        "name": "櫻桃鴨",
@@ -4756,7 +4763,7 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 08:40",
+   "read_at": "2026-12-11 08:56",
    "gemini": {
     "week": {
      "remaining": 94,
