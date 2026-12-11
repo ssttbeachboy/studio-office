@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 07:58",
+ "generated": "2026-12-11 08:02",
  "members": [
   {
    "id": "owner",
@@ -20,12 +20,12 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 318,
+   "count": 319,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 07:58",
-    "summary": "v2 腳步打拍子剪好（24 秒），切點對配樂音頭，按鈕直接接快速答答聲",
+    "time": "2026-12-11 08:02",
+    "summary": "反重力看 v2 後收緊成 v3（15 秒），砍重複的走路和排隊鏡頭",
     "hat": "剪輯師"
    },
    "hats": [
@@ -47,7 +47,7 @@
     ],
     [
      "剪輯師",
-     33
+     34
     ]
    ],
    "units": [
@@ -78,12 +78,12 @@
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
-   "count": 18,
+   "count": 19,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 07:56",
-    "summary": "聽：IMG_7255.MOV"
+    "time": "2026-12-11 08:00",
+    "summary": "看：試做01_v2_腳步打拍子.mp4"
    }
   },
   {
@@ -477,6 +477,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211080254-879f",
+   "time": "2026-12-11 08:02",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "反重力看 v2 後收緊成 v3（15 秒），砍重複的走路和排隊鏡頭",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/試做01_v3_收緊.mp4"
+   ]
+  },
   {
    "id": "20261211075834-bad7",
    "time": "2026-12-11 07:58",
@@ -2514,18 +2526,6 @@
    "summary": "小紅書內文重寫，送二校",
    "files": [
     "03_output/2026-11-19_墨爾本_手伸出去/copy.md"
-   ]
-  },
-  {
-   "id": "20261119140246-bd56",
-   "time": "2026-11-19 14:02",
-   "type": "handoff",
-   "by": "reviewer",
-   "to": "manager",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "文案一校退回：小紅書三段排比、跟 IG／Threads 句子重複",
-   "files": [
-    "03_output/2026-11-19_墨爾本_手伸出去/review.md"
    ]
   }
  ],
@@ -4695,25 +4695,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 48.5,
+     "share": 48.8,
      "projects": [
       {
        "name": "總調度",
-       "share": 48.5
+       "share": 48.8
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 47.3,
+     "share": 47.0,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 35.3
+       "share": 35.1
       },
       {
        "name": "未命名對話",
-       "share": 11.7
+       "share": 11.6
       },
       {
        "name": "讀書App部",
@@ -4756,10 +4756,10 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 07:58",
+   "read_at": "2026-12-11 08:02",
    "gemini": {
     "week": {
-     "remaining": 97,
+     "remaining": 96,
      "reset": "2026-12-17 07:31"
     },
     "five": {
@@ -4767,7 +4767,7 @@
      "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 18
+   "runs": 19
   },
   "aipro": {
    "items": [
