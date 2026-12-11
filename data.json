@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 09:11",
+ "generated": "2026-12-11 09:18",
  "members": [
   {
    "id": "owner",
@@ -20,12 +20,12 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 331,
+   "count": 332,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 09:11",
-    "summary": "v8 定稿候選：黑畫面 0.5 秒，14.8 秒",
+    "time": "2026-12-11 09:18",
+    "summary": "試做01 v8 素材包整理好（鏡頭、原檔、配樂、中英文案、編輯說明），放到 iCloud 給手機編輯",
     "hat": "剪輯師"
    },
    "hats": [
@@ -39,7 +39,7 @@
     ],
     [
      "剪輯師",
-     39
+     40
     ],
     [
      "音控師",
@@ -77,13 +77,13 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "idle",
-   "count": 24,
+   "state": "working",
+   "count": 26,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:39",
-    "summary": "看：試做01_v8_五句_加字.mp4"
+    "time": "2026-12-11 09:16",
+    "summary": "聽：試做01_v8_定稿候選.mp4"
    }
   },
   {
@@ -480,6 +480,15 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211091855-4708",
+   "time": "2026-12-11 09:18",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "試做01 v8 素材包整理好（鏡頭、原檔、配樂、中英文案、編輯說明），放到 iCloud 給手機編輯"
+  },
   {
    "id": "20261211091120-d898",
    "time": "2026-12-11 09:11",
@@ -2520,18 +2529,6 @@
    "by": "manager",
    "project": "2026-11-20_宜蘭_溫泉水放滿一缸",
    "summary": "寫宜蘭春和「溫泉水放滿一缸」提案與現場拍攝清單"
-  },
-  {
-   "id": "20261120082940-cdba",
-   "time": "2026-11-20 08:29",
-   "type": "handoff",
-   "by": "sound",
-   "to": "owner",
-   "summary": "海浪、雨聲 10 分鐘測試版完成（-24 LUFS、假立體聲），等S老闆試聽",
-   "files": [
-    "02_plans/sound_tests/okinawa/ocean_test_10min.m4a",
-    "02_plans/sound_tests/okinawa/rain_test_10min.m4a"
-   ]
   }
  ],
  "projects": [
@@ -4703,25 +4700,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 49.2,
+     "share": 50.0,
      "projects": [
       {
        "name": "總調度",
-       "share": 49.2
+       "share": 50.0
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 41.4,
+     "share": 40.7,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 30.9
+       "share": 30.4
       },
       {
        "name": "未命名對話",
-       "share": 10.2
+       "share": 10.0
       },
       {
        "name": "讀書App部",
@@ -4731,11 +4728,11 @@
     },
     {
      "unit": "影音",
-     "share": 8.9,
+     "share": 8.8,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 6.2
+       "share": 6.1
       },
       {
        "name": "櫻桃鴨",
@@ -4764,18 +4761,18 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 09:11",
+   "read_at": "2026-12-11 09:18",
    "gemini": {
     "week": {
-     "remaining": 96,
+     "remaining": 95,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 94,
+     "remaining": 93,
      "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 24
+   "runs": 26
   },
   "aipro": {
    "items": [
