@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 08:28",
+ "generated": "2026-12-11 08:36",
  "members": [
   {
    "id": "owner",
@@ -20,13 +20,13 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 327,
+   "count": 328,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:25",
-    "summary": "v4 鉤子改飛機低空壓過頭頂；開頭 3 秒請 Flow 從實拍第 96 格長出來",
-    "hat": "總調度"
+    "time": "2026-12-11 08:36",
+    "summary": "v6 按鈕開場、v7 早一點進市場（16 秒），反重力：反差成立，前 2 秒仍弱",
+    "hat": "剪輯師"
    },
    "hats": [
     [
@@ -42,11 +42,11 @@
      39
     ],
     [
-     "審稿員",
-     36
+     "剪輯師",
+     37
     ],
     [
-     "剪輯師",
+     "審稿員",
      36
     ]
    ],
@@ -78,12 +78,12 @@
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
-   "count": 21,
+   "count": 23,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:26",
-    "summary": "看：試做01_v5_早安墨爾本_加字_r2.mp4"
+    "time": "2026-12-11 08:36",
+    "summary": "看：試做01_v7_早一點進市場_加字.mp4"
    }
   },
   {
@@ -481,6 +481,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211083638-6371",
+   "time": "2026-12-11 08:36",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "v6 按鈕開場、v7 早一點進市場（16 秒），反重力：反差成立，前 2 秒仍弱",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/試做01_v7_早一點進市場_加字.mp4"
+   ]
+  },
   {
    "id": "20261211082803-f259",
    "time": "2026-12-11 08:28",
@@ -2513,17 +2525,6 @@
    "by": "main",
    "to": "owner",
    "summary": "IG 研究第二輪：台灣的聲音還很空；捷運進站音樂一支近百萬播放",
-   "files": [
-    "01_reference/IG_Threads研究_2026-11-19.md"
-   ]
-  },
-  {
-   "id": "20261119180843-ddf1",
-   "time": "2026-11-19 18:08",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "IG/Threads 同類帳號研究：看了 11 個帳號；某地的聲音格式小帳號也爆，日本紅海、台灣空",
    "files": [
     "01_reference/IG_Threads研究_2026-11-19.md"
    ]
@@ -4695,25 +4696,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 48.9,
+     "share": 49.6,
      "projects": [
       {
        "name": "總調度",
-       "share": 48.9
+       "share": 49.6
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 44.1,
+     "share": 43.3,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 32.9
+       "share": 32.4
       },
       {
        "name": "未命名對話",
-       "share": 10.9
+       "share": 10.7
       },
       {
        "name": "讀書App部",
@@ -4723,11 +4724,11 @@
     },
     {
      "unit": "影音",
-     "share": 6.4,
+     "share": 6.5,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 3.5
+       "share": 3.6
       },
       {
        "name": "櫻桃鴨",
@@ -4756,18 +4757,18 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 08:28",
+   "read_at": "2026-12-11 08:36",
    "gemini": {
     "week": {
-     "remaining": 96,
+     "remaining": 95,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 95,
+     "remaining": 93,
      "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 21
+   "runs": 23
   },
   "aipro": {
    "items": [
