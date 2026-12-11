@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 08:39",
+ "generated": "2026-12-11 08:40",
  "members": [
   {
    "id": "owner",
@@ -91,12 +91,12 @@
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
    "state": "idle",
-   "count": 1,
+   "count": 2,
    "count_label": "筆紀錄＋下載",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:28",
-    "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對",
+    "time": "2026-12-11 08:40",
+    "summary": "Flow 改二：從實拍第 24 格接續，飛機維持小顆、鏡頭不往下帶；改一（大飛機）被退",
     "hat": ""
    }
   },
@@ -481,6 +481,15 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211084033-729a",
+   "time": "2026-12-11 08:40",
+   "type": "handoff",
+   "by": "flow",
+   "to": "main",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "Flow 改二：從實拍第 24 格接續，飛機維持小顆、鏡頭不往下帶；改一（大飛機）被退"
+  },
   {
    "id": "20261211083958-2cd9",
    "time": "2026-12-11 08:39",
@@ -2518,17 +2527,6 @@
    "type": "start",
    "by": "sound",
    "summary": "用濟井出＋名城做 10 分鐘海浪白噪音測試版（不用 AI，假立體聲）"
-  },
-  {
-   "id": "20261120081331-f8dc",
-   "time": "2026-11-20 08:13",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "沖繩錄音 9 段量測分析＋白噪音工具研究",
-   "files": [
-    "02_plans/sound_tests/okinawa/analysis.md"
-   ]
   }
  ],
  "projects": [
@@ -2780,7 +2778,7 @@
   {
    "name": "2026-11-22_南山_跑到安靜",
    "status": "製作中",
-   "current": "Flow 飛機鏡頭第一版出來了，等下載逐格核對",
+   "current": "Flow 改二（小飛機接實拍）出來了，等下載逐格核對",
    "owner": "main",
    "kind": "短影音",
    "platforms": [
@@ -2851,6 +2849,15 @@
    ],
    "events": [
     {
+     "id": "20261211084033-729a",
+     "time": "2026-12-11 08:40",
+     "type": "handoff",
+     "by": "flow",
+     "to": "main",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "Flow 改二：從實拍第 24 格接續，飛機維持小顆、鏡頭不往下帶；改一（大飛機）被退"
+    },
+    {
      "id": "20261211082803-f259",
      "time": "2026-12-11 08:28",
      "type": "handoff",
@@ -2879,15 +2886,6 @@
      "project": "2026-11-22_南山_跑到安靜",
      "ref": "20261125235906-b6c3",
      "summary": "S老闆要求鉤子要抓得住，畫面不夠請 Flow 補"
-    },
-    {
-     "id": "20261125235906-6872",
-     "time": "2026-11-25 23:59",
-     "type": "resolve",
-     "by": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "ref": "20261122204903-7f5e",
-     "summary": "紙杯聲不夠清楚，合成墊底；號碼布 0–4 秒要模糊"
     }
    ]
   },
@@ -4697,25 +4695,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 49.6,
+     "share": 49.5,
      "projects": [
       {
        "name": "總調度",
-       "share": 49.6
+       "share": 49.5
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 42.4,
+     "share": 42.2,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 31.6
+       "share": 31.5
       },
       {
        "name": "未命名對話",
-       "share": 10.5
+       "share": 10.4
       },
       {
        "name": "讀書App部",
@@ -4725,11 +4723,11 @@
     },
     {
      "unit": "影音",
-     "share": 7.5,
+     "share": 7.7,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 4.7
+       "share": 4.9
       },
       {
        "name": "櫻桃鴨",
@@ -4747,11 +4745,11 @@
     },
     {
      "unit": "商業",
-     "share": 0.6,
+     "share": 0.5,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 0.6
+       "share": 0.5
       }
      ]
     }
@@ -4761,11 +4759,11 @@
    "read_at": "2026-12-11 08:40",
    "gemini": {
     "week": {
-     "remaining": 95,
+     "remaining": 94,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 94,
+     "remaining": 93,
      "reset": "2026-12-11 12:52"
     }
    },
