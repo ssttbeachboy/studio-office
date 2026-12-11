@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 08:36",
+ "generated": "2026-12-11 08:39",
  "members": [
   {
    "id": "owner",
@@ -20,12 +20,12 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 328,
+   "count": 329,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:36",
-    "summary": "v6 按鈕開場、v7 早一點進市場（16 秒），反重力：反差成立，前 2 秒仍弱",
+    "time": "2026-12-11 08:39",
+    "summary": "v8 五句版（16 秒），拿掉過馬路，字固定同一高度",
     "hat": "剪輯師"
    },
    "hats": [
@@ -43,7 +43,7 @@
     ],
     [
      "剪輯師",
-     37
+     38
     ],
     [
      "審稿員",
@@ -78,12 +78,12 @@
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
-   "count": 23,
+   "count": 24,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:36",
-    "summary": "看：試做01_v7_早一點進市場_加字.mp4"
+    "time": "2026-12-11 08:39",
+    "summary": "看：試做01_v8_五句_加字.mp4"
    }
   },
   {
@@ -481,6 +481,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211083958-2cd9",
+   "time": "2026-12-11 08:39",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "試做01_墨爾本打拍子",
+   "summary": "v8 五句版（16 秒），拿掉過馬路，字固定同一高度",
+   "files": [
+    "共用/剪輯版本/試做01_墨爾本打拍子/試做01_v8_五句_加字_r2.mp4"
+   ]
+  },
   {
    "id": "20261211083638-6371",
    "time": "2026-12-11 08:36",
@@ -2516,17 +2528,6 @@
    "summary": "沖繩錄音 9 段量測分析＋白噪音工具研究",
    "files": [
     "02_plans/sound_tests/okinawa/analysis.md"
-   ]
-  },
-  {
-   "id": "20261120073559-73a1",
-   "time": "2026-11-20 07:35",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "IG 研究第二輪：台灣的聲音還很空；捷運進站音樂一支近百萬播放",
-   "files": [
-    "01_reference/IG_Threads研究_2026-11-19.md"
    ]
   }
  ],
@@ -4706,15 +4707,15 @@
     },
     {
      "unit": "APP",
-     "share": 43.3,
+     "share": 42.4,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 32.4
+       "share": 31.6
       },
       {
        "name": "未命名對話",
-       "share": 10.7
+       "share": 10.5
       },
       {
        "name": "讀書App部",
@@ -4724,11 +4725,11 @@
     },
     {
      "unit": "影音",
-     "share": 6.5,
+     "share": 7.5,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 3.6
+       "share": 4.7
       },
       {
        "name": "櫻桃鴨",
@@ -4736,7 +4737,7 @@
       },
       {
        "name": "宜蘭春和",
-       "share": 1.2
+       "share": 1.1
       },
       {
        "name": "澳洲素材剪輯",
@@ -4757,18 +4758,18 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 08:36",
+   "read_at": "2026-12-11 08:40",
    "gemini": {
     "week": {
      "remaining": 95,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 93,
+     "remaining": 94,
      "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 23
+   "runs": 24
   },
   "aipro": {
    "items": [
