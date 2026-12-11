@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-11 08:25",
+ "generated": "2026-12-11 08:28",
  "members": [
   {
    "id": "owner",
    "name": "S老闆",
    "role": "決定、核准、花錢；手動細修用 DaVinci",
    "state": "idle",
-   "count": 71,
+   "count": 72,
    "count_label": "次決定",
    "project": null,
    "last": {
-    "time": "2026-12-10 21:43",
-    "summary": "交給總調度決定：做了第二輪，定 04 Clockwork",
+    "time": "2026-12-11 08:25",
+    "summary": "S老闆要求鉤子要抓得住，畫面不夠請 Flow 補",
     "hat": ""
    }
   },
@@ -20,22 +20,22 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 326,
+   "count": 327,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
     "time": "2026-12-11 08:25",
-    "summary": "v5 照S老闆四句重排並加字（17 秒）",
-    "hat": "剪輯師"
+    "summary": "v4 鉤子改飛機低空壓過頭頂；開頭 3 秒請 Flow 從實拍第 96 格長出來",
+    "hat": "總調度"
    },
    "hats": [
     [
-     "小主管",
+     "總調度",
      108
     ],
     [
-     "總調度",
-     107
+     "小主管",
+     108
     ],
     [
      "音控師",
@@ -78,12 +78,12 @@
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
    "state": "working",
-   "count": 20,
+   "count": 21,
    "count_label": "次聽／看",
    "project": null,
    "last": {
-    "time": "2026-12-11 08:18",
-    "summary": "看：試做01_v4_加字.mp4"
+    "time": "2026-12-11 08:26",
+    "summary": "看：試做01_v5_早安墨爾本_加字_r2.mp4"
    }
   },
   {
@@ -91,10 +91,14 @@
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
    "state": "idle",
-   "count": 0,
-   "count_label": "個下載檔",
+   "count": 1,
+   "count_label": "筆紀錄＋下載",
    "project": null,
-   "last": null
+   "last": {
+    "time": "2026-12-11 08:28",
+    "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對",
+    "hat": ""
+   }
   },
   {
    "id": "flowmusic",
@@ -477,6 +481,36 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211082803-f259",
+   "time": "2026-12-11 08:28",
+   "type": "handoff",
+   "by": "flow",
+   "to": "main",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對"
+  },
+  {
+   "id": "20261211082539-db65",
+   "time": "2026-12-11 08:25",
+   "type": "handoff",
+   "by": "main",
+   "to": "flow",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "v4 鉤子改飛機低空壓過頭頂；開頭 3 秒請 Flow 從實拍第 96 格長出來",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/script_v4.md"
+   ]
+  },
+  {
+   "id": "20261211082539-ff8f",
+   "time": "2026-12-11 08:25",
+   "type": "resolve",
+   "by": "owner",
+   "project": "2026-11-22_南山_跑到安靜",
+   "ref": "20261125235906-b6c3",
+   "summary": "S老闆要求鉤子要抓得住，畫面不夠請 Flow 補"
+  },
   {
    "id": "20261211082523-d81e",
    "time": "2026-12-11 08:25",
@@ -2493,38 +2527,6 @@
    "files": [
     "01_reference/IG_Threads研究_2026-11-19.md"
    ]
-  },
-  {
-   "id": "20261119150559-3d91",
-   "time": "2026-11-19 15:05",
-   "type": "handoff",
-   "by": "editor",
-   "to": "owner",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "風格測試三版完成（原樣／淡膠片／重膠片＋漏光），給S老闆比較",
-   "files": [
-    "02_plans/look_tests/preview"
-   ]
-  },
-  {
-   "id": "20261119145646-0efc",
-   "time": "2026-11-19 14:56",
-   "type": "start",
-   "by": "editor",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "風格測試：同一支片做原樣／淡膠片／重膠片＋漏光三版比較（不改送審版本）"
-  },
-  {
-   "id": "20261119141434-2550",
-   "time": "2026-11-19 14:14",
-   "type": "decision",
-   "by": "main",
-   "project": "2026-11-19_墨爾本_手伸出去",
-   "summary": "「手伸出去」v2 是否核准發佈",
-   "options": [
-    "核准",
-    "要修改"
-   ]
   }
  ],
  "projects": [
@@ -2770,6 +2772,120 @@
       "03_output/2026-11-19_墨爾本_手伸出去/video/hands_v2_540.mp4",
       "03_output/2026-11-19_墨爾本_手伸出去/copy.md"
      ]
+    }
+   ]
+  },
+  {
+   "name": "2026-11-22_南山_跑到安靜",
+   "status": "製作中",
+   "current": "Flow 飛機鏡頭第一版出來了，等下載逐格核對",
+   "owner": "main",
+   "kind": "短影音",
+   "platforms": [
+    "IG",
+    "Threads",
+    "小紅書"
+   ],
+   "updated": "2026-12-11 08:25",
+   "steps": [
+    {
+     "label": "方向核准",
+     "state": "done"
+    },
+    {
+     "label": "腳本／分鏡",
+     "state": "done"
+    },
+    {
+     "label": "文案",
+     "state": "todo"
+    },
+    {
+     "label": "審稿",
+     "state": "todo"
+    },
+    {
+     "label": "粗剪",
+     "state": "done"
+    },
+    {
+     "label": "聲音",
+     "state": "done"
+    },
+    {
+     "label": "成品檢查",
+     "state": "doing"
+    },
+    {
+     "label": "S老闆核准",
+     "state": "todo"
+    },
+    {
+     "label": "發佈",
+     "state": "todo"
+    }
+   ],
+   "done": 4,
+   "review": null,
+   "videos": 7,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "小主管",
+      "總調度",
+      "音控師"
+     ]
+    },
+    {
+     "id": "flow",
+     "hats": []
+    }
+   ],
+   "events": [
+    {
+     "id": "20261211082803-f259",
+     "time": "2026-12-11 08:28",
+     "type": "handoff",
+     "by": "flow",
+     "to": "main",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對"
+    },
+    {
+     "id": "20261211082539-db65",
+     "time": "2026-12-11 08:25",
+     "type": "handoff",
+     "by": "main",
+     "to": "flow",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "v4 鉤子改飛機低空壓過頭頂；開頭 3 秒請 Flow 從實拍第 96 格長出來",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/script_v4.md"
+     ]
+    },
+    {
+     "id": "20261211082539-ff8f",
+     "time": "2026-12-11 08:25",
+     "type": "resolve",
+     "by": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "ref": "20261125235906-b6c3",
+     "summary": "S老闆要求鉤子要抓得住，畫面不夠請 Flow 補"
+    },
+    {
+     "id": "20261125235906-6872",
+     "time": "2026-11-25 23:59",
+     "type": "resolve",
+     "by": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "ref": "20261122204903-7f5e",
+     "summary": "紙杯聲不夠清楚，合成墊底；號碼布 0–4 秒要模糊"
     }
    ]
   },
@@ -3074,120 +3190,6 @@
      "project": "2026-11-20_宜蘭_溫泉水放滿一缸",
      "ref": "20261120094456-28b3",
      "summary": "核准第三版：放滿一池的時間，在湯屋拍"
-    }
-   ]
-  },
-  {
-   "name": "2026-11-22_南山_跑到安靜",
-   "status": "製作中",
-   "current": "三題已回（志工不處理、紙杯合成墊底、號碼布模糊），等你同意派剪輯師和音控師修片",
-   "owner": "owner",
-   "kind": "短影音",
-   "platforms": [
-    "IG",
-    "Threads",
-    "小紅書"
-   ],
-   "updated": "2026-11-25 23:59",
-   "steps": [
-    {
-     "label": "方向核准",
-     "state": "done"
-    },
-    {
-     "label": "腳本／分鏡",
-     "state": "done"
-    },
-    {
-     "label": "文案",
-     "state": "todo"
-    },
-    {
-     "label": "審稿",
-     "state": "todo"
-    },
-    {
-     "label": "粗剪",
-     "state": "done"
-    },
-    {
-     "label": "聲音",
-     "state": "done"
-    },
-    {
-     "label": "成品檢查",
-     "state": "doing"
-    },
-    {
-     "label": "S老闆核准",
-     "state": "todo"
-    },
-    {
-     "label": "發佈",
-     "state": "todo"
-    }
-   ],
-   "done": 4,
-   "review": null,
-   "videos": 7,
-   "people": [
-    {
-     "id": "owner",
-     "hats": []
-    },
-    {
-     "id": "main",
-     "hats": [
-      "剪輯師",
-      "小主管",
-      "總調度",
-      "音控師"
-     ]
-    }
-   ],
-   "events": [
-    {
-     "id": "20261125235906-6872",
-     "time": "2026-11-25 23:59",
-     "type": "resolve",
-     "by": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "ref": "20261122204903-7f5e",
-     "summary": "紙杯聲不夠清楚，合成墊底；號碼布 0–4 秒要模糊"
-    },
-    {
-     "id": "20261125235906-b6c3",
-     "time": "2026-11-25 23:59",
-     "type": "resolve",
-     "by": "owner",
-     "project": "2026-11-22_南山_跑到安靜",
-     "ref": "20261123083651-1b1c",
-     "summary": "志工正臉：不處理（C）"
-    },
-    {
-     "id": "20261123083651-1b1c",
-     "time": "2026-11-23 08:36",
-     "type": "decision",
-     "by": "main",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "飛機段 v3 等看片；丟紙杯那顆（11.6–13.2 秒）有一位志工近距離正臉，加上紙杯聲、號碼布兩題未決",
-     "options": [
-      "A 3c 縮短到志工入鏡前",
-      "B 裁掉志工那一側",
-      "C 不處理"
-     ]
-    },
-    {
-     "id": "20261123083531-d7d2",
-     "time": "2026-11-23 08:35",
-     "type": "handoff",
-     "by": "sound",
-     "to": "manager",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "聲音照 v3 重做：飛機聲整段連續，停格上壓 7 dB 讓飛機退下去，整支 -14 LUFS",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/video/ig_reels_9x16_v3_sound.mp4"
-     ]
     }
    ]
   },
@@ -4693,25 +4695,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 49.2,
+     "share": 48.9,
      "projects": [
       {
        "name": "總調度",
-       "share": 49.2
+       "share": 48.9
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 44.6,
+     "share": 44.1,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 33.3
+       "share": 32.9
       },
       {
        "name": "未命名對話",
-       "share": 11.0
+       "share": 10.9
       },
       {
        "name": "讀書App部",
@@ -4721,15 +4723,15 @@
     },
     {
      "unit": "影音",
-     "share": 5.7,
+     "share": 6.4,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 2.7
+       "share": 3.5
       },
       {
        "name": "櫻桃鴨",
-       "share": 1.5
+       "share": 1.4
       },
       {
        "name": "宜蘭春和",
@@ -4754,18 +4756,18 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 08:25",
+   "read_at": "2026-12-11 08:28",
    "gemini": {
     "week": {
-     "remaining": 97,
+     "remaining": 96,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 96,
+     "remaining": 95,
      "reset": "2026-12-11 12:52"
     }
    },
-   "runs": 20
+   "runs": 21
   },
   "aipro": {
    "items": [
