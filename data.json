@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 09:25",
+ "generated": "2026-12-11 11:55",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 332,
+   "count": 333,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-11 09:18",
-    "summary": "試做01 v8 素材包整理好（鏡頭、原檔、配樂、中英文案、編輯說明），放到 iCloud 給手機編輯",
-    "hat": "剪輯師"
+    "time": "2026-12-11 11:55",
+    "summary": "依S老闆新順序寫腳本 v5：加總統府（S老闆補拍上傳的素材），飛機開頭當鉤子、中段揭曉",
+    "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     109
+     110
     ],
     [
      "小主管",
@@ -77,7 +77,7 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "working",
+   "state": "idle",
    "count": 26,
    "count_label": "次聽／看",
    "project": null,
@@ -481,6 +481,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211115504-cbf7",
+   "time": "2026-12-11 11:55",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "依S老闆新順序寫腳本 v5：加總統府（S老闆補拍上傳的素材），飛機開頭當鉤子、中段揭曉",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/script_v5.md"
+   ]
+  },
   {
    "id": "20261211092512-5411",
    "time": "2026-12-11 09:25",
@@ -2523,17 +2535,6 @@
     "A 可以，照這個方法做新素材",
     "B 要調整（說哪裡）"
    ]
-  },
-  {
-   "id": "20261120094238-c8ba",
-   "time": "2026-11-20 09:42",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "白噪音系列企劃寫好：現有素材不夠做長版，建議先改錄音設定、單點錄 45–60 分鐘，AI 工具先不申請",
-   "files": [
-    "02_plans/白噪音企劃.md"
-   ]
   }
  ],
  "projects": [
@@ -2785,7 +2786,7 @@
   {
    "name": "2026-11-22_南山_跑到安靜",
    "status": "製作中",
-   "current": "鉤子預覽第三版給你看（hook_preview_v4_r3.mp4）",
+   "current": "腳本 v5（加總統府、飛機前後呼應），等你點頭做預覽",
    "owner": "owner",
    "kind": "短影音",
    "platforms": [
@@ -2793,7 +2794,7 @@
     "Threads",
     "小紅書"
    ],
-   "updated": "2026-12-11 08:25",
+   "updated": "2026-12-11 12:00",
    "steps": [
     {
      "label": "方向核准",
@@ -2856,6 +2857,18 @@
    ],
    "events": [
     {
+     "id": "20261211115504-cbf7",
+     "time": "2026-12-11 11:55",
+     "type": "handoff",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "依S老闆新順序寫腳本 v5：加總統府（S老闆補拍上傳的素材），飛機開頭當鉤子、中段揭曉",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/script_v5.md"
+     ]
+    },
+    {
      "id": "20261211092512-5411",
      "time": "2026-12-11 09:25",
      "type": "handoff",
@@ -2887,15 +2900,6 @@
      "to": "main",
      "project": "2026-11-22_南山_跑到安靜",
      "summary": "Flow 改二：從實拍第 24 格接續，飛機維持小顆、鏡頭不往下帶；改一（大飛機）被退"
-    },
-    {
-     "id": "20261211082803-f259",
-     "time": "2026-12-11 08:28",
-     "type": "handoff",
-     "by": "flow",
-     "to": "main",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對"
     }
    ]
   },
@@ -4454,7 +4458,7 @@
    "id": "ffmpeg",
    "name": "FFmpeg 剪輯台",
    "desc": "抽圖、粗剪、量響度（Claude 用）",
-   "lit": true,
+   "lit": false,
    "count": 27,
    "users": [
     [
@@ -4501,7 +4505,7 @@
    "id": "chrome",
    "name": "Chrome",
    "desc": "研究帳號、Flow／Flow Music 網頁（Claude 操作）",
-   "lit": true,
+   "lit": false,
    "count": 5,
    "users": [
     [
@@ -4544,7 +4548,7 @@
    "id": "davinci",
    "name": "DaVinci",
    "desc": "S老闆手動細修用，平常關機",
-   "lit": true,
+   "lit": false,
    "count": 2,
    "users": [
     [
@@ -4705,25 +4709,25 @@
    "split": [
     {
      "unit": "總部",
-     "share": 49.0,
+     "share": 48.6,
      "projects": [
       {
        "name": "總調度",
-       "share": 49.0
+       "share": 48.6
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 39.7,
+     "share": 39.1,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 29.6
+       "share": 29.2
       },
       {
        "name": "未命名對話",
-       "share": 9.8
+       "share": 9.6
       },
       {
        "name": "讀書App部",
@@ -4733,11 +4737,11 @@
     },
     {
      "unit": "影音",
-     "share": 10.8,
+     "share": 11.8,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 8.2
+       "share": 9.2
       },
       {
        "name": "櫻桃鴨",
@@ -4745,7 +4749,7 @@
       },
       {
        "name": "宜蘭春和",
-       "share": 1.1
+       "share": 1.0
       },
       {
        "name": "澳洲素材剪輯",
@@ -4766,14 +4770,14 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 09:25",
+   "read_at": "2026-12-11 11:55",
    "gemini": {
     "week": {
-     "remaining": 96,
+     "remaining": 98,
      "reset": "2026-12-17 07:31"
     },
     "five": {
-     "remaining": 93,
+     "remaining": 95,
      "reset": "2026-12-11 12:52"
     }
    },
