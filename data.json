@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11 09:18",
+ "generated": "2026-12-11 09:25",
  "members": [
   {
    "id": "owner",
@@ -90,13 +90,14 @@
    "id": "flow",
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
-   "state": "working",
-   "count": 3,
+   "state": "idle",
+   "count": 5,
    "count_label": "筆紀錄＋下載",
-   "project": "2026-11-22_南山_跑到安靜",
+   "project": null,
    "last": {
-    "time": "2026-12-11 08:54",
-    "summary": "下載：南山_跑到安靜"
+    "time": "2026-12-11 09:25",
+    "summary": "Flow 改三：加終點畫面讓飛機往左上飛，剪成 1.5 倍速，鉤子預覽 r3",
+    "hat": ""
    }
   },
   {
@@ -480,6 +481,18 @@
   }
  ],
  "events": [
+  {
+   "id": "20261211092512-5411",
+   "time": "2026-12-11 09:25",
+   "type": "handoff",
+   "by": "flow",
+   "to": "owner",
+   "project": "2026-11-22_南山_跑到安靜",
+   "summary": "Flow 改三：加終點畫面讓飛機往左上飛，剪成 1.5 倍速，鉤子預覽 r3",
+   "files": [
+    "03_output/2026-11-22_南山_跑到安靜/video/hook_preview_v4_r3.mp4"
+   ]
+  },
   {
    "id": "20261211091855-4708",
    "time": "2026-12-11 09:18",
@@ -2521,14 +2534,6 @@
    "files": [
     "02_plans/白噪音企劃.md"
    ]
-  },
-  {
-   "id": "20261120094016-edd1",
-   "time": "2026-11-20 09:40",
-   "type": "start",
-   "by": "manager",
-   "project": "2026-11-20_宜蘭_溫泉水放滿一缸",
-   "summary": "寫宜蘭春和「溫泉水放滿一缸」提案與現場拍攝清單"
   }
  ],
  "projects": [
@@ -2780,7 +2785,7 @@
   {
    "name": "2026-11-22_南山_跑到安靜",
    "status": "製作中",
-   "current": "鉤子預覽給你看（hook_preview_v4_r2.mp4）",
+   "current": "鉤子預覽第三版給你看（hook_preview_v4_r3.mp4）",
    "owner": "owner",
    "kind": "短影音",
    "platforms": [
@@ -2829,7 +2834,7 @@
    ],
    "done": 4,
    "review": null,
-   "videos": 8,
+   "videos": 9,
    "people": [
     {
      "id": "owner",
@@ -2850,6 +2855,18 @@
     }
    ],
    "events": [
+    {
+     "id": "20261211092512-5411",
+     "time": "2026-12-11 09:25",
+     "type": "handoff",
+     "by": "flow",
+     "to": "owner",
+     "project": "2026-11-22_南山_跑到安靜",
+     "summary": "Flow 改三：加終點畫面讓飛機往左上飛，剪成 1.5 倍速，鉤子預覽 r3",
+     "files": [
+      "03_output/2026-11-22_南山_跑到安靜/video/hook_preview_v4_r3.mp4"
+     ]
+    },
     {
      "id": "20261211085614-c85c",
      "time": "2026-12-11 08:56",
@@ -2879,18 +2896,6 @@
      "to": "main",
      "project": "2026-11-22_南山_跑到安靜",
      "summary": "Flow 第一版飛機鏡頭出來了（Omni 1.2 Flash，24 點），在 Flow 裡看沒有變形，等下載後逐格核對"
-    },
-    {
-     "id": "20261211082539-db65",
-     "time": "2026-12-11 08:25",
-     "type": "handoff",
-     "by": "main",
-     "to": "flow",
-     "project": "2026-11-22_南山_跑到安靜",
-     "summary": "v4 鉤子改飛機低空壓過頭頂；開頭 3 秒請 Flow 從實拍第 96 格長出來",
-     "files": [
-      "03_output/2026-11-22_南山_跑到安靜/script_v4.md"
-     ]
     }
    ]
   },
@@ -4700,39 +4705,39 @@
    "split": [
     {
      "unit": "總部",
-     "share": 50.0,
+     "share": 49.0,
      "projects": [
       {
        "name": "總調度",
-       "share": 50.0
+       "share": 49.0
       }
      ]
     },
     {
      "unit": "APP",
-     "share": 40.7,
+     "share": 39.7,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 30.4
+       "share": 29.6
       },
       {
        "name": "未命名對話",
-       "share": 10.0
+       "share": 9.8
       },
       {
        "name": "讀書App部",
-       "share": 0.3
+       "share": 0.2
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 8.8,
+     "share": 10.8,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 6.1
+       "share": 8.2
       },
       {
        "name": "櫻桃鴨",
@@ -4761,10 +4766,10 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-11 09:18",
+   "read_at": "2026-12-11 09:25",
    "gemini": {
     "week": {
-     "remaining": 95,
+     "remaining": 96,
      "reset": "2026-12-17 07:31"
     },
     "five": {
