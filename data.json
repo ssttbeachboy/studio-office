@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 11:33",
+ "generated": "2026-12-13 11:58",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 356,
+   "count": 358,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-13 11:33",
-    "summary": "咖啡廳新片標題：South Melbourne Market Cafe in the Morning, Melbourne 1 Hour",
+    "time": "2026-12-13 11:58",
+    "summary": "Flow 湯鍋蒸氣影片 Chrome 擋下載，請在 Flow 專案手動下載 720p",
     "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     117
+     118
     ],
     [
      "小主管",
@@ -43,7 +43,7 @@
     ],
     [
      "剪輯師",
-     41
+     42
     ],
     [
      "音控師",
@@ -53,7 +53,7 @@
    "units": [
     {
      "name": "跑步錶面部",
-     "time": "2026-12-13 11:33"
+     "time": "2026-12-13 11:47"
     },
     {
      "name": "記帳 APP",
@@ -77,7 +77,7 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "working",
+   "state": "idle",
    "count": 30,
    "count_label": "次聽／看",
    "project": null,
@@ -91,11 +91,11 @@
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
    "state": "working",
-   "count": 7,
+   "count": 13,
    "count_label": "筆紀錄＋下載",
    "project": "2026-11-22_南山_跑到安靜",
    "last": {
-    "time": "2026-12-13 11:32",
+    "time": "2026-12-13 11:57",
     "summary": "下載：白噪音_咖啡廳Flow"
    }
   },
@@ -124,6 +124,15 @@
   }
  ],
  "pending": [
+  {
+   "id": "20261213115846-ca67",
+   "time": "2026-12-13 11:58",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+   "summary": "Flow 湯鍋蒸氣影片 Chrome 擋下載，請在 Flow 專案手動下載 720p"
+  },
   {
    "id": "20261213113338-68bc",
    "time": "2026-12-13 11:33",
@@ -492,6 +501,31 @@
   }
  ],
  "events": [
+  {
+   "id": "20261213115846-ca67",
+   "time": "2026-12-13 11:58",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+   "summary": "Flow 湯鍋蒸氣影片 Chrome 擋下載，請在 Flow 專案手動下載 720p"
+  },
+  {
+   "id": "20261213115846-95a7",
+   "time": "2026-12-13 11:58",
+   "type": "handoff",
+   "by": "editor",
+   "to": "owner",
+   "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+   "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好",
+   "files": [
+    "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v4_steam.mp4"
+   ],
+   "tools": [
+    "ffmpeg",
+    "chrome"
+   ]
+  },
   {
    "id": "20261213113338-68bc",
    "time": "2026-12-13 11:33",
@@ -2537,35 +2571,19 @@
     "03_output/2026-11-20_墨爾本_結構測試_雨後的一天/audio/structure_v1_mix.wav",
     "03_output/2026-11-20_墨爾本_結構測試_雨後的一天/sound_log.md"
    ]
-  },
-  {
-   "id": "20261121071536-62ed",
-   "time": "2026-11-21 07:15",
-   "type": "start",
-   "by": "sound",
-   "project": "2026-11-20_墨爾本_結構測試_雨後的一天",
-   "summary": "照分鏡把五段環境音串成一條不斷的底，越來越小，收尾多留 1.5 秒"
-  },
-  {
-   "id": "20261121071536-f290",
-   "time": "2026-11-21 07:15",
-   "type": "start",
-   "by": "editor",
-   "project": "2026-11-20_墨爾本_結構測試_雨後的一天",
-   "summary": "照分鏡粗剪 8 顆、統一調色、上地名小字、9:16"
   }
  ],
  "projects": [
   {
    "name": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
    "status": "待核准",
-   "current": "v2 新片等你核准標題",
+   "current": "v4 靜止＋蒸氣畫面，等你看預覽、核准標題",
    "owner": "owner",
    "kind": "YouTube 長版",
    "platforms": [
     "YouTube"
    ],
-   "updated": "2026-12-13 11:33",
+   "updated": "2026-12-13 11:58",
    "steps": [
     {
      "label": "方向核准",
@@ -2609,7 +2627,7 @@
     "round": 1,
     "result": "通過"
    },
-   "videos": 3,
+   "videos": 7,
    "people": [
     {
      "id": "owner",
@@ -2625,6 +2643,22 @@
     }
    ],
    "events": [
+    {
+     "id": "20261213115846-95a7",
+     "time": "2026-12-13 11:58",
+     "type": "handoff",
+     "by": "editor",
+     "to": "owner",
+     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+     "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好",
+     "files": [
+      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v4_steam.mp4"
+     ],
+     "tools": [
+      "ffmpeg",
+      "chrome"
+     ]
+    },
     {
      "id": "20261213113338-68bc",
      "time": "2026-12-13 11:33",
@@ -2664,14 +2698,6 @@
       "ffmpeg",
       "chrome"
      ]
-    },
-    {
-     "id": "20261213113256-b2dc",
-     "time": "2026-12-13 11:32",
-     "type": "start",
-     "by": "reviewer",
-     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-     "summary": "審咖啡廳新片標題與說明 v2"
     }
    ]
   },
@@ -3051,13 +3077,13 @@
   {
    "name": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
    "status": "製作中",
-   "current": "3 分鐘試聽版，等S老闆聽",
+   "current": "湯鍋蒸氣畫面已生成，等你在 Flow 下載",
    "owner": "owner",
    "kind": "YouTube 長版",
    "platforms": [
     "YouTube"
    ],
-   "updated": "2026-12-13 11:33",
+   "updated": "2026-12-13 11:58",
    "steps": [
     {
      "label": "方向核准",
@@ -3098,7 +3124,7 @@
    ],
    "done": 3,
    "review": null,
-   "videos": 1,
+   "videos": 6,
    "people": [
     {
      "id": "owner",
@@ -3107,6 +3133,7 @@
     {
      "id": "main",
      "hats": [
+      "總調度",
       "音控師"
      ]
     },
@@ -3116,6 +3143,15 @@
     }
    ],
    "events": [
+    {
+     "id": "20261213115846-ca67",
+     "time": "2026-12-13 11:58",
+     "type": "request",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+     "summary": "Flow 湯鍋蒸氣影片 Chrome 擋下載，請在 Flow 專案手動下載 720p"
+    },
     {
      "id": "20261213113331-626b",
      "time": "2026-12-13 11:33",
@@ -4597,11 +4633,11 @@
    "name": "FFmpeg 剪輯台",
    "desc": "抽圖、粗剪、量響度（Claude 用）",
    "lit": true,
-   "count": 29,
+   "count": 30,
    "users": [
     [
      "main",
-     27
+     28
     ],
     [
      "owner",
@@ -4613,6 +4649,12 @@
     ]
    ],
    "recent": [
+    {
+     "time": "2026-12-13 11:58",
+     "by": "editor",
+     "hat": "剪輯師",
+     "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好"
+    },
     {
      "time": "2026-12-13 11:33",
      "by": "editor",
@@ -4630,12 +4672,6 @@
      "by": "main",
      "hat": "總調度",
      "summary": "試做01 新版 v1 粗剪（按鈕到咖啡，配02）＋DaVinci 時間軸 fcpxml；舊版比較片保留"
-    },
-    {
-     "time": "2026-12-10 22:24",
-     "by": "main",
-     "hat": "總調度",
-     "summary": "試做01 畫面配樂比較片 5 支（無配樂＋04/05/06/02）"
     }
    ]
   },
@@ -4644,11 +4680,11 @@
    "name": "Chrome",
    "desc": "研究帳號、Flow／Flow Music 網頁（Claude 操作）",
    "lit": true,
-   "count": 6,
+   "count": 7,
    "users": [
     [
      "main",
-     5
+     6
     ],
     [
      "owner",
@@ -4656,6 +4692,12 @@
     ]
    ],
    "recent": [
+    {
+     "time": "2026-12-13 11:58",
+     "by": "editor",
+     "hat": "剪輯師",
+     "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好"
+    },
     {
      "time": "2026-12-13 11:33",
      "by": "editor",
@@ -4673,12 +4715,6 @@
      "by": "main",
      "hat": "總調度",
      "summary": "儀表板改成五個角色、加 AI 用量與作品參與者；Flow 已登入待同意、Flow Music（Lyria）待登入"
-    },
-    {
-     "time": "2026-11-24 07:26",
-     "by": "main",
-     "hat": "總調度",
-     "summary": "白噪音頻道：手機驗證（Chrome 已開好驗證頁），再給 4 張橫照片"
     }
    ]
   },
@@ -4846,78 +4882,78 @@
    "week_reset_iso": "2026-12-15T13:59:59Z",
    "split": [
     {
-     "unit": "總部",
-     "share": 40.1,
+     "unit": "APP",
+     "share": 36.7,
      "projects": [
       {
-       "name": "總調度",
-       "share": 40.1
+       "name": "倖存者錶面",
+       "share": 25.6
+      },
+      {
+       "name": "未命名對話",
+       "share": 6.6
+      },
+      {
+       "name": "APP 開發團隊",
+       "share": 3.4
+      },
+      {
+       "name": "開發 | 股票資料部",
+       "share": 1.0
       }
      ]
     },
     {
-     "unit": "APP",
-     "share": 38.5,
+     "unit": "總部",
+     "share": 36.6,
      "projects": [
       {
-       "name": "倖存者錶面",
-       "share": 26.3
-      },
-      {
-       "name": "未命名對話",
-       "share": 7.2
-      },
-      {
-       "name": "APP 開發團隊",
-       "share": 3.7
-      },
-      {
-       "name": "開發 | 股票資料部",
-       "share": 1.1
+       "name": "總調度",
+       "share": 36.6
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 20.9,
+     "share": 26.1,
      "projects": [
       {
        "name": "南山馬拉松",
-       "share": 14.5
+       "share": 13.2
       },
       {
        "name": "白噪音",
-       "share": 4.5
+       "share": 11.1
       },
       {
        "name": "櫻桃鴨",
-       "share": 1.0
+       "share": 0.9
       },
       {
        "name": "宜蘭春和",
-       "share": 0.8
+       "share": 0.7
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 0.4,
+     "share": 0.3,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 0.4
+       "share": 0.3
       }
      ]
     },
     {
      "unit": "其他",
-     "share": 0.2,
+     "share": 0.1,
      "projects": []
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-13 11:33",
+   "read_at": "2026-12-13 11:58",
    "gemini": {
     "week": {
      "remaining": 96,
