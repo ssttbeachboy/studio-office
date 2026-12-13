@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 18:36",
+ "generated": "2026-12-13 18:56",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 363,
+   "count": 365,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-13 18:36",
-    "summary": "蘭城晶英 1 小時：多生 Flow 餐廳聲降低重複感？",
-    "hat": "音控師"
+    "time": "2026-12-13 18:56",
+    "summary": "咖啡廳 Flow 版暫停（S老闆：效果不好），舊片不動",
+    "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     118
+     120
     ],
     [
      "小主管",
@@ -52,16 +52,16 @@
    ],
    "units": [
     {
+     "name": "記帳 APP",
+     "time": "2026-12-13 18:50"
+    },
+    {
      "name": "股票資料部",
-     "time": "2026-12-13 18:28"
+     "time": "2026-12-13 18:49"
     },
     {
      "name": "跑步錶面部",
      "time": "2026-12-13 11:47"
-    },
-    {
-     "name": "記帳 APP",
-     "time": "2026-12-13 10:08"
     },
     {
      "name": "商業分析部",
@@ -77,7 +77,7 @@
    "id": "antigravity",
    "name": "反重力",
    "role": "Google Antigravity：第一次看的觀眾，聽配樂與感受；在沙盒裡，讀不到 studio",
-   "state": "working",
+   "state": "idle",
    "count": 36,
    "count_label": "次聽／看",
    "project": null,
@@ -124,6 +124,15 @@
   }
  ],
  "pending": [
+  {
+   "id": "20261213185632-61cb",
+   "time": "2026-12-13 18:56",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+   "summary": "Flow 新生 8 段餐廳聲，Chrome 擋自動下載，請手動下載或允許 flow.google.com 自動下載"
+  },
   {
    "id": "20261213183617-52c1",
    "time": "2026-12-13 18:36",
@@ -513,6 +522,24 @@
   }
  ],
  "events": [
+  {
+   "id": "20261213185632-492c",
+   "time": "2026-12-13 18:56",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+   "summary": "咖啡廳 Flow 版暫停（S老闆：效果不好），舊片不動"
+  },
+  {
+   "id": "20261213185632-61cb",
+   "time": "2026-12-13 18:56",
+   "type": "request",
+   "by": "main",
+   "to": "owner",
+   "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+   "summary": "Flow 新生 8 段餐廳聲，Chrome 擋自動下載，請手動下載或允許 flow.google.com 自動下載"
+  },
   {
    "id": "20261213183617-52c1",
    "time": "2026-12-13 18:36",
@@ -2574,160 +2601,9 @@
     "B 淡膠片版",
     "C 要改（夜再壓小聲、閱覽室畫質等）"
    ]
-  },
-  {
-   "id": "20261121081310-1ca2",
-   "time": "2026-11-21 08:13",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "project": "2026-11-20_墨爾本_結構測試_雨後的一天",
-   "summary": "結構測試版做到待核准；和原本做法的比較寫給總部：建議當第二種格式，不取代原本",
-   "files": [
-    "02_plans/結構測試_比較_2026-11-21.md"
-   ]
-  },
-  {
-   "id": "20261121081310-7722",
-   "time": "2026-11-21 08:13",
-   "type": "handoff",
-   "by": "reviewer",
-   "to": "owner",
-   "project": "2026-11-20_墨爾本_結構測試_雨後的一天",
-   "summary": "文案二校通過，畫面上的字只有三行地名",
-   "files": [
-    "03_output/2026-11-20_墨爾本_結構測試_雨後的一天/review.md"
-   ]
   }
  ],
  "projects": [
-  {
-   "name": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-   "status": "待核准",
-   "current": "v5 靜止＋蒸氣定版，等你看預覽、核准標題",
-   "owner": "owner",
-   "kind": "YouTube 長版",
-   "platforms": [
-    "YouTube"
-   ],
-   "updated": "2026-12-13 17:39",
-   "steps": [
-    {
-     "label": "方向核准",
-     "state": "done"
-    },
-    {
-     "label": "素材挑選",
-     "state": "done"
-    },
-    {
-     "label": "聲音",
-     "state": "done"
-    },
-    {
-     "label": "畫面",
-     "state": "done"
-    },
-    {
-     "label": "標題與說明欄",
-     "state": "done"
-    },
-    {
-     "label": "審稿（第 1 輪・通過）",
-     "state": "todo"
-    },
-    {
-     "label": "成品檢查",
-     "state": "todo"
-    },
-    {
-     "label": "S老闆核准",
-     "state": "done"
-    },
-    {
-     "label": "發佈",
-     "state": "done"
-    }
-   ],
-   "done": 7,
-   "review": {
-    "round": 1,
-    "result": "通過"
-   },
-   "videos": 9,
-   "people": [
-    {
-     "id": "owner",
-     "hats": []
-    },
-    {
-     "id": "main",
-     "hats": [
-      "剪輯師",
-      "審稿員",
-      "總調度"
-     ]
-    }
-   ],
-   "events": [
-    {
-     "id": "20261213173906-930e",
-     "time": "2026-12-13 17:39",
-     "type": "handoff",
-     "by": "editor",
-     "to": "owner",
-     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-     "summary": "咖啡廳 v5：固定畫面只留蒸氣在動，1 小時新片",
-     "files": [
-      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v5_steam.mp4"
-     ],
-     "tools": [
-      "ffmpeg",
-      "chrome"
-     ]
-    },
-    {
-     "id": "20261213115846-95a7",
-     "time": "2026-12-13 11:58",
-     "type": "handoff",
-     "by": "editor",
-     "to": "owner",
-     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-     "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好",
-     "files": [
-      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v4_steam.mp4"
-     ],
-     "tools": [
-      "ffmpeg",
-      "chrome"
-     ]
-    },
-    {
-     "id": "20261213113338-68bc",
-     "time": "2026-12-13 11:33",
-     "type": "decision",
-     "by": "main",
-     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-     "summary": "咖啡廳新片標題：South Melbourne Market Cafe in the Morning, Melbourne 1 Hour",
-     "options": [
-      "A 核准標題，私人上傳新片",
-      "B 改標題"
-     ]
-    },
-    {
-     "id": "20261213113338-a3fa",
-     "time": "2026-12-13 11:33",
-     "type": "handoff",
-     "by": "reviewer",
-     "to": "owner",
-     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
-     "summary": "咖啡廳 v2 標題說明審稿通過（第 1 輪）",
-     "files": [
-      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/review.md"
-     ]
-    }
-   ]
-  },
   {
    "name": "2026-11-22_南山_跑到安靜",
    "status": "待核准",
@@ -3104,13 +2980,13 @@
   {
    "name": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
    "status": "製作中",
-   "current": "1 小時第一版有重複感，等你決定要不要多生 Flow 聲",
+   "current": "Flow 新生 8 段餐廳聲，Chrome 擋下載，等你下載",
    "owner": "owner",
    "kind": "YouTube 長版",
    "platforms": [
     "YouTube"
    ],
-   "updated": "2026-12-13 18:36",
+   "updated": "2026-12-13 18:56",
    "steps": [
     {
      "label": "方向核准",
@@ -3172,6 +3048,15 @@
    ],
    "events": [
     {
+     "id": "20261213185632-61cb",
+     "time": "2026-12-13 18:56",
+     "type": "request",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
+     "summary": "Flow 新生 8 段餐廳聲，Chrome 擋自動下載，請手動下載或允許 flow.google.com 自動下載"
+    },
+    {
      "id": "20261213183617-52c1",
      "time": "2026-12-13 18:36",
      "type": "decision",
@@ -3213,21 +3098,129 @@
      "tools": [
       "ffmpeg"
      ]
+    }
+   ]
+  },
+  {
+   "name": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+   "status": "製作中",
+   "current": "暫停（S老闆 12-13：效果不好），舊片 2fIHFSua26M 不動",
+   "owner": "owner",
+   "kind": "YouTube 長版",
+   "platforms": [
+    "YouTube"
+   ],
+   "updated": "2026-12-13 18:49",
+   "steps": [
+    {
+     "label": "方向核准",
+     "state": "done"
     },
     {
-     "id": "20261213173906-643a",
+     "label": "素材挑選",
+     "state": "done"
+    },
+    {
+     "label": "聲音",
+     "state": "done"
+    },
+    {
+     "label": "畫面",
+     "state": "done"
+    },
+    {
+     "label": "標題與說明欄",
+     "state": "done"
+    },
+    {
+     "label": "審稿（第 1 輪・通過）",
+     "state": "todo"
+    },
+    {
+     "label": "成品檢查",
+     "state": "todo"
+    },
+    {
+     "label": "S老闆核准",
+     "state": "done"
+    },
+    {
+     "label": "發佈",
+     "state": "done"
+    }
+   ],
+   "done": 7,
+   "review": {
+    "round": 1,
+    "result": "通過"
+   },
+   "videos": 9,
+   "people": [
+    {
+     "id": "owner",
+     "hats": []
+    },
+    {
+     "id": "main",
+     "hats": [
+      "剪輯師",
+      "審稿員",
+      "總調度"
+     ]
+    }
+   ],
+   "events": [
+    {
+     "id": "20261213185632-492c",
+     "time": "2026-12-13 18:56",
+     "type": "handoff",
+     "by": "main",
+     "to": "owner",
+     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+     "summary": "咖啡廳 Flow 版暫停（S老闆：效果不好），舊片不動"
+    },
+    {
+     "id": "20261213173906-930e",
      "time": "2026-12-13 17:39",
      "type": "handoff",
      "by": "editor",
      "to": "owner",
-     "project": "2026-12-13_宜蘭_白噪音蘭城晶英餐廳",
-     "summary": "蘭城晶英湯鍋版試聽 2:44（拉正湯鍋、只有熱氣在動）",
+     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+     "summary": "咖啡廳 v5：固定畫面只留蒸氣在動，1 小時新片",
      "files": [
-      "03_output/2026-12-13_宜蘭_白噪音蘭城晶英餐廳/video/yilan_3min_soup_v2.mp4"
+      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v5_steam.mp4"
      ],
      "tools": [
       "ffmpeg",
       "chrome"
+     ]
+    },
+    {
+     "id": "20261213115846-95a7",
+     "time": "2026-12-13 11:58",
+     "type": "handoff",
+     "by": "editor",
+     "to": "owner",
+     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+     "summary": "咖啡廳 v4：Flow 拉正吧台圖＋蒸氣冒出消失循環，1 小時新片做好",
+     "files": [
+      "03_output/2026-11-27_墨爾本_白噪音咖啡廳1小時/video/cafe_1h_flow_v4_steam.mp4"
+     ],
+     "tools": [
+      "ffmpeg",
+      "chrome"
+     ]
+    },
+    {
+     "id": "20261213113338-68bc",
+     "time": "2026-12-13 11:33",
+     "type": "decision",
+     "by": "main",
+     "project": "2026-11-27_墨爾本_白噪音咖啡廳1小時",
+     "summary": "咖啡廳新片標題：South Melbourne Market Cafe in the Morning, Melbourne 1 Hour",
+     "options": [
+      "A 核准標題，私人上傳新片",
+      "B 改標題"
      ]
     }
    ]
@@ -4946,47 +4939,47 @@
    "split": [
     {
      "unit": "APP",
-     "share": 35.2,
+     "share": 37.9,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 24.1
-      },
-      {
-       "name": "未命名對話",
-       "share": 6.2
+       "share": 22.5
       },
       {
        "name": "APP 開發團隊",
-       "share": 3.4
+       "share": 7.1
+      },
+      {
+       "name": "未命名對話",
+       "share": 5.8
       },
       {
        "name": "開發 | 股票資料部",
-       "share": 1.3
+       "share": 2.4
       }
      ]
     },
     {
      "unit": "總部",
-     "share": 35.0,
+     "share": 32.7,
      "projects": [
       {
        "name": "總調度",
-       "share": 35.0
+       "share": 32.7
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 29.3,
+     "share": 28.9,
      "projects": [
       {
        "name": "白噪音",
-       "share": 15.2
+       "share": 15.8
       },
       {
        "name": "南山馬拉松",
-       "share": 12.5
+       "share": 11.6
       },
       {
        "name": "櫻桃鴨",
@@ -4994,7 +4987,7 @@
       },
       {
        "name": "宜蘭春和",
-       "share": 0.7
+       "share": 0.6
       }
      ]
     },
@@ -5016,7 +5009,7 @@
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-13 18:36",
+   "read_at": "2026-12-13 18:56",
    "gemini": {
     "week": {
      "remaining": 94,
