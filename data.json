@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 18:56",
+ "generated": "2026-12-25 05:07",
  "members": [
   {
    "id": "owner",
@@ -20,18 +20,18 @@
    "name": "Claude",
    "role": "總調度：整合、寫腳本、剪輯、文字（一人分飾小主管、剪輯師、音控師、審稿員、數據分析師和各部門）",
    "state": "idle",
-   "count": 365,
+   "count": 373,
    "count_label": "筆紀錄",
    "project": null,
    "last": {
-    "time": "2026-12-13 18:56",
-    "summary": "咖啡廳 Flow 版暫停（S老闆：效果不好），舊片不動",
+    "time": "2026-12-25 05:07",
+    "summary": "墨爾本像素地圖 v3 做成私人網頁，給S老闆手機試走",
     "hat": "總調度"
    },
    "hats": [
     [
      "總調度",
-     120
+     128
     ],
     [
      "小主管",
@@ -52,20 +52,20 @@
    ],
    "units": [
     {
-     "name": "記帳 APP",
-     "time": "2026-12-13 18:50"
-    },
-    {
      "name": "股票資料部",
-     "time": "2026-12-13 18:49"
+     "time": "2026-12-24 21:30"
     },
     {
      "name": "跑步錶面部",
-     "time": "2026-12-13 11:47"
+     "time": "2026-12-17 21:37"
+    },
+    {
+     "name": "記帳 APP",
+     "time": "2026-12-17 21:35"
     },
     {
      "name": "商業分析部",
-     "time": "2026-12-09 08:23"
+     "time": "2026-12-17 21:33"
     },
     {
      "name": "讀書 App 部",
@@ -90,10 +90,10 @@
    "id": "flow",
    "name": "Flow",
    "role": "Google Flow（AI Pro）：Veo 影片、Nano Banana 圖，補畫面（佔比低）",
-   "state": "working",
+   "state": "idle",
    "count": 17,
    "count_label": "筆紀錄＋下載",
-   "project": "2026-11-22_南山_跑到安靜",
+   "project": null,
    "last": {
     "time": "2026-12-13 18:17",
     "summary": "下載：白噪音_蘭城晶英Flow"
@@ -103,7 +103,7 @@
    "id": "flowmusic",
    "name": "Flow Music",
    "role": "Flow Music（AI Pro 附的 Plus）：Lyria 配樂",
-   "state": "working",
+   "state": "idle",
    "count": 10,
    "count_label": "個下載檔",
    "project": null,
@@ -124,6 +124,20 @@
   }
  ],
  "pending": [
+  {
+   "id": "20261224075752-da5d",
+   "time": "2026-12-24 07:57",
+   "type": "decision",
+   "by": "main",
+   "summary": "像素版試做：墨爾本 4 鏡頭轉像素＋Flow，配 Lyria 02 和真嗶嗶聲，約 5–8% 用量",
+   "files": [
+    "02_plans/提案_像素版_2026-12-24.md"
+   ],
+   "options": [
+    "A 開始試做",
+    "B 先不要"
+   ]
+  },
   {
    "id": "20261213185632-61cb",
    "time": "2026-12-13 18:56",
@@ -522,6 +536,95 @@
   }
  ],
  "events": [
+  {
+   "id": "20261225050721-ef7d",
+   "time": "2026-12-25 05:07",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "project": "game_melbourne",
+   "summary": "墨爾本像素地圖 v3 做成私人網頁，給S老闆手機試走"
+  },
+  {
+   "id": "20261224205136-878e",
+   "time": "2026-12-24 20:51",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "墨爾本地圖 v3：無人地圖＋獨立路人會走、樹和建築會遮住人、三格走路、主角路人同比例",
+   "files": [
+    "game/melbourne/index.html"
+   ]
+  },
+  {
+   "id": "20261224200332-edea",
+   "time": "2026-12-24 20:03",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "墨爾本地圖 v2：反重力生的細緻地圖、滿版、浮動十字鍵、走到景點有提示",
+   "files": [
+    "game/melbourne/index.html"
+   ]
+  },
+  {
+   "id": "20261224183505-4bbd",
+   "time": "2026-12-24 18:35",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "墨爾本地圖試做 v1：能走的網頁，主角是反重力生的二頭身，地磚暫用程式方塊",
+   "files": [
+    "game/melbourne/index.html"
+   ]
+  },
+  {
+   "id": "20261224154818-e2a0",
+   "time": "2026-12-24 15:48",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "像素試做：地圖二頭身走路圖＋Flinders 路口關卡背景，反重力免費生成",
+   "files": [
+    "共用/反重力的分析/像素試做/給S老闆_地圖vs關卡.jpg"
+   ]
+  },
+  {
+   "id": "20261224082902-39f0",
+   "time": "2026-12-24 08:29",
+   "type": "handoff",
+   "by": "main",
+   "to": "owner",
+   "summary": "反重力測試生像素圖成功（免費、約 70 秒一張），第二版提示詞像素感對了",
+   "files": [
+    "共用/反重力的分析/像素試做/給S老闆_01_原圖vs像素.jpg"
+   ]
+  },
+  {
+   "id": "20261224080122-df66",
+   "time": "2026-12-24 08:01",
+   "type": "report",
+   "by": "main",
+   "to": "owner",
+   "summary": "墨爾本像素版腳本 v1：五個鏡頭＋提示詞，等確認才送 Gemini/Flow",
+   "files": [
+    "02_plans/腳本_墨爾本像素版_v1.md"
+   ]
+  },
+  {
+   "id": "20261224075752-da5d",
+   "time": "2026-12-24 07:57",
+   "type": "decision",
+   "by": "main",
+   "summary": "像素版試做：墨爾本 4 鏡頭轉像素＋Flow，配 Lyria 02 和真嗶嗶聲，約 5–8% 用量",
+   "files": [
+    "02_plans/提案_像素版_2026-12-24.md"
+   ],
+   "options": [
+    "A 開始試做",
+    "B 先不要"
+   ]
+  },
   {
    "id": "20261213185632-492c",
    "time": "2026-12-13 18:56",
@@ -2511,95 +2614,6 @@
    "summary": "素材盤點：起跑倒數、9.5K 補水站的手、河濱日出、飛機都有；0–8K、第二站、終點後、補錄沒有。粗版企劃改成手拿水→拿紙杯→丟掉，飛機收尾",
    "files": [
     "03_output/2026-11-22_南山_跑到安靜/素材盤點.md"
-   ]
-  },
-  {
-   "id": "20261122093618-ad18",
-   "time": "2026-11-22 09:36",
-   "type": "start",
-   "by": "manager",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "南山素材回來：抽圖、量響度、跑 Gemini（22 支約 6.8 分鐘，US$0.16）"
-  },
-  {
-   "id": "20261121191357-f71d",
-   "time": "2026-11-21 19:13",
-   "type": "handoff",
-   "by": "manager",
-   "to": "owner",
-   "project": "2026-11-22_南山_跑到安靜",
-   "summary": "照 11/21 新規則改企劃和小抄：路人臉改成盡量避開、不做模糊；號碼布、同行者照舊",
-   "files": [
-    "03_output/2026-11-22_南山_跑到安靜/script.md",
-    "03_output/2026-11-22_南山_跑到安靜/現場小抄.md"
-   ]
-  },
-  {
-   "id": "20261121153901-e0a1",
-   "time": "2026-11-21 15:39",
-   "type": "decision",
-   "by": "main",
-   "summary": "白噪音場景串接：試聽工作版、睡眠版、雨 v2；格式可行的話，咖啡廳要換新來源（自己錄或 AI 音效帳號）",
-   "options": [
-    "A 格式可以，咖啡廳我去錄",
-    "B 格式可以，申請 AI 音效帳號",
-    "C 格式再調"
-   ]
-  },
-  {
-   "id": "20261121153900-3edb",
-   "time": "2026-11-21 15:39",
-   "type": "handoff",
-   "by": "sound",
-   "to": "owner",
-   "summary": "雨聲 v2（10 層合成）＋場景串接工作版、睡眠版各 1 小時完成，規格達標；咖啡廳素材只有 93 秒，是最弱的一段",
-   "files": [
-    "02_plans/sound_tests/synth/rain_v2_1h.m4a",
-    "02_plans/sound_tests/chain/chain_work_1h.m4a",
-    "02_plans/sound_tests/chain/chain_sleep_1h.m4a",
-    "02_plans/sound_tests/chain/sound_log.md"
-   ]
-  },
-  {
-   "id": "20261121144847-b014",
-   "time": "2026-11-21 14:48",
-   "type": "start",
-   "by": "sound",
-   "summary": "合成雨聲 v2（鐵皮、樹葉、積水、排水管、極淡悶雷）＋場景串接 1 小時測試（雨→咖啡廳→海浪，工作版與睡眠版）"
-  },
-  {
-   "id": "20261121143922-18ab",
-   "time": "2026-11-21 14:39",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "分析 ref_06：AI 寫程式（Web Audio API）合成雨聲，跟我們白噪音第一層的原理相同；可考慮用程式動畫當 YouTube 長版畫面",
-   "files": [
-    "01_reference/ref_06_AI雨聲巷子分析_2026-11-21.md"
-   ]
-  },
-  {
-   "id": "20261121143745-a218",
-   "time": "2026-11-21 14:37",
-   "type": "report",
-   "by": "main",
-   "to": "owner",
-   "summary": "分析 ref_05 高雄旅拍：前碎後長、黑畫面呼吸、最後長鏡頭；爆紅主因可能是名人",
-   "files": [
-    "01_reference/ref_05_高雄旅拍分析_2026-11-21.md"
-   ]
-  },
-  {
-   "id": "20261121081310-5366",
-   "time": "2026-11-21 08:13",
-   "type": "decision",
-   "by": "main",
-   "project": "2026-11-20_墨爾本_結構測試_雨後的一天",
-   "summary": "結構測試版：要不要核准，以及用主版本還是 B 淡膠片版",
-   "options": [
-    "A 主版本",
-    "B 淡膠片版",
-    "C 要改（夜再壓小聲、閱覽室畫質等）"
    ]
   }
  ],
@@ -4688,7 +4702,7 @@
    "id": "ffmpeg",
    "name": "FFmpeg 剪輯台",
    "desc": "抽圖、粗剪、量響度（Claude 用）",
-   "lit": true,
+   "lit": false,
    "count": 34,
    "users": [
     [
@@ -4735,7 +4749,7 @@
    "id": "chrome",
    "name": "Chrome",
    "desc": "研究帳號、Flow／Flow Music 網頁（Claude 操作）",
-   "lit": true,
+   "lit": false,
    "count": 10,
    "users": [
     [
@@ -4939,85 +4953,94 @@
    "split": [
     {
      "unit": "APP",
-     "share": 37.9,
+     "share": 45.6,
      "projects": [
       {
        "name": "倖存者錶面",
-       "share": 22.5
+       "share": 26.5
       },
       {
        "name": "APP 開發團隊",
-       "share": 7.1
-      },
-      {
-       "name": "未命名對話",
-       "share": 5.8
+       "share": 7.2
       },
       {
        "name": "開發 | 股票資料部",
-       "share": 2.4
+       "share": 6.8
+      },
+      {
+       "name": "未命名對話",
+       "share": 5.0
       }
      ]
     },
     {
      "unit": "總部",
-     "share": 32.7,
+     "share": 28.9,
      "projects": [
       {
        "name": "總調度",
-       "share": 32.7
+       "share": 28.9
       }
      ]
     },
     {
      "unit": "影音",
-     "share": 28.9,
+     "share": 21.3,
      "projects": [
       {
        "name": "白噪音",
-       "share": 15.8
+       "share": 11.8
       },
       {
        "name": "南山馬拉松",
-       "share": 11.6
+       "share": 8.2
       },
       {
        "name": "櫻桃鴨",
-       "share": 0.8
+       "share": 0.5
       },
       {
        "name": "宜蘭春和",
-       "share": 0.6
+       "share": 0.4
       }
      ]
     },
     {
      "unit": "商業",
-     "share": 0.3,
+     "share": 2.5,
      "projects": [
       {
        "name": "商業分析部",
-       "share": 0.3
+       "share": 2.3
       }
      ]
     },
     {
      "unit": "其他",
-     "share": 0.1,
-     "projects": []
+     "share": 1.7,
+     "projects": [
+      {
+       "name": "未命名對話",
+       "share": 1.1
+      },
+      {
+       "name": "每日資料室自動發佈＋通知S老闆",
+       "share": 0.7
+      }
+     ]
     }
    ]
   },
   "antigravity": {
-   "read_at": "2026-12-13 18:56",
+   "read_at": "2026-12-25 05:07",
    "gemini": {
     "week": {
-     "remaining": 94,
-     "reset": "2026-12-17 07:31"
+     "remaining": 98,
+     "reset": "2026-12-31 08:25"
     },
     "five": {
-     "remaining": 96,
-     "reset": "2026-12-13 23:03"
+     "remaining": 100,
+     "reset": "2026-12-25 10:07"
     }
    },
    "runs": 36
